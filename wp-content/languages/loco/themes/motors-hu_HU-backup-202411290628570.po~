@@ -1,0 +1,5541 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Motors\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-01-25 07:29+0000\n"
+"PO-Revision-Date: 2024-09-18 11:34+0000\n"
+"Last-Translator: Erik Herczeg\n"
+"Language-Team: Magyar\n"
+"Language: hu_HU\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.6.2\n"
+"X-Domain: motors"
+
+#: woocommerce/myaccount/form-edit-account.php:69
+#: woocommerce/myaccount/form-edit-account.php:79
+msgid " (leave blank to leave unchanged)"
+msgstr ""
+
+#: woocommerce/order/tracking.php:25
+msgid " ago"
+msgstr ""
+
+#: inc/custom.php:4363
+msgid " for sale"
+msgstr ""
+
+#: inc/woocommerce_setups_rental.php:1343
+msgid " to "
+msgstr ""
+
+#: partials/rental/common/order-info-empty.php:66
+#, php-format
+msgid "%1$d x %2$s"
+msgstr "%1$d x %2$s"
+
+#: inc/tgm/tgm-plugin-activation.php:2274
+#, php-format
+msgctxt "%1$s = install status, %2$s = update status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: partials/rental/main-shop/price.php:93
+#: partials/rental/main-shop/price.php:162
+#, php-format
+msgid "%1$s Days / %2$s Hours"
+msgstr "%1$s Nap / %2$s Óra"
+
+#: inc/woocommerce_setups_rental.php:1350
+#, php-format
+msgid "%1$s days and more: %2$s"
+msgstr "%1$s nappal többet: %2$s"
+
+#: inc/woocommerce_setups_rental.php:1357
+#, php-format
+msgid "%1$s days and more: %2$s sale"
+msgstr "%1$s nappal többet: %2$s eladó"
+
+#. translators: 1: formatted order total 2: total order items
+#: woocommerce/myaccount/orders.php:82
+#, php-format
+msgid "%1$s for %2$s item"
+msgid_plural "%1$s for %2$s items"
+msgstr[0] "%1$s - %2$s elem"
+msgstr[1] "%1$s - %2$s tételek"
+
+#: inc/tgm/tgm-plugin-activation.php:3397
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:3403
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#. translators: 1: reviews count 2: product name
+#: woocommerce/single-product-reviews.php:35
+#, php-format
+msgid "%1$s review for %2$s"
+msgid_plural "%1$s reviews for %2$s"
+msgstr[0] "%1$s felülvizsgálat %2$s"
+msgstr[1] "%1$s véleménye %2$s"
+
+#: partials/rental/common/order-info.php:229
+#, php-format
+msgid "%1$s x %2$1s"
+msgstr "%1$s x %2$1s"
+
+#. translators: 1. quantity, 2. option name, 3. number of days
+#: partials/rental/common/order-info.php:232
+#, php-format
+msgid "%1$s x %2$1s %3$s %4$s day(s)"
+msgstr "%1$s x %2$1s %3$s %4$s nap(ok)"
+
+#: inc/tgm/tgm-plugin-activation.php:2548
+#, php-format
+msgctxt "%2$s = plugin name in screen reader markup"
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2539
+#, php-format
+msgctxt "%2$s = plugin name in screen reader markup"
+msgid "Install %2$s"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2543
+#, php-format
+msgctxt "%2$s = plugin name in screen reader markup"
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: number of remaining photos
+#: listings/loop/boats/list/image.php:34
+#: listings/loop/classified/grid/image.php:79
+#: listings/loop/classified/list/image-inventory-no-filter.php:141
+#: listings/loop/classified/list/image.php:135
+#: listings/loop/default/grid/image.php:84
+#: listings/loop/default/list/image.php:61 partials/car-filter-ev-loop.php:50
+#: partials/car-filter-loop.php:71 partials/listing-cars/motos/image.php:67
+#: partials/listing-cars/motos/list.php:124
+#: partials/listing-cars/motos/moto-single-grid.php:88
+#, php-format
+msgid "%d more photo"
+msgid_plural "%d more photos"
+msgstr[0] "%d még több fotó"
+msgstr[1] "%d további fotók"
+
+#: inc/tgm/tgm-plugin-activation.php:1920
+#, php-format
+msgctxt "%s = version number"
+msgid "TGMPA v%s"
+msgstr ""
+
+#: partials/rental/common/order-info.php:69
+#: partials/rental/common/order-info.php:105
+#: partials/rental/common/order-info.php:134
+#: partials/rental/common/order-info.php:150
+#: partials/rental/main-shop/promo-popup.php:37
+#: partials/rental/main-shop/promo-popup.php:53
+#: partials/rental/main-shop/promo-popup.php:88
+#, php-format
+msgid "%s Days"
+msgstr "%s Nap"
+
+#: partials/rental/common/order-info.php:284
+#, php-format
+msgid "%s Days and more"
+msgstr "%s Nap több"
+
+#. translators: %s product name
+#: woocommerce/myaccount/my-downloads.php:42
+#, php-format
+msgid "%s download(s) remaining"
+msgstr "%s letöltés(ek) fennmaradó"
+
+#: woocommerce/myaccount/my-orders.php:82
+#, php-format
+msgid "%s for %s item"
+msgid_plural "%s for %s items"
+msgstr[0] "%s %s elem"
+msgstr[1] "%s %s tételek"
+
+#. translators: img title
+#. translators: img alt
+#. translators: full title
+#. translators: img alt
+#: partials/single-aircrafts/gallery.php:96
+#: partials/single-car-listing/car-gallery.php:194
+#: partials/single-car-listing/car-gallery.php:226
+#: partials/single-car/car-gallery.php:157
+#: partials/single-car/car-gallery.php:212
+#, php-format
+msgid "%s full"
+msgstr "%s teljes"
+
+#: inc/stm-ajax.php:57
+#, php-format
+msgid "%s has already been added"
+msgstr "%s már ki"
+
+#: inc/stm-ajax.php:50
+#, php-format
+msgid "%s has been added to compare!"
+msgstr "%s hozzá lett adva az összehasonlításhoz!"
+
+#: inc/stm-ajax.php:44
+#, php-format
+msgid "%s has been removed from compare"
+msgstr "%s el lett távolítva az összehasonlításból"
+
+#: partials/rental/common/order-info.php:170
+#: partials/rental/main-shop/promo-popup.php:103
+#, php-format
+msgid "%s Hours"
+msgstr "%s Óra"
+
+#. translators: rating sum
+#. translators: for rating summ
+#: listings/loop/default/list/features.php:209
+#: partials/listing-cars/listing-grid-loop-magazine.php:57
+#: partials/single-car/car-review_rating.php:29
+#, php-format
+msgid "%s out of 5.0"
+msgstr "%s ki 5.0"
+
+#: inc/woocommerce_setups_rental.php:1364
+#, php-format
+msgid "%s Per hour"
+msgstr "%s / óra"
+
+#. translators: %s: Quantity.
+#: woocommerce/global/quantity-input.php:24
+#, php-format
+msgid "%s quantity"
+msgstr "%s mennyiség"
+
+#: partials/rental/wizard-nav/nav-step-2.php:19
+#, php-format
+msgid "%s Type"
+msgstr "%s Típus"
+
+#. translators: video count
+#: partials/single-car-listing/car-gallery.php:134
+#, php-format
+msgid "%s Video"
+msgstr "%s Videó"
+
+#. translators: for reg price
+#. translators: for price
+#: inc/woocommerce_setups_rental.php:1343
+#: partials/rental/main-shop/price.php:97
+#: partials/rental/main-shop/price.php:167
+#: partials/rental/product/option.php:67 partials/rental/product/option.php:76
+#, php-format
+msgid "%s/Day"
+msgstr "%s/Nap"
+
+#: partials/rental/main-shop/price.php:79
+#: partials/rental/main-shop/price.php:82
+#: partials/rental/main-shop/price.php:152
+#, php-format
+msgid "%s/Total"
+msgstr "%s/Összesen"
+
+#: woocommerce/checkout/review-order.php:58
+#, php-format
+msgid "(%1$s days)"
+msgstr ""
+
+#: partials/single-aircrafts/gallery.php:162
+#, php-format
+msgid "+%s Images"
+msgstr "+a %s Képek"
+
+#. translators: %d - number of products in cart
+#: hb_templates/elements/cart-2/cart-2.php:35
+#, php-format
+msgid "<span class=\"cart__quantity-badge\">%d</span> items"
+msgstr ""
+
+#: inc/custom.php:195
+msgid ""
+"<span class=\"comment-divider\">/</span><i class=\"fas fa-pen-square\"></i> "
+"Edit"
+msgstr ""
+
+#: inc/custom.php:185
+msgid ""
+"<span class=\"comment-divider\">/</span><i class=\"fas fa-reply\"></i> Reply"
+msgstr ""
+
+#: woocommerce/myaccount/lost-password-confirmation.php:27
+msgid ""
+"A password reset email has been sent to the email address on file for your "
+"account, but may take several minutes to show up in your inbox. Please wait "
+"at least 10 minutes before attempting another reset."
+msgstr ""
+"A jelszó e-mail elküldésre került, hogy az e-mail címre a számlát, de lehet, "
+"hogy csak néhány perc múlva jelenik meg a bejövő. Kérjük, várjon legalább 10 "
+"percet, mielőtt belevágtam még egy reset."
+
+#: partials/trade-in.php:34 partials/trade-in.php:547 partials/trade-in.php:981
+msgid "Accident"
+msgstr "Baleset"
+
+#: partials/header/header-car_dealer.php:154
+#: partials/header/header-classified-five/header.php:99
+#: partials/header/header-ev-dealer/header.php:191
+msgid "Account"
+msgstr "Fiók"
+
+#: partials/user/private/become-dealer.php:206
+#: partials/user/private/dealer-settings.php:364
+msgid "Account data saved. Reloading the page."
+msgstr "Fiók adatok mentése. Az oldal újratöltődik."
+
+#: woocommerce/myaccount/form-edit-account.php:31
+msgid "Account Settings"
+msgstr "Fiók Beállítások"
+
+#: ulisting/account/saved-searches.php:23
+msgid "Action"
+msgstr "Művelet"
+
+#: inc/value_my_car/admin-page.php:93
+msgid "Actions"
+msgstr "Műveletek"
+
+#: inc/tgm/tgm-plugin-activation.php:2660
+msgid "Activate"
+msgstr ""
+
+#: inc/custom.php:4284 inc/tgm/tgm-plugin-activation.php:2254
+#: listings/boats/filter/sidebar.php:99
+#: listings/classified/filter/sidebar.php:131
+#: listings/filter/sidebar-mobile.php:113 listings/filter/sidebar.php:109
+#: listings/modern_filter/filters/sold_filter.php:27
+#: listings/modern_filter/filters/sold_filter.php:28
+#: listings/motorcycles/filter/sidebar.php:121
+msgid "Active"
+msgstr "Aktív"
+
+#: partials/title_box.php:250
+msgid "Ad limit has been reached. Buy a new plan"
+msgstr "Elérted a hirdetési limitet. Vásárolj új előfizetést."
+
+#: inc/rental/DiscountByDays.php:219 inc/rental/PriceForDatePeriod.php:588
+#: inc/rental/PriceForQuantityDays.php:351
+#: partials/rental/product/option.php:84
+msgid "Add"
+msgstr "Add"
+
+#: inc/email_template_manager/email_template_manager.php:25
+msgid "Add a car"
+msgstr "Adjunk hozzá egy autót"
+
+#: listings/add_car/check_user.php:110 listings/add_car/user_info.php:45
+#: listings/add_car/user_info.php:118
+msgid "Add a Listing using Free or Paid Plan limits"
+msgstr "Autó hozzáadása ingyenes vagy fizetős csomag keretein belül"
+
+#: woocommerce/single-product-reviews.php:80
+msgid "Add a review"
+msgstr "Vélemény hozzáadása"
+
+#: partials/compare.php:11
+msgid "Add boat to compare"
+msgstr "Hozzáadás a hajót, hogy hasonlítsa össze"
+
+#: partials/compare.php:8
+msgid "Add car to compare"
+msgstr "Összehasonlítom"
+
+#: listings/add_car/image-gallery.php:45
+msgid "Add image"
+msgstr ""
+
+#: ulisting/add-listing/add-listing.php:31
+msgid "Add New Item"
+msgstr "Új Elem"
+
+#: listings/add_car/step_5.php:58
+msgid "Add the Template Phrases"
+msgstr "Adja hozzá a Sablon Mondatok"
+
+#: inc/custom.php:3884 inc/scripts_styles.php:340 inc/stm-ajax.php:32
+#: listings/loop/classified/grid/image.php:187
+#: listings/loop/classified/list/image-inventory-no-filter.php:85
+#: listings/loop/default/grid/image.php:7
+#: listings/loop/default/list/compare.php:23
+#: listings/loop/default/list/features.php:101
+#: partials/car-filter-ev-loop.php:89 partials/car-filter-loop.php:111
+#: partials/compare.php:8
+#: partials/listing-cars/listing-directive-list-loop-actions.php:72
+#: partials/listing-cars/listing-list-loop-actions.php:69
+#: partials/listing-cars/motos/grid.php:16
+#: partials/listing-cars/motos/moto-single-grid.php:16
+#: partials/single-aircrafts/action-bar.php:65
+#: partials/single-car-boats/boats-actions.php:62
+#: partials/single-car/car-actions.php:75
+msgid "Add to compare"
+msgstr "Összehasonlítom"
+
+#: inc/scripts_styles.php:339 listings/loop/classified/grid/image.php:173
+#: listings/loop/classified/list/image-inventory-no-filter.php:95
+#: listings/loop/classified/list/image.php:88
+msgid "Add to favorites"
+msgstr "Add hozzá a kedvencekhez"
+
+#: partials/compare.php:13
+msgid "Add vehicle to compare"
+msgstr "Add jármű összehasonlítani"
+
+#: listings/add_car/step_4.php:4 listings/add_car/step_4.php:37
+msgid "Add Videos"
+msgstr "Videó(k) hozzáadása"
+
+#: partials/trade-in.php:1094 partials/trade-in.php:1101
+msgid "Add your boat details"
+msgstr "Add meg a hajót részletek"
+
+#: partials/header/header-classified-five/header.php:22
+#: partials/header/header-ev-dealer/header.php:22
+#: partials/header/header-motorcycle.php:24 partials/header/header-nav.php:71
+#: partials/header/parts/add_a_car.php:5
+#: partials/header/parts/mobile_menu_items.php:6
+msgid "Add your item"
+msgstr "Add meg a elemet"
+
+#: partials/trade-in.php:137 partials/trade-in.php:144
+#: partials/trade-in.php:658 partials/trade-in.php:665
+msgid "Add your vehicle details"
+msgstr "Add meg a jármű részletek"
+
+#: inc/woocommerce_setups_rental.php:542
+#: partials/rental/common/order-info-empty.php:48
+#: partials/rental/common/order-info.php:209
+msgid "Add-ons"
+msgstr "A bővítmények"
+
+#: partials/rental/common/order-info.php:246
+msgid "Add-ons Charges Rate"
+msgstr "A bővítmények Díjak Mértéke"
+
+#: partials/rental/product/option.php:90
+msgid "Added"
+msgstr "Ki"
+
+#: partials/single-car/car-actions.php:31
+msgid "ADDED: "
+msgstr ""
+
+#: partials/single-car-listing/car-price-title.php:54
+#, php-format
+msgid "ADDED: %s"
+msgstr "KI: %s"
+
+#: partials/compare.php:367
+msgid "Additional features"
+msgstr "További jellemzők"
+
+#: woocommerce/single-product/tabs/additional-information.php:25
+msgid "Additional Information"
+msgstr "További Információk"
+
+#: woocommerce/checkout/form-shipping.php:83
+msgid "Additional information"
+msgstr "További információk"
+
+#: partials/rental/wizard-nav/nav-step-2.php:43
+#: partials/rental/wizard-nav/nav-step-2.php:45
+msgid "Addons"
+msgstr "Addons"
+
+#: ulisting/account/edit-profile.php:103
+#: woocommerce/myaccount/my-address.php:87
+msgid "Address"
+msgstr "Cím"
+
+#: woocommerce/order/tracking.php:22
+msgid "ago"
+msgstr "ezelőtt"
+
+#: inc/helpers.php:29 inc/setup.php:89
+msgid "AIRCRAFTS"
+msgstr "REPÜLŐGÉPEK"
+
+#: listings/filter/sidebar-mobile.php:185
+msgid "Aircrafts"
+msgstr ""
+
+#: inc/custom.php:6328
+msgid "Aircrafts icons"
+msgstr ""
+
+#: inc/value_my_car/admin-page.php:52
+#: partials/single-car-motorcycle/tabs.php:31
+#: partials/user/private/user-inventory.php:35
+#: ulisting/account/my-listing.php:78
+msgid "All"
+msgstr "Összes"
+
+#: inc/tgm/tgm-plugin-activation.php:3398
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:3404
+msgid "All installations have been completed."
+msgstr ""
+
+#: partials/user/private/user-favourite.php:27
+#: partials/user/private/user-inventory.php:24
+#: partials/user/user-public-profile.php:71
+msgid "All listing types"
+msgstr "Minden lista típusok"
+
+#: partials/user/dealer-inventory.php:55
+msgid "All Listings"
+msgstr "Összes Listázása"
+
+#: partials/magazine/content/title_box_magazine_archive.php:29
+msgid "All News"
+msgstr "Az Összes Hír"
+
+#: inc/tgm/tgm-plugin-activation.php:407
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: ulisting/pricing-plan/payment.php:72 ulisting/pricing-plan/payment.php:101
+msgid "All transactions are secure and encrypted."
+msgstr "Minden tranzakciót biztonságos, titkosított."
+
+#: listings/add_car/registration.php:4
+msgid "Already Registered? Members"
+msgstr "Már Regisztrált? Tagok"
+
+#: ulisting/account/payment-history.php:34
+msgid "Amount"
+msgstr "Összeg"
+
+#: partials/rental/common/coupon.php:14
+msgid "amount"
+msgstr "összeg"
+
+#: inc/tgm/tgm-plugin-activation.php:3391
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: woocommerce/order/tracking.php:25
+msgid "and was completed"
+msgstr "sikeres"
+
+#: woocommerce/myaccount/form-login.php:184
+msgid "Anti-spam"
+msgstr "Anti-spam"
+
+#: inc/value_my_car/admin-page.php:73
+#: listings/add_car/step_1_additional_fields.php:81
+#: listings/add_car/step_5.php:30
+msgid "Apply"
+msgstr "Alkalmazni"
+
+#: woocommerce/cart/cart.php:142
+msgid "Apply Coupon"
+msgstr "Alkalmazni Kupon"
+
+#: partials/rental/common/coupon-form.php:9
+msgid "Apply coupon"
+msgstr "Alkalmazni kupon"
+
+#: inc/tgm/tgm-plugin-activation.php:2410
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: partials/blog/content.php:175 partials/magazine/main-interview.php:82
+#: partials/magazine/main.php:87
+msgid "Author:"
+msgstr "Szerző:"
+
+#: inc/helpers.php:28 inc/setup.php:77
+msgid "AUTO PARTS"
+msgstr "AUTÓALKATRÉSZ"
+
+#: inc/custom.php:6337
+msgid "Auto Parts icons"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Automotive, Cars, Vehicle, Boat Dealership, Classifieds WordPress Theme by "
+"StylemixThemes."
+msgstr ""
+"Gépjármű, Autó, Jármű, Hajó, Kereskedés, Apróhirdetések WordPress Téma "
+"StylemixThemes."
+
+#: woocommerce/myaccount/my-downloads.php:32
+msgid "Available downloads"
+msgstr "Elérhető letöltések"
+
+#: woocommerce/cart/cart.php:83
+msgid "Available on backorder"
+msgstr "Elérhető on backorder"
+
+#: inc/tgm/tgm-plugin-activation.php:2438
+msgid "Available version:"
+msgstr ""
+
+#: inc/woocommerce_setups_rental.php:480
+msgid "Availble payment method"
+msgstr "Availble fizetési mód"
+
+#: ulisting/account/edit-profile.php:33
+msgid "Avatar"
+msgstr "Avatar"
+
+#: partials/trade-in.php:335 partials/trade-in.php:336
+#: partials/trade-in.php:364 partials/trade-in.php:365
+#: partials/trade-in.php:796 partials/trade-in.php:797
+#: partials/trade-in.php:825 partials/trade-in.php:826
+#: partials/trade-in.php:1238 partials/trade-in.php:1239
+#: partials/trade-in.php:1267 partials/trade-in.php:1268
+#: woocommerce/single-product-reviews.php:116
+msgid "Average"
+msgstr "Korának megfelelő"
+
+#: partials/user/dealer-reviews.php:12
+msgid "Average rating"
+msgstr "Az átlagos értékelés"
+
+#: partials/user/dealer-reviews.php:24
+#, php-format
+msgid "Based on %d %s"
+msgstr "Az alapján, %d %s"
+
+#: woocommerce/single-product-reviews.php:80
+#, php-format
+msgid "Be the first to review &ldquo;%s&rdquo;"
+msgstr "Az első, hogy review \"%s\""
+
+#: partials/user/dealer-reviews.php:92 partials/user/dealer-reviews.php:96
+msgid "Be the first to write a review!"
+msgstr "Az első, hogy írja meg a véleményét!"
+
+#: partials/user/private/become-dealer.php:222
+#: partials/user/private/mobile/user-profile.php:104
+#: partials/user/private/user.php:60
+msgid "Become a dealer"
+msgstr "Lesz egy kereskedő"
+
+#: inc/tgm/tgm-plugin-activation.php:397
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/tgm-plugin-activation.php:387
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/tgm-plugin-activation.php:392
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: partials/trade-in.php:340 partials/trade-in.php:341
+#: partials/trade-in.php:369 partials/trade-in.php:370
+#: partials/trade-in.php:801 partials/trade-in.php:802
+#: partials/trade-in.php:830 partials/trade-in.php:831
+#: partials/trade-in.php:1243 partials/trade-in.php:1244
+#: partials/trade-in.php:1272 partials/trade-in.php:1273
+msgid "Below Average"
+msgstr "Átlag Alatti"
+
+#: woocommerce/content-product.php:70
+msgid "Best Seller Product"
+msgstr "A Legjobb Termék Eladó"
+
+#: partials/modals/test-drive.php:47
+msgid "Best time"
+msgstr "Időpont"
+
+#: woocommerce/checkout/form-billing.php:29
+msgid "Billing &amp; Shipping"
+msgstr "Számlázási & Szállítás"
+
+#: woocommerce/myaccount/my-address.php:32
+#: woocommerce/myaccount/my-address.php:38
+#: woocommerce/order/order-details-customer.php:65
+msgid "Billing address"
+msgstr "Számlázási cím"
+
+#: woocommerce/checkout/form-billing.php:33
+msgid "Billing details"
+msgstr "Számlázási adatok"
+
+#: woocommerce/order/form-tracking.php:37
+msgid "Billing email"
+msgstr "Számlázási e-mail"
+
+#: partials/trade-in.php:1100
+msgid "Boat Condition"
+msgstr "Hajó Állapota"
+
+#: partials/trade-in.php:1093
+msgid "Boat Information"
+msgstr "Hajó Információk"
+
+#: partials/trade-in.php:973 partials/trade-in.php:1143
+msgid "Boat type"
+msgstr "Hajó típusa"
+
+#: listings/filter/sidebar-mobile.php:183
+msgid "Boats"
+msgstr ""
+
+#: inc/helpers.php:25 inc/setup.php:59
+msgid "BOATS DEALERSHIP"
+msgstr "A HAJÓK KERESKEDÉS"
+
+#: inc/custom.php:6346
+msgid "Boats icons"
+msgstr ""
+
+#: inc/setup.php:602
+msgid "Bottom menu"
+msgstr "Alsó menü"
+
+#: listings/modern_filter/filters/images.php:63
+msgid "Brand"
+msgstr "Márka"
+
+#: ulisting/account/my-plans/list.php:89
+msgid "But you can buy them."
+msgstr "De meg lehet vásárolni őket."
+
+#: listings/loop/classified/list/title_price.php:31
+#: partials/single-car/car-price.php:116
+msgid "BUY CAR ONLINE"
+msgstr "VÁSÁRLÁS AUTÓ ONLINE"
+
+#: partials/single-car/car-price.php:68
+msgid "BUY CAR ONLINE:"
+msgstr "VÁSÁRLÁS AUTÓ ONLINE:"
+
+#: ulisting/pricing-plan/list.php:32 ulisting/pricing-plan/list.php:64
+msgid "Buy Now"
+msgstr "Vásárlás Most"
+
+#: listings/loop/default/grid/title_price.php:16
+msgid "BUY ONLINE"
+msgstr "VÁSÁRLÁS ONLINE"
+
+#: ulisting/account/my-plans/list.php:91 ulisting/add-listing/form.php:180
+#: ulisting/add-listing/form.php:241 ulisting/pricing-plan/payment.php:93
+msgid "Buy plan"
+msgstr "Vásárlás terv"
+
+#: inc/custom.php:2169 partials/user/dealer-single-review.php:11
+#: partials/user/dealer-write-review.php:43
+msgid "Buying Process"
+msgstr "Vásárlási Folyamat"
+
+#: partials/user/dealer-single-review.php:104
+msgid "By"
+msgstr "Által"
+
+#: woocommerce/content-widget-reviews.php:33
+#: woocommerce/content-widget-reviews.php:46
+#, php-format
+msgid "by %s"
+msgstr "%s"
+
+#: partials/trade-in.php:922 partials/trade-in.php:1365
+msgid ""
+"By submitting this form, you will be requesting trade-in value at no "
+"obligation and\n"
+"\t\twill be contacted within 48 hours by a sales representative."
+msgstr ""
+"Ennek az űrlapnak az elküldésével Ön kötelezettség nélkül ajánlatot tesz "
+"cserére.\n"
+"Munkatársunk 48 órán belül felveszi mindkét féllel a kapcsolatot."
+
+#: partials/trade-in.php:491
+msgid ""
+"By submitting this form, you will be requesting trade-in value at no "
+"obligation and will be contacted within 48 hours by a sales representative."
+msgstr ""
+"Ennek az űrlapnak az elküldésével Ön kötelezettség nélkül ajánlatot tesz "
+"cserére.\n"
+"Munkatársunk 48 órán belül felveszi mindkét féllel a kapcsolatot."
+
+#: partials/modals/car-calculator.php:92
+#: partials/single-car-boats/boats-calculator.php:58
+#: partials/single-car/car-calculator.php:74
+msgid "Calculate"
+msgstr "Számítsuk ki"
+
+#: partials/modals/car-calculator.php:9
+msgid "Calculate Payment"
+msgstr "Kiszámítja A Fizetési"
+
+#: ulisting/custom/widget/widget_dealer_info.php:52
+msgid "Call Free 24/7"
+msgstr "Hívja Ingyen 24/7"
+
+#: partials/user/private/user-inventory.php:9
+#: partials/user/private/user-plans.php:124
+#: ulisting/account/my-plans/detail.php:83
+#: woocommerce/myaccount/my-orders.php:98
+msgid "Cancel"
+msgstr "Mégse"
+
+#: inc/value_my_car/admin-page.php:90
+#: partials/rental/common/order-info-empty.php:7
+msgid "Car"
+msgstr "Autó"
+
+#: inc/email_template_manager/email_template_manager.php:18
+msgid "Car Added"
+msgstr "Autó Ki"
+
+#: inc/email_template_manager/email_template_manager.php:26
+msgid "Car Approved"
+msgstr "Autó Jóváhagyott"
+
+#: listings/loop/default/list/features.php:121
+#: partials/listing-cars/listing-directive-list-loop-actions.php:87
+#: partials/listing-cars/listing-list-loop-actions.php:85
+#: partials/single-aircrafts/action-bar.php:94
+#: partials/single-car-boats/boats-actions.php:78
+#: partials/single-car/car-actions.php:90
+msgid "Car brochure"
+msgstr "Autó kiadvány"
+
+#: inc/helpers.php:15 inc/setup.php:11
+msgid "CAR DEALERSHIP ONE"
+msgstr "AUTÓKERESKEDÉS EGY"
+
+#: inc/helpers.php:16 inc/setup.php:17
+msgid "CAR DEALERSHIP TWO"
+msgstr "AUTÓKERESKEDÉS KÉT"
+
+#: partials/single-car-listing/car-main-four.php:24
+#: partials/single-car-listing/car-main.php:21
+msgid "Car Details"
+msgstr "Autó Adatai"
+
+#: inc/stm_single_dealer.php:10
+msgid "Car in stock"
+msgstr "Autó raktáron"
+
+#: partials/trade-in.php:136 partials/trade-in.php:657
+msgid "Car Information"
+msgstr "Gépjármű Adatok"
+
+#: inc/helpers.php:27 inc/setup.php:71
+msgid "CAR MAGAZINE"
+msgstr "AUTÓ MAGAZIN"
+
+#: inc/woocommerce_setups_rental.php:37
+msgid "Car Option"
+msgstr "Autó Lehetőség"
+
+#: partials/single-car/car-review_rating.php:18
+msgid "Car Overview"
+msgstr ""
+
+#: inc/helpers.php:26 inc/setup.php:65
+msgid "CAR REPAIR SERVICE"
+msgstr "AUTÓ JAVÍTÁSI SZOLGÁLTATÁS"
+
+#: inc/email_template_manager/email_template_manager.php:16
+msgid "Car Trade In"
+msgstr "Autó Kereskedelem"
+
+#: listings/filter/sidebar-mobile.php:187
+msgid "Cars"
+msgstr ""
+
+#: inc/custom.php:4362 listings/filter/actions.php:3
+msgid "Cars for sale"
+msgstr "Autók eladó"
+
+#: listings/filter/inventory/items-empty.php:38
+msgid "Cars found in other locations"
+msgstr ""
+
+#: inc/stm_single_dealer.php:8
+msgid "Cars in stock"
+msgstr "Autók raktáron"
+
+#: partials/header/header-car_dealer.php:169
+#: partials/header/header-listing.php:146 partials/header/header-nav.php:57
+#: partials/header/parts/mobile_menu_items.php:38
+msgid "Cart"
+msgstr "Kosár"
+
+#: inc/custom.php:68
+msgid "Cart 2"
+msgstr ""
+
+#: woocommerce/cart/cart-totals.php:29
+msgid "Cart totals"
+msgstr "Kosárban összesen"
+
+#: ulisting/add-listing/form.php:50
+msgid "Category"
+msgstr "Kategória"
+
+#: partials/blog/content.php:126
+msgid "Category:"
+msgstr "Kategória:"
+
+#: partials/user/private/dealer-settings.php:583
+#: partials/user/private/user-settings.php:129
+msgid "Change password"
+msgstr "Jelszó módosítása"
+
+#: partials/single-car-listing/car-dealer.php:90
+#: partials/single-car-listing/car-dealer.php:157
+msgid "Chat via WhatsApp"
+msgstr "Chat WhatsApp-on keresztül"
+
+#: ulisting/pricing-plan/payment.php:31
+msgid "Checkout"
+msgstr "Pénztár"
+
+#: inc/custom.php:4153 inc/custom.php:4231
+msgid "Choose"
+msgstr ""
+
+#: partials/user/private/become-dealer.php:242
+#: partials/user/private/dealer-settings.php:422
+#: partials/user/private/dealer-settings.php:458
+#: partials/user/private/user-settings.php:63
+msgid "Choose file"
+msgstr "Válasszon fájlt"
+
+#: partials/trade-in.php:267 partials/trade-in.php:268
+#: partials/trade-in.php:731 partials/trade-in.php:732
+#: partials/trade-in.php:1170 partials/trade-in.php:1171
+msgid "Choose file..."
+msgstr "Válasszon fájlt"
+
+#: inc/woocommerce_setups_rental.php:481
+msgid ""
+"Choose payment method available only for this variable product. If this "
+"product will be in cart, all other payment methods will be disabled on "
+"checkout page."
+msgstr ""
+"Válassza ki a fizetési módot csak akkor érhető el, ez a változó termék. Ha a "
+"termék a kosárba, minden más fizetési módot is le lesz tiltva, a pénztár "
+"oldalon."
+
+#: listings/add_car/step_7.php:13
+msgid "Choose plan"
+msgstr "Válasszon terv"
+
+#: partials/listing-cars/listing-grid-loop-magazine.php:46
+#: woocommerce/myaccount/my-address.php:91
+msgid "City"
+msgstr "Város"
+
+#: partials/single-car-boats/boats-mpg.php:12
+#: partials/single-car/car-mpg.php:12
+msgid "city mpg"
+msgstr "város, mpg"
+
+#: inc/helpers.php:17 inc/setup.php:23
+msgid "CLASSIFIED LISTING"
+msgstr "TITKOS LISTA"
+
+#: inc/helpers.php:18 inc/setup.php:29
+msgid "CLASSIFIED LISTING 2"
+msgstr "TITKOS LISTA 2"
+
+#: inc/helpers.php:19 inc/setup.php:35
+msgid "CLASSIFIED LISTING 3"
+msgstr "TITKOS LISTA 3"
+
+#: inc/helpers.php:20 inc/setup.php:83
+msgid "CLASSIFIED LISTING 4"
+msgstr "TITKOS TŐZSDEI 4"
+
+#: inc/helpers.php:21
+msgid "CLASSIFIED LISTING 5"
+msgstr "TITKOS LISTA 5"
+
+#: inc/helpers.php:22
+msgid "CLASSIFIED LISTING 6"
+msgstr "TITKOS TŐZSDEI 6"
+
+#: partials/trade-in.php:330 partials/trade-in.php:331
+#: partials/trade-in.php:359 partials/trade-in.php:360
+#: partials/trade-in.php:791 partials/trade-in.php:792
+#: partials/trade-in.php:820 partials/trade-in.php:821
+#: partials/trade-in.php:1233 partials/trade-in.php:1234
+#: partials/trade-in.php:1262 partials/trade-in.php:1263
+msgid "Clean"
+msgstr "Megkímélt"
+
+#: ulisting/filter/stm_search_form_advanced.php:35
+msgid "Clear all"
+msgstr "Összes törlése"
+
+#: inc/modals.php:93
+msgid "Close"
+msgstr "Közel"
+
+#: partials/listing-cars/listing-grid-loop-magazine.php:69
+#: partials/single-car/car-review_rating.php:47
+msgid "Comfort"
+msgstr "Kényelem"
+
+#: inc/custom.php:4664
+msgctxt "Comma-separated list of search stopwords in your language"
+msgid ""
+"about,an,are,as,at,be,by,com,for,from,how,in,is,it,of,on,or,that,the,this,to,"
+"was,what,when,where,who,will,with,www"
+msgstr ""
+
+#: comments.php:28
+msgid "Comment navigation"
+msgstr "Hozzászólás navigáció"
+
+#: partials/trade-in.php:37 partials/trade-in.php:464 partials/trade-in.php:550
+#: partials/trade-in.php:895 partials/trade-in.php:984
+#: partials/trade-in.php:1338
+msgid "Comments"
+msgstr "Megjegyzések (Kérem itt fejtse ki pár mondatban a csere elképzelését)"
+
+#: comments.php:45
+msgid "Comments are closed."
+msgstr "Hozzászólások lezárva."
+
+#: woocommerce/myaccount/my-address.php:83
+msgid "Company"
+msgstr "Cég"
+
+#: partials/user/private/become-dealer.php:67
+msgid "Company license"
+msgstr "Vállalati licenc"
+
+#: ulisting/account/edit-profile.php:75
+msgid "Company Name"
+msgstr "Cég Neve"
+
+#: inc/user-extra.php:137 partials/user/private/become-dealer.php:66
+#: partials/user/private/become-dealer.php:261
+#: partials/user/private/dealer-settings.php:529
+msgid "Company name"
+msgstr "Cég neve"
+
+#: partials/user/private/dealer-settings.php:477
+msgid "Company Website URL"
+msgstr "Cég Honlapja URL"
+
+#: partials/compare-notification.php:19 partials/compare.php:23
+#: partials/header/header-car_dealer.php:162
+#: partials/header/header-car_magazine.php:82
+#: partials/header/header-car_magazine.php:121
+#: partials/header/header-classified-five/header.php:107
+#: partials/header/header-ev-dealer/header.php:199
+#: partials/header/header-listing.php:142 partials/header/header-nav.php:43
+#: partials/header/parts/compare.php:11
+#: partials/header/parts/mobile_menu_items.php:57
+#: partials/listing-cars/motos/grid.php:108
+#: partials/listing-cars/motos/list.php:192
+#: partials/listing-cars/motos/moto-single-grid.php:157
+#: partials/single-car-motorcycle/car-gallery.php:48
+msgid "Compare"
+msgstr "Összehasonlítás"
+
+#: listings/loop/default/list/features.php:101
+msgid "compare"
+msgstr "összehasonlítás"
+
+#: partials/compare.php:19
+msgid "Compare Boats"
+msgstr "Hasonlítsa Össze A Hajókat,"
+
+#: ulisting/listing-compare/compare-page.php:10
+msgid "COMPARE ITEMS"
+msgstr "HASONLÍTSA ÖSSZE TÉTELEK"
+
+#: partials/compare.php:16
+msgid "Compare Vehicles"
+msgstr "Hasonlítsa Össze Járművek"
+
+#: woocommerce/myaccount/form-edit-account.php:87
+msgid "Confirm new password"
+msgstr "Új jelszó megerősítése"
+
+#: ulisting/account/edit-profile.php:170 ulisting/account/edit-profile.php:171
+msgid "Confirmation new password"
+msgstr "Új jelszó megerősítése"
+
+#: partials/user/private/dealer-settings.php:59
+msgid "Confirmation password is wrong"
+msgstr "A megerősítés a jelszó nem megfelelő"
+
+#: partials/trade-in.php:150 partials/trade-in.php:671
+#: partials/trade-in.php:1107
+msgid "Contact details"
+msgstr "Elérhetőségek"
+
+#: woocommerce/order/order-again.php:29
+msgid "Contact Us"
+msgstr "Lépjen Velünk Kapcsolatba"
+
+#: partials/rental/common/order-info-accept.php:8
+msgid "Continue"
+msgstr "Tovább"
+
+#: partials/blog/content-grid-loop.php:87 partials/blog/grid-loop.php:48
+msgid "Continue reading"
+msgstr "Continue reading"
+
+#: woocommerce/checkout/thankyou.php:159
+msgid "Continue Shopping"
+msgstr "Továbbra Is Vásárolni"
+
+#: woocommerce/myaccount/my-address.php:71
+msgid "Country"
+msgstr "Ország"
+
+#: partials/rental/common/coupon-form.php:5
+#: partials/rental/common/coupon.php:12 woocommerce/cart/cart.php:141
+msgid "Coupon code"
+msgstr "Kupon kód"
+
+#: partials/rental/common/coupon.php:8 partials/rental/common/coupon.php:49
+msgid "Coupons"
+msgstr "Kuponok"
+
+#: ulisting/add-listing/add.php:27
+msgid "Create"
+msgstr "Létre"
+
+#: woocommerce/checkout/form-billing.php:78
+msgid ""
+"Create an account by entering the information below. If you are a returning "
+"customer please login at the top of the page."
+msgstr ""
+"Hozzon létre egy fiókot megadásával az alábbi információkat. Ha ön "
+"visszatérő vásárló kérjük, jelentkezzen be a lap tetejére."
+
+#: woocommerce/checkout/form-billing.php:67
+msgid "Create an account?"
+msgstr "Hozzon létre egy fiókot?"
+
+#: ulisting/custom/add_listing_step_nav.php:23
+msgid "Create listing"
+msgstr "Lista létrehozása"
+
+#: ulisting/account/my-plans/list.php:36
+#: ulisting/account/payment-history.php:35
+msgid "Created"
+msgstr "Létrehozott"
+
+#: woocommerce/myaccount/orders.php:63
+msgid "Created Date"
+msgstr "Létrehozás dátuma"
+
+#: partials/top-bar-auto-parts.php:50
+msgid "Currency "
+msgstr ""
+
+#. translators: %s: Selected currency.
+#: inc/multiple_currencies.php:29
+#, php-format
+msgid "Currency (%s)"
+msgstr "Valuta (%s)"
+
+#: hb_templates/elements/multi-currency/multi-currency.php:22
+msgid "Currency: "
+msgstr ""
+
+#: partials/user/private/dealer-settings.php:658
+#: partials/user/private/user-settings.php:215
+msgid "Current Password"
+msgstr "Jelenlegi jelszó"
+
+#: woocommerce/myaccount/form-edit-account.php:68
+msgid "Current password"
+msgstr "Jelenlegi jelszó"
+
+#: woocommerce/myaccount/form-edit-account.php:72
+msgid "Current password (leave blank to leave unchanged)"
+msgstr "Jelenlegi jelszó (hagyd üresen ha nem kívánod módosítani)"
+
+#: partials/user/private/dealer.php:70 partials/user/private/dealer.php:111
+#: partials/user/private/mobile/dealer-profile.php:41
+#: partials/user/private/mobile/dealer-profile.php:75
+#: partials/user/private/mobile/user-profile.php:57
+#: partials/user/private/mobile/user-profile.php:89
+#: partials/user/private/user.php:87 partials/user/private/user.php:128
+msgid "Current Plan"
+msgstr "Előfizetésed"
+
+#: listings/add_car/price_templates/custom_label.php:4
+msgid "Custom label instead of price"
+msgstr "Egyéni címke helyett ár"
+
+#: woocommerce/order/order-details-customer.php:26
+msgid "Customer Details"
+msgstr "Vásárlói adatok"
+
+#: inc/custom.php:2167 partials/user/dealer-single-review.php:10
+#: partials/user/dealer-write-review.php:42
+msgid "Customer Service"
+msgstr "Ügyfélszolgálat"
+
+#: ulisting/account/navigation.php:23
+msgid "Dashboard"
+msgstr "Műszerfal"
+
+#: woocommerce/myaccount/my-orders.php:30
+#: woocommerce/myaccount/my-orders.php:56
+#: woocommerce/myaccount/my-orders.php:75
+msgid "Date"
+msgstr "Dátum"
+
+#: woocommerce/checkout/thankyou.php:63
+msgid "Date:"
+msgstr "Dátum:"
+
+#: inc/rental/DiscountByDays.php:154 inc/rental/DiscountByDays.php:191
+#: inc/rental/PriceForQuantityDays.php:266
+#: inc/rental/PriceForQuantityDays.php:312
+msgid "Days"
+msgstr "Nap"
+
+#: inc/woocommerce_setups.php:112
+msgid "Dealer"
+msgstr "Kereskedő"
+
+#: partials/user/private/dealer.php:53
+#: partials/user/private/mobile/dealer-profile.php:106
+msgid "Dealer Contact Phone"
+msgstr "Kereskedő kapcsolattartó telefonszáma"
+
+#: partials/user/private/dealer.php:60
+#: partials/user/private/mobile/dealer-profile.php:114
+msgid "Dealer Email"
+msgstr "Kereskedő E-Mail"
+
+#: inc/user-extra.php:181
+msgid "Dealer Image"
+msgstr "Kereskedő Kép"
+
+#: inc/user-extra.php:190
+msgid "Dealer image(stores URL and path to image)"
+msgstr "Kereskedő kép(üzletek URL-t, majd utat kép)"
+
+#: partials/user/private/dealer-settings.php:523
+msgid "Dealer Information"
+msgstr "Kereskedő Információk"
+
+#: partials/user/dealer-inventory.php:26
+msgid "Dealer Inventory"
+msgstr "Osztó Készlet"
+
+#: inc/user-extra.php:195
+msgid "Dealer Location"
+msgstr "Osztó Helye"
+
+#: inc/user-extra.php:201
+msgid "Dealer location address"
+msgstr "Kereskedő helyszín címe"
+
+#: inc/user-extra.php:205
+msgid "Dealer location latitude"
+msgstr "Kereskedő hely szélesség"
+
+#: inc/user-extra.php:209
+msgid "Dealer location longitude"
+msgstr "Osztó helyét hosszúság"
+
+#: inc/user-extra.php:167
+msgid "Dealer Logo"
+msgstr "Kereskedő Logó"
+
+#: inc/user-extra.php:176
+msgid "Dealer logo(stores URL and path to image)"
+msgstr "Kereskedő logó(üzletek URL-t, majd utat kép)"
+
+#: partials/user/dealer-reviews.php:9
+msgid "Dealer Rating"
+msgstr "Kereskedő Értékelés"
+
+#: partials/user/dealer-public-profile.php:149
+msgid "Dealer Reviews"
+msgstr "Kereskedő Vélemények"
+
+#: inc/user-extra.php:119
+msgid "Dealer Settings"
+msgstr "Kereskedő Beállítások"
+
+#: partials/user/dealer-public-profile.php:143
+msgid "Dealer's Inventory"
+msgstr "Osztó Készlet"
+
+#: inc/user-filter.php:227
+msgid "Dealerships"
+msgstr "Kereskedések"
+
+#: inc/user-filter.php:224
+msgid "Dealerships near"
+msgstr "Kereskedések közelében"
+
+#: inc/custom.php:6319
+msgid "Default icons"
+msgstr ""
+
+#: inc/setup.php:662
+msgid "Default sidebar for Single Boat Page (Boats layout)"
+msgstr "Alapértelmezett oldalsáv, az Egyetlen Hajó Oldal (Hajók, elrendezés)"
+
+#: inc/setup.php:649
+msgid "Default sidebar for Single Car Page (Listing layout)"
+msgstr "Alapértelmezett oldalsáv Egyetlen Autó Oldal (Lista elrendezés)"
+
+#: partials/user/private/user-inventory.php:4
+#: partials/user/private/user-inventory.php:8
+#: ulisting/account/my-listing.php:146 woocommerce/cart/cart.php:39
+msgid "Delete"
+msgstr "Törlés"
+
+#: partials/user/private/demo-alert.php:15
+msgid "Demo mode active"
+msgstr "A Demo üzemmód aktív"
+
+#: woocommerce/single-product/tabs/description.php:25
+msgid "Description"
+msgstr "Leírás"
+
+#: inc/value_my_car/admin-page.php:91
+msgid "Details"
+msgstr "Részletek"
+
+#: partials/listing-cars/listing-list-owner-actions.php:125
+msgid "Disable"
+msgstr "Inaktiválás"
+
+#: partials/listing-cars/listing-list-owner-actions.php:25
+#: partials/user/private/user-favourite.php:122
+#: partials/user/private/user-inventory.php:37
+msgid "Disabled"
+msgstr "Ez a hirdetés jelenleg nem jelenik meg a keresési találatok között."
+
+#: partials/rental/common/order-info.php:280
+msgid "DISCOUNT"
+msgstr "KEDVEZMÉNY"
+
+#: inc/rental/DiscountByDays.php:164 inc/rental/DiscountByDays.php:200
+#: partials/rental/main-shop/promo-popup.php:125
+msgid "Discount"
+msgstr "Kedvezmény"
+
+#: inc/rental/PricePerHour.php:190
+msgid "Discount By Days"
+msgstr "Akciós Nap"
+
+#: partials/rental/common/order-info.php:272
+msgid "Discount program"
+msgstr "Kedvezmény program"
+
+#: partials/rental/common/order-info.php:192
+#, php-format
+msgid ""
+"Discount: <span class=\"show-discount-popup\">%s Days and more %s sale</span>"
+msgstr ""
+
+#: inc/woocommerce_setups_rental.php:1355
+msgid "Discounts:"
+msgstr "Kedvezmények:"
+
+#: partials/user/private/demo-alert.php:23
+msgid "Dismiss"
+msgstr "Elvetéséhez"
+
+#: inc/tgm/tgm-plugin-activation.php:408
+msgid "Dismiss this notice"
+msgstr ""
+
+#: woocommerce/myaccount/form-edit-account.php:47
+msgid "Display name"
+msgstr "Megjelenítési név"
+
+#: inc/user-filter.php:224 inc/user-filter.php:227
+msgid "Displaying"
+msgstr "Megjelenítése"
+
+#: inc/user-filter.php:204
+msgid "Displaying Dealerships near"
+msgstr "Megjelenítése Kereskedések közelében"
+
+#: inc/user-filter.php:34
+msgid "Displaying Local Car Dealerships"
+msgstr "Megjelenítése A Helyi Autó Kereskedések"
+
+#: listings/loop/default/list/options.php:77
+#: partials/listing-cars/listing-list-directory-loop-animate.php:218
+msgid "Distance"
+msgstr "Távolság"
+
+#: inc/custom.php:5508
+msgid "Distance : nearby"
+msgstr ""
+
+#: inc/stm-ajax.php:605
+msgid "Do not cheat"
+msgstr "Ne csald"
+
+#: inc/stm-ajax.php:547
+msgid "Do not cheat!"
+msgstr "Ne csald meg!"
+
+#: partials/user/private/user-inventory.php:106
+msgid "Do you want to delete Listing images permanently?"
+msgstr "Törli Tőzsdei képek véglegesen?"
+
+#: ulisting/custom/add_listing_step_nav.php:27
+msgid "Done"
+msgstr "Kész"
+
+#: partials/modals/car-calculator.php:87
+#: partials/single-car-boats/boats-calculator.php:53
+#: partials/single-car/car-calculator.php:65
+msgid "Down Payment"
+msgstr "Előleg"
+
+#: partials/modals/car-calculator.php:186
+#: partials/single-car-boats/boats-calculator.php:150
+#: partials/single-car/car-calculator.php:166
+msgid "Down payment can not be more than vehicle price"
+msgstr "Előleg nem lehet több, mint a jármű ára"
+
+#: listings/loop/default/list/features.php:118
+#: partials/listing-cars/listing-directive-list-loop-actions.php:84
+#: partials/listing-cars/listing-list-loop-actions.php:82
+#: partials/single-aircrafts/action-bar.php:91
+#: partials/single-car-boats/boats-actions.php:75
+#: partials/single-car-listing/car-gallery.php:77
+#: partials/single-car/car-actions.php:87
+msgid "Download brochure"
+msgstr "Prospektus letöltés"
+
+#: ulisting/account/my-listing.php:89
+msgid "Draft"
+msgstr "Tervezet"
+
+#: inc/woocommerce_setups_rental.php:389
+msgid "Driver license"
+msgstr "Jogosítvány"
+
+#: inc/woocommerce_setups_rental.php:534
+#: partials/rental/wizard-nav/nav-step-1.php:38
+msgid "Drop off"
+msgstr "Lehull"
+
+#: ulisting/pricing-plan/list.php:28 ulisting/pricing-plan/list.php:60
+#: ulisting/pricing-plan/payment.php:49
+msgid "Duration"
+msgstr "Időtartam"
+
+#: inc/custom.php:233
+#, php-format
+msgid "E-mail %s"
+msgstr ""
+
+#: partials/listing-cars/listing-list-owner-actions.php:133
+#: woocommerce/myaccount/my-address.php:126
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: ulisting/account/dashboard.php:37
+msgid "Edit account"
+msgstr "Edit account"
+
+#: ulisting/add-listing/add-listing.php:31
+msgid "Edit Item"
+msgstr "Elem Szerkesztése"
+
+#: listings/add_car/check_user.php:115 listings/add_car/user_info.php:50
+#: listings/add_car/user_info.php:123
+msgid "Edit Listing"
+msgstr "Befejeztem"
+
+#: ulisting/add-listing/edit.php:18
+msgid "Edit listing"
+msgstr "Szerkesztés lista"
+
+#: inc/helpers.php:14 inc/setup.php:5
+msgid "ELECTRIC VEHICLE DEALERSHIP"
+msgstr "ELEKTROMOS JÁRMŰ KERESKEDÉSBEN"
+
+#: inc/setup.php:119
+msgid "ELEMENTOR CAR DEALERSHIP ONE"
+msgstr "ELEMENTOR AUTÓKERESKEDÉS EGY"
+
+#: inc/setup.php:155
+msgid "ELEMENTOR CAR DEALERSHIP ONE RTL"
+msgstr "ELEMENTOR AUTÓKERESKEDÉS EGY RTL"
+
+#: inc/setup.php:131
+msgid "ELEMENTOR CAR DEALERSHIP TWO"
+msgstr "ELEMENTOR AUTÓKERESKEDÉS KÉT"
+
+#: inc/setup.php:137
+msgid "ELEMENTOR CLASSIFIED FOUR"
+msgstr "ELEMENTOR TITKOS NÉGY"
+
+#: inc/setup.php:125
+msgid "ELEMENTOR CLASSIFIED ONE"
+msgstr "ELEMENTOR MINŐSÍTETT EGY"
+
+#: inc/setup.php:143
+msgid "ELEMENTOR CLASSIFIED THREE"
+msgstr "ELEMENTOR MINŐSÍTETT HÁROM"
+
+#: inc/setup.php:149
+msgid "ELEMENTOR CLASSIFIED TWO"
+msgstr ""
+
+#: inc/setup.php:113
+msgid "ELEMENTOR LISTING FIVE"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:152
+msgid "EMAIL"
+msgstr "E-MAIL"
+
+#: inc/custom.php:5429 partials/modals/get-car-price.php:25
+#: partials/modals/test-drive.php:33 partials/modals/trade-offer.php:37
+#: partials/user/private/dealer-settings.php:509
+#: ulisting/account/edit-profile.php:66 ulisting/account/register.php:56
+#: woocommerce/single-product-reviews.php:93
+msgid "Email"
+msgstr "E-mail"
+
+#: listings/add_car/registration.php:46
+msgid "Email *"
+msgstr "E-mail *"
+
+#: partials/trade-in.php:448 partials/trade-in.php:881
+#: partials/trade-in.php:1324
+msgid "Email Address"
+msgstr "E-Mail Cím"
+
+#: woocommerce/myaccount/form-edit-account.php:55
+#: woocommerce/myaccount/form-login.php:161
+msgid "Email address"
+msgstr "E-mail cím"
+
+#: inc/user-extra.php:20
+msgid "Email address is visible to anyone"
+msgstr "E-mail cím a mindenki számára látható."
+
+#: inc/email_template_manager/email_template_manager.php:4
+#: inc/email_template_manager/main.php:16
+msgid "Email Template Manager"
+msgstr "E-Mail Sablon Menedzser"
+
+#: inc/user-extra.php:15
+msgid "Email visibility"
+msgstr "E-mail láthatóság"
+
+#: woocommerce/order/form-tracking.php:37
+msgid "Email you used during checkout."
+msgstr "E-mailben során használt pénztár."
+
+#: partials/user/private/user-settings.php:111
+msgid "Email*"
+msgstr "E-mail*"
+
+#: woocommerce/checkout/thankyou.php:69
+#: woocommerce/order/order-details-customer.php:38
+msgid "Email:"
+msgstr "E-mail:"
+
+#: partials/compare.php:75 partials/compare.php:134 partials/compare.php:281
+#: partials/compare.php:315 partials/compare.php:401
+msgid "Empty"
+msgstr "Üres"
+
+#: partials/listing-cars/listing-list-owner-actions.php:120
+msgid "Enable"
+msgstr "Hirdetés aktiválása"
+
+#: inc/rental/PriceForDatePeriod.php:520 inc/rental/PriceForDatePeriod.php:562
+msgid "End Date"
+msgstr "Befejezés Dátuma"
+
+#: inc/custom.php:3972 inc/custom.php:3981
+msgid "English"
+msgstr ""
+
+#. translators: %s name options
+#: inc/custom.php:1622
+#, php-format
+msgid "Enter %s"
+msgstr ""
+
+#: listings/add_car/step_1.php:133
+#, php-format
+msgid "Enter %s %s"
+msgstr "Adja meg %s %s"
+
+#: inc/custom.php:4211
+msgid "Enter a location"
+msgstr ""
+
+#: woocommerce/myaccount/form-reset-password.php:25
+msgid "Enter a new password below."
+msgstr "Írja be az új jelszót az alábbiakban."
+
+#: ulisting/account/edit-profile.php:107
+msgid "Enter address"
+msgstr "Adja meg a címét"
+
+#: partials/user/private/become-dealer.php:264
+#: partials/user/private/dealer-settings.php:532
+msgid "Enter Company Name"
+msgstr "Adja Meg A Cég Nevét"
+
+#: ulisting/account/edit-profile.php:79
+msgid "Enter company name"
+msgstr "Adja meg a cég nevét"
+
+#: listings/add_car/step_1_additional_fields.php:17
+msgid "Enter date"
+msgstr "Adja meg dátumot"
+
+#: listings/add_car/registration.php:47
+#: partials/user/private/dealer-settings.php:510
+#: partials/user/private/user-settings.php:114
+msgid "Enter E-mail"
+msgstr "Adja meg az E-mail címét"
+
+#: ulisting/account/edit-profile.php:70 ulisting/account/register.php:60
+msgid "Enter email"
+msgstr "Adja meg az E-mail címét"
+
+#: ulisting/account/edit-profile.php:100
+msgid "Enter fax"
+msgstr "Adja meg a fax"
+
+#: partials/user/private/dealer-settings.php:486
+#: partials/user/private/user-settings.php:84
+msgid "Enter First Name"
+msgstr "Adja meg a keresztnevét"
+
+#: listings/add_car/registration.php:28
+msgid "Enter First name"
+msgstr "Adja meg a keresztnevét"
+
+#: ulisting/account/edit-profile.php:48 ulisting/account/register.php:42
+msgid "Enter first name"
+msgstr "Adja meg a keresztnevét"
+
+#: partials/user/private/dealer-settings.php:492
+#: partials/user/private/user-settings.php:92
+msgid "Enter Last Name"
+msgstr "Adja meg a vezetéknevét"
+
+#: listings/add_car/registration.php:32
+msgid "Enter Last name"
+msgstr "Adja meg a vezetéknevét"
+
+#: ulisting/account/edit-profile.php:59 ulisting/account/register.php:51
+msgid "Enter last name"
+msgstr "Adja meg a vezetéknevét"
+
+#: listings/add_car/step_1.php:232
+msgid "Enter Latitude"
+msgstr "Adja Meg A Szélességi"
+
+#: ulisting/account/edit-profile.php:114
+msgid "Enter license"
+msgstr "Adja meg licenc"
+
+#: partials/user/private/become-dealer.php:272
+#: partials/user/private/dealer-settings.php:540
+msgid "Enter License number"
+msgstr "Írja be Engedély száma"
+
+#: partials/user/private/dealer-settings.php:636
+#: partials/user/private/user-settings.php:189
+msgid "Enter Linkedin Public profile URL"
+msgstr "Írja be a Linkedin Nyilvános profil URL"
+
+#: listings/add_car/registration.php:54
+msgid "Enter Login"
+msgstr "Adja meg a felhasználónevét vagy e-mail címét."
+
+#: ulisting/account/login.php:23 ulisting/account/register.php:33
+msgid "Enter login"
+msgstr "Adja meg a felhasználónevét vagy e-mail címét."
+
+#: listings/add_car/check_user.php:78
+#: partials/header/header-classified-five/parts/account-dropdown.php:53
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:53
+#: partials/user/private/mobile/user.php:8 partials/user/user-dropdown.php:46
+msgid "Enter login or E-mail"
+msgstr "Adja meg a felhasználónevét vagy e-mail címét."
+
+#: listings/add_car/step_1.php:241
+msgid "Enter Longitude"
+msgstr "Adja Meg Hosszúság"
+
+#: ulisting/account/edit-profile.php:86
+msgid "Enter mobile phone"
+msgstr "Írja be a mobil telefon"
+
+#: partials/user/private/password-recovery.php:36
+msgid "Enter new password"
+msgstr "Írja be az új jelszót"
+
+#: ulisting/account/edit-profile.php:93
+msgid "Enter office phone"
+msgstr "Írja be irodai telefon"
+
+#: listings/add_car/registration.php:60
+msgid "Enter Password"
+msgstr "Adja Meg A Jelszót"
+
+#: listings/add_car/check_user.php:83
+#: partials/header/header-classified-five/parts/account-dropdown.php:58
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:58
+#: partials/user/private/mobile/user.php:13 partials/user/user-dropdown.php:51
+#: ulisting/account/login.php:33 ulisting/account/register.php:75
+msgid "Enter password"
+msgstr "Adja meg a jelszót"
+
+#: ulisting/account/register.php:84
+msgid "Enter password repeat"
+msgstr "Jelszó ismétlése"
+
+#: listings/add_car/registration.php:39
+#: partials/user/private/dealer-settings.php:500
+#: partials/user/private/user-settings.php:102
+msgid "Enter Phone"
+msgstr "Telefonszám"
+
+#. translators: %s name field
+#: inc/stm-ajax.php:923 inc/stm-ajax.php:934
+#, php-format
+msgid "Enter required %s field"
+msgstr "Adja meg a szükséges %s mezőt"
+
+#: listings/add_car/step_5.php:10
+msgid "Enter Seller's notes"
+msgstr "Írja be az Eladó megjegyzések"
+
+#: ulisting/account/edit-profile.php:121
+msgid "Enter tax number"
+msgstr "Adja meg az adószám"
+
+#: listings/add_car/step_1_additional_fields.php:38
+msgid "Enter VIN"
+msgstr "Írja be az Alvázszámot"
+
+#: partials/user/private/dealer-settings.php:478
+msgid "Enter Website URL"
+msgstr "Adja meg a Honlap URL-je"
+
+#: partials/user/private/dealer-settings.php:655
+#: partials/user/private/user-settings.php:211
+msgid "Enter your Current Password to confirm changes"
+msgstr "A módosítások megerősítéséhez adja meg jelenlegi jelszavát."
+
+#: partials/user/private/dealer-settings.php:616
+#: partials/user/private/user-settings.php:165
+msgid "Enter your Facebook profile URL"
+msgstr "Írja be a Facebook profil URL"
+
+#: partials/user/private/become-dealer.php:284
+#: partials/user/private/dealer-settings.php:551
+msgid "Enter Your location"
+msgstr "Adja meg A helyet"
+
+#: partials/user/dealer-write-review.php:29
+msgid "Enter Your Review"
+msgstr "Adja Meg A Felülvizsgálat"
+
+#: partials/user/private/become-dealer.php:298
+#: partials/user/private/dealer-settings.php:565
+msgid "Enter Your sales hours"
+msgstr "Írja be Az értékesítési óra"
+
+#: partials/user/private/dealer-settings.php:625
+#: partials/user/private/user-settings.php:176
+msgid "Enter your Twitter URL"
+msgstr "Adja meg a Twitter URL"
+
+#: partials/user/private/dealer-settings.php:645
+#: partials/user/private/user-settings.php:200
+msgid "Enter Youtube channel URL"
+msgstr "Írjuk be a Youtube csatorna URL-címét"
+
+#: listings/add_car/step_1.php:223
+msgid "Enter ZIP or Address"
+msgstr "Adja meg a ZIP vagy Cím"
+
+#: inc/helpers.php:31 inc/setup.php:101
+msgid "EQUIPMENT"
+msgstr "BERENDEZÉS"
+
+#: inc/value_my_car/value_my_car.php:91 woocommerce/notices/error.php:31
+msgid "Error"
+msgstr "Hiba"
+
+#: partials/user/private/dealer-settings.php:7
+msgid "Error, try again"
+msgstr "Hiba, próbálja újra"
+
+#: woocommerce/cart/cart-totals.php:73
+#, php-format
+msgid "estimated for %s"
+msgstr "becsült %s"
+
+#: partials/rental/common/order-info-empty.php:104
+#: partials/rental/common/order-info.php:261
+msgid "Estimated total"
+msgstr "Becsült teljes"
+
+#: inc/woocommerce_setups_rental.php:588
+#: partials/rental/wizard-nav/nav-step-3.php:15
+#, php-format
+msgid "Estimated Total - %s"
+msgstr "Becsült Teljes - %s"
+
+#: partials/user/dealer-write-review.php:24
+msgid "Example: Great Service, clean facilities, etc"
+msgstr "Példa: Nagy Szolgálat, tiszta, felszereltség, stb."
+
+#: inc/scripts_styles.php:493
+msgctxt "Exo 2 font: on or off"
+msgid "on"
+msgstr "a"
+
+#: partials/user/private/user-plans.php:109
+msgid "Expire Through"
+msgstr "Lejár ekkor"
+
+#: ulisting/account/my-listing.php:182 ulisting/account/my-plans/list.php:35
+msgid "Expired"
+msgstr "Lejárt"
+
+#: partials/listing-cars/listing-grid-loop-magazine.php:83
+#: partials/single-car/car-review_rating.php:69
+msgid "Exterior"
+msgstr "Külső"
+
+#: partials/trade-in.php:29 partials/trade-in.php:292 partials/trade-in.php:542
+#: partials/trade-in.php:755 partials/trade-in.php:976
+#: partials/trade-in.php:1195
+msgid "Exterior color"
+msgstr "Külső szín"
+
+#: partials/trade-in.php:32 partials/trade-in.php:545 partials/trade-in.php:979
+msgid "Exterior condition"
+msgstr "Külső állapota"
+
+#: inc/tgm/tgm-plugin-activation.php:2228
+msgid "External Source"
+msgstr ""
+
+#: partials/trade-in.php:325 partials/trade-in.php:326
+#: partials/trade-in.php:354 partials/trade-in.php:355
+#: partials/trade-in.php:786 partials/trade-in.php:787
+#: partials/trade-in.php:815 partials/trade-in.php:816
+#: partials/trade-in.php:1228 partials/trade-in.php:1229
+#: partials/trade-in.php:1257 partials/trade-in.php:1258
+msgid "Extra clean"
+msgstr "Új"
+
+#: inc/user-extra.php:67 partials/user/private/dealer-settings.php:614
+#: partials/user/private/user-settings.php:161
+msgid "Facebook"
+msgstr "Facebook"
+
+#: partials/header/header-classified-five/parts/account-dropdown.php:37
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:37
+#: partials/user/user-dropdown.php:31
+msgid "Favorites"
+msgstr "Kedvencek"
+
+#: ulisting/account/edit-profile.php:96
+msgid "Fax"
+msgstr "Fax"
+
+#: inc/woocommerce_setups_rental.php:1049 ulisting/account/dashboard.php:58
+msgid "Fax:"
+msgstr "Fax:"
+
+#: partials/single-aircrafts/action-bar.php:49
+#: ulisting/account/my-listing.php:128 ulisting/loop/thumbnail-box.php:88
+msgid "Featured"
+msgstr "Kiemelt"
+
+#: partials/listing-cars/listing-list-owner-actions.php:47
+#, php-format
+msgid "Featured (requested, %s)"
+msgstr "Kiemelt (kért, %s)"
+
+#: listings/classified/filter/featured.php:54
+msgid "Featured Classified"
+msgstr "KIEMELT AJÁNLATOK"
+
+#: partials/listing-cars/listing-list-owner-actions.php:49
+#, php-format
+msgid "Featured item (%1$s days, ends on %2$s)"
+msgstr "Kiemelt tétel (%1$s nap, vége %2$s)"
+
+#: woocommerce/checkout/review-order.php:56
+msgid "Featured status for listing"
+msgstr ""
+
+#: partials/listing-cars/listing-list-owner-actions.php:53
+msgid "Featured. Special listing"
+msgstr "Kiemelt"
+
+#: partials/single-car-listing/car-main-four.php:36
+#: partials/single-car-listing/car-main.php:38
+#: ulisting/pricing-plan/payment.php:48
+msgid "Features"
+msgstr "Jellemzők"
+
+#: partials/trade-in.php:52 partials/trade-in.php:562 partials/trade-in.php:999
+msgid "field"
+msgstr "mező"
+
+#: inc/helpers.php:405
+msgid "file size big"
+msgstr "fájl méret, nagy"
+
+#: inc/helpers.php:404
+msgid "file type noimg"
+msgstr "fájl típus noimg"
+
+#: partials/modals/car-calculator.php:53
+#: partials/single-car-boats/boats-calculator.php:23
+#: partials/single-car/car-calculator.php:36
+msgid "Financing calculator"
+msgstr "Finanszírozás kalkulátor"
+
+#: partials/rental/common/order-info-empty.php:18
+msgid "Find a vehicle"
+msgstr "Találni egy jármű"
+
+#: listings/add_car/registration.php:27 woocommerce/myaccount/my-address.php:75
+msgid "First Name"
+msgstr "Keresztnév"
+
+#: partials/trade-in.php:434 partials/trade-in.php:869
+#: partials/trade-in.php:1311 partials/user/private/dealer-settings.php:485
+#: partials/user/private/user-settings.php:81
+#: ulisting/account/edit-profile.php:44 ulisting/account/register.php:38
+#: woocommerce/myaccount/form-edit-account.php:35
+msgid "First name"
+msgstr "Keresztnév"
+
+#: inc/rental/PricePerHour.php:190
+msgid "Fixed Price By Quantity Days"
+msgstr "Fix Ár Mennyiség Nap"
+
+#: inc/woocommerce_setups_rental.php:1348
+msgid "Fixed price:"
+msgstr "Fix ár:"
+
+#: inc/setup.php:620
+msgid "Footer"
+msgstr "Lábléc"
+
+#: inc/setup.php:622
+msgid "Footer Widgets Area"
+msgstr "Lábléc Kütyü Terület"
+
+#: partials/rental/common/order-info.php:232
+msgid "for"
+msgstr "a"
+
+#: woocommerce/order/form-tracking.php:36
+msgid "Found in your order confirmation email."
+msgstr "Talált, a rendelés visszaigazoló e-mailt."
+
+#: inc/custom.php:3977
+msgid "Français"
+msgstr ""
+
+#: inc/MultiplePlan.php:72 partials/user/private/dealer.php:112
+#: partials/user/private/mobile/dealer-profile.php:76
+#: partials/user/private/mobile/user-profile.php:90
+#: partials/user/private/user.php:129 ulisting/add-listing/form.php:102
+msgid "Free"
+msgstr "Ingyenes"
+
+#: inc/woocommerce_setups_rental.php:1343
+msgid "From "
+msgstr ""
+
+#. translators: %s is user location
+#: inc/stm_single_dealer.php:130
+#, php-format
+msgid "From %s"
+msgstr ""
+
+#: woocommerce/myaccount/dashboard.php:35
+#, php-format
+msgid ""
+"From your account dashboard you can view your <a href=\"%1$s\">recent "
+"orders</a>, manage your <a href=\"%2$s\">shipping and billing addresses</a>, "
+"and <a href=\"%3$s\">edit your password and account details</a>."
+msgstr ""
+"A fiókban megtekinthetők a <a href=\"%1$s\">legutóbbi rendelések</a>, "
+"módosíthatók a <a href=\"%2$s\">szállítási és számlázási címek</a> és "
+"szerkeszthető a <a href=\"%3$s\">jelszó, valamint egyéb fiók adatok</a>."
+
+#: ulisting/account/my-listing.php:184
+msgid "Future"
+msgstr "Jövő"
+
+#: partials/user/private/dealer.php:107
+#: partials/user/private/mobile/dealer-profile.php:71
+#: partials/user/private/mobile/user-profile.php:85
+#: partials/user/private/user.php:124
+msgid "Get new plan"
+msgstr "Új előfizetés kiválasztása"
+
+#: partials/user/private/user-plans.php:154
+msgid "Get Plan"
+msgstr "Előfizetés beszerzése"
+
+#: woocommerce/myaccount/orders.php:123
+msgid "Go shop"
+msgstr "Vevőként menj el"
+
+#: woocommerce/single-product-reviews.php:115
+msgid "Good"
+msgstr "Jó"
+
+#: partials/trade-in.php:1283
+msgid "Has boat been in accident"
+msgstr "Van hajó baleset"
+
+#: partials/trade-in.php:380 partials/trade-in.php:841
+msgid "Has vehicle been in accident"
+msgstr "Érte már baleset az autót?"
+
+#: woocommerce/myaccount/orders.php:58
+msgctxt "hash before order number"
+msgid "#"
+msgstr ""
+
+#. translators: 1: user display name 2: logout url
+#: woocommerce/myaccount/dashboard.php:31
+#, php-format
+msgid "Hello %1$s (not %1$s? <a href=\"%2$s\">Log out</a>)"
+msgstr "Üdv %1$s! (nem %1$s vagy? <a href=\"%2$s\">Kijelentkezés</a>)"
+
+#: partials/single-car-listing/car-edit-panel.php:10
+msgid "Hello, "
+msgstr ""
+
+#: listings/add_car/step_1_additional_fields.php:58
+#: listings/loop/woo/listing_data.php:38 listings/loop/woo/listing_data.php:48
+#: partials/single-car-listing/car-data.php:43
+#: partials/single-car-listing/car-data.php:53
+msgid "History"
+msgstr "Történelem"
+
+#: partials/listing-cars/motos/list-actions.php:53
+#: partials/single-car-motorcycle/car-links.php:65
+msgid "History report"
+msgstr "A történelem jelentés"
+
+#: partials/header/header-404.php:8 partials/header/header-404.php:12
+#: partials/header/header-aircrafts.php:41
+#: partials/header/header-aircrafts.php:47
+#: partials/header/header-auto-parts.php:66
+#: partials/header/header-auto-parts.php:74
+#: partials/header/header-auto-parts.php:150
+#: partials/header/header-auto-parts.php:158
+#: partials/header/header-boats-mobile.php:19
+#: partials/header/header-boats-mobile.php:24
+#: partials/header/header-boats.php:38 partials/header/header-boats.php:43
+#: partials/header/header-car_dealer.php:48
+#: partials/header/header-car_dealer.php:56
+#: partials/header/header-car_dealer_two.php:39
+#: partials/header/header-car_dealer_two.php:44
+#: partials/header/header-car_magazine.php:40
+#: partials/header/header-car_magazine.php:45
+#: partials/header/header-car_rental.php:42
+#: partials/header/header-car_rental.php:47
+#: partials/header/header-classified-five/header.php:51
+#: partials/header/header-classified-five/header.php:56
+#: partials/header/header-coming-soon.php:6
+#: partials/header/header-coming-soon.php:14
+#: partials/header/header-equipment.php:36
+#: partials/header/header-equipment.php:41
+#: partials/header/header-ev-dealer/header.php:77
+#: partials/header/header-ev-dealer/header.php:82
+#: partials/header/header-listing.php:48 partials/header/header-listing.php:53
+#: partials/header/header-motorcycle.php:61
+#: partials/header/header-motorcycle.php:66
+#: partials/header/header-motorcycle.php:99
+#: partials/header/header-motorcycle.php:107
+#: partials/service/header-service.php:31
+#: partials/service/header-service.php:36
+msgid "Home"
+msgstr "Otthon"
+
+#: 404.php:8
+msgid "Home Page"
+msgstr "Kezdőlap"
+
+#. Theme URI of the plugin/theme
+msgid "http://motors.stylemixthemes.com/"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://stylemixthemes.com/"
+msgstr ""
+
+#: partials/trade-in.php:975 partials/trade-in.php:1155
+msgid "Hull material"
+msgstr "Hajótest anyaga"
+
+#: partials/listing-cars/listing-grid-loop-magazine.php:46
+msgid "Hwy"
+msgstr "Hwy"
+
+#: partials/single-car-boats/boats-mpg.php:19
+#: partials/single-car/car-mpg.php:19
+msgid "hwy mpg"
+msgstr "hwy mpg"
+
+#: listings/add_car/registration.php:69
+msgid "I accept the terms of the"
+msgstr "Elolvastam és elfogadom a(z) "
+
+#: partials/user/dealer-write-review.php:34
+msgid "I am not a dealer, and I am not employed by a dealership."
+msgstr "Nem vagyok kereskedő, de nem vagyok által foglalkoztatott kereskedést."
+
+#: partials/trade-in.php:345 partials/trade-in.php:346
+#: partials/trade-in.php:374 partials/trade-in.php:375
+#: partials/trade-in.php:392 partials/trade-in.php:393
+#: partials/trade-in.php:806 partials/trade-in.php:807
+#: partials/trade-in.php:835 partials/trade-in.php:836
+#: partials/trade-in.php:853 partials/trade-in.php:854
+#: partials/trade-in.php:1248 partials/trade-in.php:1249
+#: partials/trade-in.php:1277 partials/trade-in.php:1278
+#: partials/trade-in.php:1295 partials/trade-in.php:1296
+msgid "I don't know"
+msgstr "Nem tudom"
+
+#: listings/add_car/registration.php:42
+#: partials/user/private/dealer-settings.php:503
+#: partials/user/private/user-settings.php:105
+msgid "I have a WhatsApp account with this number"
+msgstr "Van WhatsApp fiókom ezzel a telefonszámmal regisztrálva."
+
+#: inc/custom.php:60
+msgid "Icon Box 2"
+msgstr ""
+
+#: listings/add_car/step_4.php:25 listings/add_car/step_4.php:80
+msgid ""
+"If you don't have the videos handy, don't worry. You can add or edit them "
+"after you complete your ad using the \"Manage Your Ad\" page."
+msgstr ""
+"Ha nem rendelkezik a videók praktikus, ne aggódj. Lehet hozzáadni vagy "
+"szerkeszteni őket, miután befejezte a hirdetés használja a \"Manage A "
+"Hirdetés\" oldal."
+
+#: inc/value_my_car/admin-page.php:92
+msgid "Images"
+msgstr "Képek"
+
+#: inc/user-extra.php:131
+msgid ""
+"In case a user has entered incorrect details in Dealer submission, you can "
+"reject the request and add a notice."
+msgstr ""
+"Ha a felhasználó belépett a helytelen adatokat Kereskedő benyújtása, akkor "
+"elutasítja a kérelmet, majd add hozzá a közlemény."
+
+#: inc/stm-ajax.php:33
+msgid "In compare list"
+msgstr "Összehasonlító listához adva"
+
+#: listings/loop/default/list/features.php:84
+#: partials/listing-cars/listing-directive-list-loop-actions.php:59
+#: partials/listing-cars/listing-list-loop-actions.php:55
+#: partials/single-aircrafts/action-bar.php:57
+#: partials/single-car-boats/boats-actions.php:48
+#: partials/single-car/car-actions.php:67
+msgid "in compare list"
+msgstr "Összehasonlító listához adva"
+
+#: partials/single-car/aircraft-price.php:5
+msgid "Incl Taxes &amp; Checkup"
+msgstr "Ebben Benne Van Az Adók & Szűrés"
+
+#: partials/user/private/user-plans.php:72
+msgid "Infinite"
+msgstr ""
+
+#: woocommerce/notices/notice.php:31
+msgid "Informational"
+msgstr "Tájékoztató"
+
+#: listings/add_car/step_1_additional_fields.php:80
+msgid "Insert link"
+msgstr "Illessze be a linket"
+
+#: inc/tgm/tgm-plugin-activation.php:2651
+msgid "Install"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:338
+msgid "Install Plugins"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:337
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2252
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2418
+msgid "Installed version:"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:3399
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:3405
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:339
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: inc/stm-ajax.php:721
+msgid "Instructions send on your email"
+msgstr "A jelszó visszaállítási linket elküldtük az Ön e-mail címére."
+
+#: partials/modals/car-calculator.php:70
+#: partials/single-car-boats/boats-calculator.php:38
+#: partials/single-car/car-calculator.php:51
+msgid "Interest rate"
+msgstr "Kamat"
+
+#: partials/listing-cars/listing-grid-loop-magazine.php:76
+#: partials/single-car/car-review_rating.php:58
+msgid "Interior"
+msgstr "Belső"
+
+#: partials/trade-in.php:30 partials/trade-in.php:299 partials/trade-in.php:543
+#: partials/trade-in.php:761 partials/trade-in.php:977
+#: partials/trade-in.php:1202
+msgid "Interior color"
+msgstr "Belső szín"
+
+#: partials/trade-in.php:33 partials/trade-in.php:546 partials/trade-in.php:980
+msgid "Interior condition"
+msgstr "Belső állapot"
+
+#: partials/magazine/content/top-interview.php:11
+msgid "Interview"
+msgstr "Interjú"
+
+#: inc/perpay.php:124
+msgid "Invalid product ID"
+msgstr ""
+
+#: inc/perpay.php:36
+msgid "Invalid product."
+msgstr "Érvénytelen termék."
+
+#: partials/title_box.php:69
+msgid "Inventory"
+msgstr "Kínálatunk"
+
+#: partials/user/private/user-favourite.php:160
+msgid "Item has been removed"
+msgstr "A tétel el lett távolítva"
+
+#: listings/boats/filter/sidebar.php:136
+msgid "Items"
+msgstr "Tételek"
+
+#: partials/header/header-auto-parts.php:110
+msgid "items"
+msgstr ""
+
+#: partials/listing-layout-parts/items-per-page.php:48
+msgid "items per page"
+msgstr "elem oldalanként"
+
+#: partials/user/private/user-settings.php:68
+msgid "JPEG or PNG minimal 160x160px"
+msgstr "JPEG vagy PNG minimális 160x160px"
+
+#: partials/user/private/become-dealer.php:248
+#: partials/user/private/dealer-settings.php:427
+msgid "JPEG or PNG minimal 236x60px"
+msgstr "JPEG vagy PNG minimális 236x60px"
+
+#: partials/user/private/dealer-settings.php:463
+msgid "JPEG or PNG minimal 500x282"
+msgstr "JPEG vagy PNG minimális 500x282"
+
+#: inc/custom.php:1136
+msgid "km"
+msgstr ""
+
+#: woocommerce/myaccount/view-order.php:43 woocommerce/order/tracking.php:41
+msgid "l jS \\o\\f F Y, h:ia"
+msgstr "l jS \\o\\f f Y, h:ia."
+
+#: partials/header/header-classified-five/parts/lang-switcher.php:33
+#: partials/header/header-classified-five/parts/lang-switcher.php:49
+#: partials/header/header-classified-five/parts/lang-switcher.php:77
+#: partials/header/header-ev-dealer/header.php:97
+#: partials/header/header-ev-dealer/header.php:113
+#: partials/header/header-ev-dealer/header.php:141
+#: partials/header/header-ev-dealer/parts/lang-switcher.php:33
+#: partials/header/header-ev-dealer/parts/lang-switcher.php:49
+#: partials/header/header-ev-dealer/parts/lang-switcher.php:77
+#: partials/top-bar.php:59 partials/top-bar.php:75 partials/top-bar.php:107
+msgid "Language flag"
+msgstr "Nyelv zászló"
+
+#: partials/modals/statistics-modal.php:21
+msgid "Last 30 days"
+msgstr "Elmúlt 30 napban"
+
+#: listings/add_car/registration.php:31 woocommerce/myaccount/my-address.php:79
+msgid "Last Name"
+msgstr "Vezetéknév"
+
+#: partials/trade-in.php:22 partials/trade-in.php:441 partials/trade-in.php:535
+#: partials/trade-in.php:875 partials/trade-in.php:969
+#: partials/trade-in.php:1318 partials/user/private/dealer-settings.php:491
+#: partials/user/private/user-settings.php:89
+#: ulisting/account/edit-profile.php:55 ulisting/account/register.php:47
+#: woocommerce/myaccount/form-edit-account.php:40
+msgid "Last name"
+msgstr "Vezetéknév"
+
+#: partials/modals/statistics-modal.php:20
+msgid "Last week"
+msgstr "Múlt héten"
+
+#: listings/add_car/step_1.php:244
+msgid "Lat and Long Finder"
+msgstr "Szélességi fok Kereső"
+
+#: listings/add_car/step_1.php:228
+msgid "Latitude"
+msgstr "Szélesség"
+
+#: comments.php:49
+msgid "Leave a Reply"
+msgstr "Hagy egy Válaszol"
+
+#: woocommerce/single-product-reviews.php:81
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr "Hagy egy Válasz, hogy %s"
+
+#: partials/trade-in.php:974 partials/trade-in.php:1149
+msgid "Length"
+msgstr "Hossza"
+
+#: listings/boats/filter/sidebar.php:84
+msgid "Less options"
+msgstr "Kevesebb lehetőségek"
+
+#: inc/user-extra.php:157 ulisting/account/edit-profile.php:110
+msgid "License"
+msgstr "Engedély"
+
+#: partials/user/private/become-dealer.php:270
+#: partials/user/private/dealer-settings.php:538
+msgid "License number"
+msgstr "Engedély száma"
+
+#: ulisting/account/dashboard.php:76
+msgid "License:"
+msgstr "Licenc:"
+
+#: inc/user-extra.php:87 partials/user/private/dealer-settings.php:634
+#: partials/user/private/user-settings.php:185
+msgid "Linked In"
+msgstr "Linked In"
+
+#: inc/stm-ajax.php:1299
+msgid "Listing Added, uploading photos"
+msgstr "Autó hozzáadva, képek feltöltése folyamatban"
+
+#: partials/car-filter-ev-loop.php:123
+msgid "Listing attribute"
+msgstr "Tőzsdei attribútum"
+
+#: partials/single-car-listing/car-main.php:23
+msgid "Listing Details"
+msgstr "Tőzsdei Részletek"
+
+#: inc/setup.php:107
+msgid "LISTING FIVE"
+msgstr "TŐZSDEI ÖT"
+
+#: listings/add_car/step_1.php:22
+msgid "Listing Item Details"
+msgstr "Részletek"
+
+#: listings/add_car/step_1.php:212
+msgid "Listing item Location"
+msgstr "Lista elem Helye"
+
+#: ulisting/add-listing/edit.php:35
+msgid "Listing not found"
+msgstr "Tőzsdei nem található"
+
+#: partials/modals/statistics-modal.php:11
+msgid "Listing statistics for:"
+msgstr "Tőzsdei statisztikák:"
+
+#: inc/custom.php:4281 listings/boats/filter/sidebar.php:96
+#: listings/classified/filter/sidebar.php:128
+#: listings/filter/sidebar-mobile.php:110 listings/filter/sidebar.php:106
+#: listings/modern_filter/filters/sold_filter.php:19
+#: listings/motorcycles/filter/sidebar.php:118
+msgid "Listing status"
+msgstr "Állapot"
+
+#: listings/add_car/title.php:9
+msgid "Listing Title"
+msgstr "Hirdetés neve"
+
+#: ulisting/custom/add_listing_step_nav.php:19
+msgid "Listing Type"
+msgstr "Lista Típusa"
+
+#: partials/user/dealer-inventory.php:53
+#: partials/user/private/user-favourite.php:24
+#: partials/user/private/user-inventory.php:22
+#: partials/user/user-public-profile.php:68
+#: ulisting/account/saved-searches.php:21
+#: ulisting/saved-searches/saved-searches.php:19
+msgid "Listing type"
+msgstr "Lista típusa"
+
+#: inc/stm-ajax.php:1297
+msgid "Listing Updated, uploading photos"
+msgstr "Autó frissítve, képek feltöltése folyamatban"
+
+#: partials/modals/statistics-modal.php:28
+#: partials/modals/statistics-modal.php:148
+msgid "Listing views"
+msgstr "Tőzsdei megtekintések"
+
+#: inc/helpers.php:184 listings/boats/filter/sidebar.php:19
+#: listings/classified/filter/sidebar.php:54
+#: listings/filter/sidebar-mobile.php:39 listings/filter/sidebar.php:29
+#: listings/motorcycles/filter/sidebar.php:50 ulisting/pricing-plan/list.php:27
+#: ulisting/pricing-plan/list.php:59 ulisting/pricing-plan/payment.php:47
+msgid "Listings"
+msgstr "Listák"
+
+#: inc/custom.php:6355
+msgid "Listings icons"
+msgstr ""
+
+#: listings/filter/results.php:70
+msgid "Load More"
+msgstr "Tovább"
+
+#: ulisting/account/edit-profile.php:179
+msgid "Load..."
+msgstr "Terhelés..."
+
+#: ulisting/account/my-listing.php:154
+msgid "Loading"
+msgstr "Betöltése"
+
+#: ulisting/account/my-listing.php:207
+msgid "Loading..."
+msgstr "Betöltés..."
+
+#: listings/add_car/step_1.php:218 listings/loop/boats/list/options.php:20
+#: listings/loop/classified/list/options.php:89
+#: partials/listing-layout-parts/boats-list-sort.php:24
+#: partials/single-car-boats/boats-data.php:56
+#: partials/user/dealer-public-profile.php:62
+#: partials/user/private/become-dealer.php:68
+#: partials/user/private/become-dealer.php:280
+#: partials/user/private/dealer-settings.php:547
+msgid "Location"
+msgstr "Helyszín"
+
+#: ulisting/account/account-panel.php:39
+msgid "Log In "
+msgstr ""
+
+#: listings/add_car/registered.php:38 listings/add_car/user_info.php:81
+#: listings/add_car/user_info.php:152 partials/top-bar-boats.php:68
+#: partials/top-bar-boats.php:70 partials/top-bar-boats.php:91
+#: partials/top-bar-boats.php:93 partials/top-bar-parts/top-bar-auth.php:15
+#: partials/top-bar-parts/top-bar-auth.php:17
+#: partials/top-bar-parts/top-bar-auth.php:64
+#: partials/top-bar-parts/top-bar-auth.php:66
+msgid "Log out"
+msgstr "Kijelentkezés"
+
+#: woocommerce/myaccount/form-login.php:46
+#: woocommerce/myaccount/form-login.php:134
+msgid "LOGIN"
+msgstr "BEJELENTKEZÉS"
+
+#: partials/header/header-classified-five/parts/account-dropdown.php:70
+#: partials/header/header-classified-five/parts/login-reg-links.php:11
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:70
+#: partials/header/header-ev-dealer/parts/login-reg-links.php:11
+#: partials/top-bar-auto-parts.php:36 partials/top-bar-boats.php:77
+#: partials/top-bar-boats.php:97 partials/top-bar-parts/top-bar-auth.php:45
+#: partials/top-bar-parts/top-bar-auth.php:71
+#: partials/user/dealer-write-review.php:175
+#: partials/user/private/mobile/user.php:30 partials/user/user-dropdown.php:63
+#: ulisting/account/account.php:27 ulisting/account/login.php:18
+#: ulisting/account/login.php:50 ulisting/account/register.php:29
+#: woocommerce/myaccount/form-login.php:38
+#: woocommerce/myaccount/form-login.php:79
+#: woocommerce/myaccount/form-login.php:82
+#: woocommerce/myaccount/form-login.php:101
+msgid "Login"
+msgstr "Bejelentkezés"
+
+#: listings/add_car/registration.php:53
+msgid "Login *"
+msgstr "Bejelentkezés *"
+
+#: listings/add_car/registration.php:5
+msgid "Login Here"
+msgstr "Bejelentkezés Itt"
+
+#: listings/add_car/check_user.php:77
+#: partials/header/header-classified-five/parts/account-dropdown.php:52
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:52
+#: partials/user/private/mobile/user.php:7 partials/user/user-dropdown.php:45
+msgid "Login or E-mail"
+msgstr "Felhasználónév vagy e-mail cím"
+
+#: partials/header/header-404.php:9 partials/header/header-aircrafts.php:42
+#: partials/header/header-auto-parts.php:67
+#: partials/header/header-auto-parts.php:151
+#: partials/header/header-boats-mobile.php:20
+#: partials/header/header-boats.php:39 partials/header/header-car_dealer.php:49
+#: partials/header/header-car_dealer_two.php:40
+#: partials/header/header-car_magazine.php:41
+#: partials/header/header-car_rental.php:43
+#: partials/header/header-classified-five/header.php:52
+#: partials/header/header-coming-soon.php:7
+#: partials/header/header-equipment.php:37
+#: partials/header/header-ev-dealer/header.php:78
+#: partials/header/header-listing.php:49
+#: partials/header/header-motorcycle.php:62
+#: partials/header/header-motorcycle.php:108
+#: partials/service/header-service.php:32
+msgid "Logo"
+msgstr "Logó"
+
+#: listings/loop/default/list/features.php:166
+#: partials/listing-cars/listing-directive-list-loop-actions.php:120
+#: partials/listing-cars/listing-list-loop-actions.php:129
+#: partials/single-car-boats/boats-actions.php:113
+#: partials/single-car/car-actions.php:142
+msgid "Logo 1"
+msgstr "Logo 1"
+
+#: listings/loop/default/list/features.php:190
+#: partials/listing-cars/listing-directive-list-loop-actions.php:144
+#: partials/listing-cars/listing-list-loop-actions.php:153
+#: partials/single-car-boats/boats-actions.php:126
+#: partials/single-car/car-actions.php:163
+msgid "Logo 2"
+msgstr "Logó 2"
+
+#: partials/user/private/become-dealer.php:119
+msgid "Logo is required field"
+msgstr "A logó szükséges mezőt"
+
+#: partials/header/header-classified-five/parts/account-dropdown.php:40
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:40
+#: partials/single-car-listing/car-edit-panel.php:20
+#: partials/user/private/mobile/dealer-profile.php:127
+#: partials/user/private/mobile/user-profile.php:135
+#: partials/user/user-dropdown.php:34 ulisting/account/account-panel.php:29
+msgid "Logout"
+msgstr "Kijelentkezés"
+
+#: listings/add_car/step_1.php:237
+msgid "Longitude"
+msgstr "Hosszúság"
+
+#: woocommerce/myaccount/form-login.php:63
+#: woocommerce/myaccount/form-login.php:90
+#: woocommerce/myaccount/form-login.php:99
+msgid "Lost your password?"
+msgstr "Elvesztette a jelszavát?"
+
+#: woocommerce/myaccount/form-lost-password.php:29
+msgid ""
+"Lost your password? Please enter your username or email address. You will "
+"receive a link to create a new password via email."
+msgstr ""
+"Elvesztette a jelszavát? Kérjük, adja meg a felhasználónév vagy email cím. "
+"Kapni fog egy megerősítő emailt, amiben módosíthatja a jelszavát."
+
+#: inc/custom.php:6364
+msgid "Magazine icons"
+msgstr ""
+
+#: partials/trade-in.php:514 partials/trade-in.php:946
+#: partials/trade-in.php:1389
+msgid "Mail successfully sent"
+msgstr "Ajánlat sikeresen elküldve"
+
+#: partials/user/private/become-dealer.php:255
+#: partials/user/private/dealer-settings.php:471
+#: partials/user/private/user-settings.php:75
+msgid "Main Information"
+msgstr "Fő információk"
+
+#: inc/setup.php:610
+msgid "Main sidebar that appears on the right or left."
+msgstr "Fő sáv jelenik meg a jobbra vagy balra."
+
+#: inc/custom.php:5431 partials/trade-in.php:19 partials/trade-in.php:196
+#: partials/trade-in.php:532 partials/trade-in.php:693
+#: partials/trade-in.php:966 partials/trade-in.php:1123
+msgid "Make"
+msgstr "Márka"
+
+#: partials/service/header-service.php:46
+msgid "Make an Appointment"
+msgstr "Kérjen Időpontot"
+
+#: partials/single-car/car-buttons.php:18
+msgid "Make an offer price"
+msgstr "Ajánlatot ár"
+
+#: partials/listing-cars/listing-list-owner-actions.php:96
+msgid "Make Featured"
+msgstr "Kiemelés"
+
+#: inc/custom.php:5341
+msgid "Make this post sticky"
+msgstr ""
+
+#: inc/custom.php:5838 partials/listing-cars/listing-list-owner-actions.php:76
+msgid "Mark as sold"
+msgstr "Megjelölve eladottnak"
+
+#: partials/listing-cars/listing-list-owner-actions.php:31
+msgid "Marked as sold"
+msgstr "Eladottnak jelölve"
+
+#: partials/listing-cars/listing-list-owner-actions.php:103
+#: partials/listing-cars/listing-list-owner-actions.php:111
+msgid "Marked Featured"
+msgstr "Kiemeltként megjelölve"
+
+#: ulisting/listing-list/found_posts.php:3
+msgid "Matches"
+msgstr "találat"
+
+#: inc/custom.php:4114
+msgid "Max"
+msgstr ""
+
+#: inc/helpers.php:406
+msgid "max imgs 3"
+msgstr "max nélkül szeretnénk letölteni 3"
+
+#: inc/custom.php:252
+msgid "Message *"
+msgstr ""
+
+#: partials/single-car-listing/car-dealer.php:102
+#: partials/single-car-listing/car-dealer.php:169
+msgid "Message to dealer"
+msgstr "Üzenet kereskedő"
+
+#: inc/user-extra.php:124
+msgid "Message to pending user"
+msgstr "Üzenet folyamatban lévő felhasználó"
+
+#: inc/custom.php:1133
+msgid "mi"
+msgstr ""
+
+#: inc/custom.php:5434 partials/trade-in.php:27 partials/trade-in.php:225
+#: partials/trade-in.php:540 partials/trade-in.php:711
+msgid "Mileage"
+msgstr "Futásteljesítmény (Km)"
+
+#: inc/tgm/tgm-plugin-activation.php:2426
+msgid "Minimum required version:"
+msgstr ""
+
+#: ulisting/account/edit-profile.php:82
+msgid "Mobile Phone"
+msgstr "Mobil Telefon"
+
+#: ulisting/account/dashboard.php:46
+msgid "Mobile:"
+msgstr "Mobil:"
+
+#: inc/custom.php:5432 partials/trade-in.php:20 partials/trade-in.php:203
+#: partials/trade-in.php:533 partials/trade-in.php:699
+#: partials/trade-in.php:967 partials/trade-in.php:1130
+msgid "Model"
+msgstr "Modell"
+
+#: partials/modals/car-calculator.php:79
+#: partials/single-car-boats/boats-calculator.php:45
+#: partials/single-car/car-calculator.php:58
+msgid "month"
+msgstr "hónap"
+
+#: partials/modals/car-calculator.php:105
+#: partials/single-car-boats/boats-calculator.php:71
+#: partials/single-car/car-calculator.php:80
+msgid "Monthly Payment"
+msgstr "Havi fizetés"
+
+#: inc/scripts_styles.php:495
+msgctxt "Montserrat font: on or off"
+msgid "on"
+msgstr "a"
+
+#: inc/stm-ajax.php:1737
+msgid "More Details"
+msgstr "További Részletek"
+
+#: partials/rental/main-shop/loop.php:109 partials/rental/product/option.php:46
+msgid "More information"
+msgstr "További információk"
+
+#: listings/boats/filter/sidebar.php:82
+msgid "More options"
+msgstr "Több lehetőség"
+
+#: inc/helpers.php:414
+msgid "more photo"
+msgstr "több fotó"
+
+#: inc/helpers.php:415
+msgid "more photos"
+msgstr "további fotók"
+
+#: listings/filter/sidebar-mobile.php:181
+msgid "Moto"
+msgstr ""
+
+#: inc/helpers.php:24 inc/setup.php:53
+msgid "MOTORCYCLES DEALERS"
+msgstr "MOTORKERÉKPÁR KERESKEDŐK"
+
+#: inc/custom.php:6373
+msgid "Motorcycles icons"
+msgstr ""
+
+#. Theme Name of the plugin/theme
+msgid "Motors"
+msgstr "Motorok"
+
+#: inc/scripts_styles.php:537
+#, php-format
+msgid ""
+"Motors theme Customize Settings were moved to <a href=\"%s\">Dashboard > "
+"Theme Options</a>."
+msgstr ""
+
+#: inc/custom.php:661
+msgid "Motors Theme Default"
+msgstr ""
+
+#: inc/custom.php:84
+msgid "Multi Currency Select"
+msgstr ""
+
+#: partials/top-bar-parts/top-bar-auth.php:38
+#: woocommerce/checkout/thankyou.php:43
+msgid "My Account"
+msgstr "A Fiók"
+
+#: partials/top-bar-auto-parts.php:33
+msgid "My account"
+msgstr ""
+
+#: woocommerce/myaccount/my-address.php:36
+msgid "My Address"
+msgstr "Címem"
+
+#: woocommerce/myaccount/my-address.php:30
+msgid "My Addresses"
+msgstr "Címeim"
+
+#: inc/custom.php:1755 partials/user/private/user-favourite.php:13
+msgid "My Favorites"
+msgstr "Kedvenceim"
+
+#: inc/custom.php:1750 partials/user/private/user-inventory.php:14
+msgid "My Inventory"
+msgstr "Garázsom"
+
+#: partials/header/header-classified-five/parts/account-dropdown.php:33
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:33
+#: partials/user/user-dropdown.php:27
+msgid "My items"
+msgstr "Garázsom"
+
+#: ulisting/add-listing/form.php:255
+msgid "My listing"
+msgstr "A lista"
+
+#: inc/custom.php:1760 partials/user/private/main.php:25
+#: ulisting/account/my-plans/detail.php:68
+msgid "My Plans"
+msgstr "Előfizetésem"
+
+#: partials/header/header-classified-five/parts/account-dropdown.php:35
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:35
+#: partials/user/user-dropdown.php:29
+msgid "My plans"
+msgstr "Előfizetésem"
+
+#: partials/modals/subscription_ended.php:20
+msgid "My subscriptions"
+msgstr "Az előfizetések"
+
+#: inc/stm-ajax.php:861 inc/stm_single_dealer.php:141
+#: listings/loop/woo/listing_data.php:29 listings/loop/woo/listing_data.php:49
+#: listings/loop/woo/listing_data.php:68 listings/loop/woo/listing_data.php:138
+#: partials/single-car-listing/car-data.php:34
+#: partials/single-car-listing/car-data.php:54
+#: partials/single-car-listing/car-data.php:73
+#: partials/single-car-listing/car-data.php:143
+#: woocommerce/order/order-details-customer.php:70
+#: woocommerce/order/order-details-customer.php:84
+msgid "N/A"
+msgstr "Nincs megadva"
+
+#: partials/modals/get-car-price.php:19 partials/modals/test-drive.php:27
+#: partials/modals/trade-offer.php:31 woocommerce/single-product-reviews.php:89
+msgid "Name"
+msgstr "Név"
+
+#: inc/custom.php:228
+#, php-format
+msgid "Name %s"
+msgstr ""
+
+#: partials/user/private/dealer-settings.php:589
+#: partials/user/private/user-settings.php:135
+msgid "New Password"
+msgstr "Új jelszó"
+
+#: partials/user/private/password-recovery.php:35
+#: ulisting/account/edit-profile.php:164 ulisting/account/edit-profile.php:165
+#: woocommerce/myaccount/form-edit-account.php:78
+#: woocommerce/myaccount/form-reset-password.php:28
+msgid "New password"
+msgstr "Új jelszó"
+
+#: woocommerce/myaccount/form-edit-account.php:82
+msgid "New password (leave blank to leave unchanged)"
+msgstr "Új jelszó (hagyd üresen ha nem kívánod módosítani)"
+
+#: partials/user/private/dealer-settings.php:290
+msgid "New password not saved, because of wrong confirmation."
+msgstr "Az új jelszó nem került mentésre, mert a megerősítés hibás."
+
+#: inc/email_template_manager/email_template_manager.php:19
+msgid "New Pay Per Listing"
+msgstr "Új Pay Per Lista"
+
+#: inc/stm-ajax.php:115
+msgid "New request for test drive"
+msgstr "Új kérelem Megtekintésre"
+
+#: inc/email_template_manager/email_template_manager.php:24
+msgid "New user"
+msgstr "Új felhasználó"
+
+#: comments.php:34
+msgid "Newer Comments"
+msgstr "Új Hozzászólások"
+
+#: partials/title_box.php:59
+msgid "News"
+msgstr "Hírek"
+
+#: partials/magazine/content/previous_next_pagination.php:64
+msgid "NEXT"
+msgstr "KÖVETKEZŐ"
+
+#: inc/helpers.php:402 ulisting/listing-list/pagination.php:28
+#: woocommerce/myaccount/orders.php:114
+msgid "Next"
+msgstr "Következő"
+
+#: partials/trade-in.php:386 partials/trade-in.php:388
+#: partials/trade-in.php:847 partials/trade-in.php:849
+#: partials/trade-in.php:1289 partials/trade-in.php:1291
+#: partials/user/dealer-reviews.php:60
+#: partials/user/dealer-single-review.php:113
+#: partials/user/dealer-write-review.php:72
+msgid "No"
+msgstr "Nem"
+
+#: inc/tgm/tgm-plugin-activation.php:405
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: post type name
+#. translators: %s post type name
+#: listings/boats/filter/sidebar.php:32
+#: listings/classified/filter/sidebar.php:67
+#: listings/filter/sidebar-mobile.php:52 listings/filter/sidebar.php:43
+#: listings/motorcycles/filter/sidebar.php:61
+#, php-format
+msgid "No categories created for %s"
+msgstr "Nem kategóriák létre a %s"
+
+#: partials/user/private/become-dealer.php:244
+#: partials/user/private/become-dealer.php:332
+#: partials/user/private/dealer-settings.php:423
+#: partials/user/private/dealer-settings.php:459
+#: partials/user/private/dealer-settings.php:677
+#: partials/user/private/user-settings.php:64
+#: partials/user/private/user-settings.php:237
+msgid "No File Chosen"
+msgstr "Nincs kiválasztott fájl"
+
+#: partials/user/dealer-inventory.php:104
+#: partials/user/user-public-profile.php:90
+msgid "No Inventory added yet."
+msgstr "Nincsenek még autók a garázsodban"
+
+#: ulisting/account/my-listing.php:225
+msgid "No listings found"
+msgstr "Nem listings megtaláltam"
+
+#: partials/user/private/main.php:104
+msgid "No listings yet"
+msgstr "Még egy autó sincs a garázsodban."
+
+#: woocommerce/myaccount/orders.php:125
+msgid "No order has been made yet."
+msgstr "Nem sorrendben történt még."
+
+#: inc/tgm/tgm-plugin-activation.php:2863
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2729
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2731
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2461
+#, php-format
+msgid ""
+"No plugins to install, update or activate. <a href=\"%1$s\">Return to the "
+"Dashboard</a>"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2837
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2691
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2693
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: ulisting/account/saved-searches.php:46 ulisting/wishlist/wishlist.php:64
+msgid "No result"
+msgstr "Nincs eredmény"
+
+#: index.php:124
+msgid "No Results"
+msgstr "Eredmény"
+
+#: inc/helpers.php:408
+msgid "No results found"
+msgstr "Nincs találat"
+
+#: partials/listing-cars/listing-grid-loop-magazine.php:94
+msgid "No reviews for this Vehicle"
+msgstr "Nincs hozzászólás ehhez a Járműhöz"
+
+#: ulisting/builder/element/similar-listings.php:37
+msgid "No similar listings found"
+msgstr "Nem hasonló listák megtaláltam"
+
+#: partials/trade-in.php:100 partials/trade-in.php:610
+#: partials/trade-in.php:1046
+msgid "Nonce is expired"
+msgstr "Egyszer lejárt"
+
+#: partials/compare.php:237 partials/compare.php:241
+msgid "None"
+msgstr "Nincs megadva"
+
+#: listings/filter/results.php:80
+msgid "Not found any vehicle based on your filter"
+msgstr "Nem található jármű az Ön szűrője alapján"
+
+#: inc/tgm/tgm-plugin-activation.php:2248
+msgid "Not Installed"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:117
+msgid "Not that bad"
+msgstr "Nem rossz"
+
+#: woocommerce/order/order-details-customer.php:31
+#: woocommerce/order/order-details.php:105
+msgid "Note:"
+msgstr "Megjegyzés:"
+
+#: partials/user/private/become-dealer.php:305
+#: partials/user/private/dealer-settings.php:572
+msgid "Notes"
+msgstr "Megjegyzések"
+
+#: inc/woocommerce_setups.php:104
+msgid "Number of Images per slot"
+msgstr "Képek száma garázshelyenként"
+
+#: inc/woocommerce_setups.php:100
+msgid "Number of Slots"
+msgstr "Garázshelyek száma"
+
+#: partials/modals/trade-offer.php:17
+msgid "Offer Price"
+msgstr "Ajánlati Ár"
+
+#: ulisting/account/edit-profile.php:89
+msgid "Office phone"
+msgstr "Irodai telefon"
+
+#: ulisting/account/dashboard.php:52
+msgid "Office:"
+msgstr "Iroda:"
+
+#: ulisting/account/edit-profile.php:156 ulisting/account/edit-profile.php:157
+msgid "Old password"
+msgstr "Régi jelszó"
+
+#: comments.php:31
+msgid "Older Comments"
+msgstr "Régebbi Hozzászólások"
+
+#: woocommerce/single-product-reviews.php:132
+msgid ""
+"Only logged in customers who have purchased this product may leave a review."
+msgstr ""
+"Csak bejelentkezett ügyfelek, akik megvásárolták ezt a terméket, lehet, hogy "
+"egy felülvizsgálat."
+
+#: inc/scripts_styles.php:497
+msgctxt "Open Sans font: on or off"
+msgid "on"
+msgstr "a"
+
+#: inc/custom.php:1623
+msgid "or"
+msgstr ""
+
+#: woocommerce/myaccount/my-orders.php:29
+#: woocommerce/myaccount/my-orders.php:55
+msgid "Order"
+msgstr "Rendelés"
+
+#: woocommerce/myaccount/view-order.php:29
+#, php-format
+msgid "Order #%1$s was placed on %2$s and is currently %3$s."
+msgstr "A #%1$s számú %2$s-ai rendelés állapota %3$s."
+
+#: woocommerce/emails/email-order-details.php:30
+#: woocommerce/emails/email-order-details.php:32
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: woocommerce/order/tracking.php:22
+#, php-format
+msgid "Order #%s which was made %s has the status &ldquo;%s&rdquo;"
+msgstr ""
+
+#: woocommerce/order/order-again.php:31
+msgid "Order Again"
+msgstr "Újrarendelés"
+
+#: woocommerce/order/order-details.php:64
+msgid "Order Details"
+msgstr "Rendelés részletei"
+
+#: woocommerce/order/form-tracking.php:36
+msgid "Order ID"
+msgstr "Rendelés AZONOSÍTÓ"
+
+#: woocommerce/myaccount/my-orders.php:70
+msgid "Order Number"
+msgstr "Rendelési Szám"
+
+#: woocommerce/checkout/thankyou.php:58
+msgid "Order number:"
+msgstr "Rendelési szám:"
+
+#: woocommerce/myaccount/view-order.php:37 woocommerce/order/tracking.php:35
+msgid "Order updates"
+msgstr "Rendelés frissítések"
+
+#: partials/user/dealer-reviews.php:41
+#: partials/user/dealer-single-review.php:81
+#: partials/user/dealer-write-review.php:58
+msgid "out of"
+msgstr "ki"
+
+#: inc/custom.php:2171 partials/user/dealer-single-review.php:12
+#: partials/user/dealer-write-review.php:44
+msgid "Overall Experience"
+msgstr "Általános Tapasztalat"
+
+#: partials/trade-in.php:31 partials/trade-in.php:306 partials/trade-in.php:544
+#: partials/trade-in.php:767 partials/trade-in.php:978
+#: partials/trade-in.php:1209
+msgid "Owner"
+msgstr "Autó tulajdonos neve"
+
+#: page.php:95 partials/blog/content.php:22 partials/blog/content.php:113
+#: partials/magazine/main-interview.php:32 partials/magazine/main.php:40
+msgid "Page"
+msgstr "Oldal"
+
+#: page.php:91 partials/blog/content.php:18 partials/blog/content.php:109
+#: partials/magazine/main-interview.php:28 partials/magazine/main.php:36
+msgid "Pages:"
+msgstr "Oldalak:"
+
+#: ulisting/account/saved-searches.php:22
+#: ulisting/saved-searches/saved-searches.php:20
+msgid "Params"
+msgstr "Params"
+
+#: woocommerce/myaccount/form-login.php:62
+#: woocommerce/myaccount/form-login.php:171
+msgid "PASSWORD"
+msgstr "Jelszó"
+
+#: listings/add_car/check_user.php:82
+#: partials/header/header-classified-five/parts/account-dropdown.php:57
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:57
+#: partials/user/private/mobile/user.php:12 partials/user/user-dropdown.php:50
+#: ulisting/account/login.php:28 ulisting/account/register.php:71
+#: woocommerce/myaccount/form-login.php:66
+#: woocommerce/myaccount/form-login.php:174
+msgid "Password"
+msgstr "Jelszó"
+
+#: listings/add_car/registration.php:57
+msgid "Password *"
+msgstr "Jelszó *"
+
+#: woocommerce/myaccount/form-edit-account.php:64
+msgid "Password change"
+msgstr "Jelszó módosítása"
+
+#: partials/user/private/password-recovery.php:22
+msgid "Password changed"
+msgstr "Jelszó megváltoztatva"
+
+#: partials/user/private/password-recovery.php:30
+msgid "Password Recovery"
+msgstr "Jelszó visszaállítás"
+
+#: inc/email_template_manager/email_template_manager.php:21
+msgid "Password recovery"
+msgstr "Jelszó visszaállítás"
+
+#: ulisting/account/register.php:80
+msgid "Password repeat"
+msgstr "Ismételje meg a jelszót"
+
+#: woocommerce/myaccount/lost-password-confirmation.php:20
+msgid "Password reset email has been sent."
+msgstr "Jelszó e-mail elküldésre került."
+
+#: partials/user/private/user-plans.php:118
+msgid "Pause"
+msgstr "Szünet"
+
+#: ulisting/pricing-plan/payment.php:134 woocommerce/checkout/thankyou.php:40
+#: woocommerce/myaccount/my-orders.php:91
+msgid "Pay"
+msgstr "Fizetés"
+
+#: listings/add_car/check_user.php:132 listings/add_car/user_info.php:67
+#: listings/add_car/user_info.php:140
+msgid "Pay for Listing"
+msgstr "Fizetni Lista"
+
+#: listings/add_car/check_user.php:128 listings/add_car/user_info.php:63
+#: listings/add_car/user_info.php:136
+msgid "Pay for this Listing"
+msgstr "Fizetni Lista"
+
+#: partials/rental/main-shop/price.php:174
+msgid "Pay now"
+msgstr "Most fizetni"
+
+#: partials/user/private/main.php:59
+msgid "Pay Per Listings"
+msgstr "Pay Per Listák"
+
+#: woocommerce/checkout/payment.php:31
+msgid "Payment"
+msgstr "Fizetés"
+
+#: inc/woocommerce_setups_rental.php:1407
+msgid ""
+"Payment amount doesn`t depend on rental days. Only one time payment for this "
+"option."
+msgstr ""
+"Fizetés összege nem függ a bérleti nap. Csak egy idő fizetési ezt a "
+"lehetőséget."
+
+#: inc/woocommerce_setups_rental.php:550
+#: partials/rental/wizard-nav/nav-step-3.php:33
+msgid "Payment information"
+msgstr "Fizetési információ"
+
+#: ulisting/pricing-plan/payment.php:71 ulisting/pricing-plan/payment.php:100
+msgid "Payment Method"
+msgstr "Fizetési mód"
+
+#: ulisting/account/payment-history.php:31
+msgid "Payment method"
+msgstr "Fizetési mód"
+
+#: woocommerce/checkout/thankyou.php:82
+msgid "Payment method:"
+msgstr "Fizetési mód:"
+
+#: inc/user-extra.php:232
+msgid "Payment status"
+msgstr "Fizetési állapota"
+
+#: ulisting/account/my-plans/list.php:34
+msgid "Payment Type"
+msgstr "Fizetési Típus"
+
+#: listings/loop/default/list/features.php:121
+#: partials/listing-cars/listing-directive-list-loop-actions.php:87
+#: partials/listing-cars/listing-list-loop-actions.php:85
+#: partials/single-aircrafts/action-bar.php:94
+#: partials/single-car-boats/boats-actions.php:78
+#: partials/single-car/car-actions.php:90
+msgid "PDF brochure"
+msgstr "PDF kiadvány"
+
+#: inc/value_my_car/admin-page.php:61
+#: partials/user/private/user-inventory.php:36
+#: ulisting/account/my-listing.php:86
+msgid "Pending"
+msgstr "Függőben"
+
+#: partials/listing-cars/listing-list-owner-actions.php:28
+msgid "Pending..."
+msgstr "Folyamatban van..."
+
+#: inc/woocommerce_setups_rental.php:1363
+msgid "Per Hour:"
+msgstr "Óránként:"
+
+#: woocommerce/single-product-reviews.php:114
+msgid "Perfect"
+msgstr "Tökéletes"
+
+#: partials/listing-cars/listing-grid-loop-magazine.php:62
+#: partials/single-car/car-review_rating.php:36
+msgid "Performance"
+msgstr "Teljesítmény"
+
+#: partials/modals/car-calculator.php:78
+#: partials/single-car-boats/boats-calculator.php:45
+#: partials/single-car/car-calculator.php:58
+msgid "Period"
+msgstr "Időszak"
+
+#: partials/user/listing-list-user-info.php:59
+msgid "Personal Seller"
+msgstr "Magánszemély"
+
+#: inc/custom.php:5430 inc/user-extra.php:26
+#: partials/modals/get-car-price.php:33 partials/modals/test-drive.php:41
+#: partials/modals/trade-offer.php:45
+#: partials/user/private/dealer-settings.php:499
+#: partials/user/private/user-settings.php:99
+msgid "Phone"
+msgstr "Telefon"
+
+#: listings/add_car/registration.php:38 partials/trade-in.php:456
+#: partials/trade-in.php:888 partials/trade-in.php:1331
+msgid "Phone number"
+msgstr "Telefonszám"
+
+#: partials/modals/statistics-modal.php:32
+msgid "Phone number views"
+msgstr "Telefonszám megtekintések"
+
+#: partials/modals/statistics-modal.php:155
+msgid "Phone views"
+msgstr "Telefon megtekintések"
+
+#: inc/woocommerce_setups_rental.php:1046
+msgid "Phone:"
+msgstr "Telefon:"
+
+#: inc/custom.php:5436
+msgid "Photo"
+msgstr ""
+
+#: inc/woocommerce_setups_rental.php:530
+msgid "Pick Up"
+msgstr "Vedd Fel"
+
+#: partials/rental/wizard-nav/nav-step-1.php:33
+msgid "Pick up"
+msgstr "Vedd fel"
+
+#: woocommerce/emails/email-order-details.php:65
+msgid "Pickup date"
+msgstr "Felvételi dátum"
+
+#: woocommerce/emails/email-order-details.php:73
+msgid "Pickup location"
+msgstr "Felvételi helye"
+
+#: ulisting/pricing-plan/payment.php:137
+msgid "Place Order"
+msgstr "Hely Érdekében,"
+
+#: listings/loop/boats/list/image.php:90
+#: listings/loop/classified/grid/image.php:55
+#: listings/loop/classified/list/image-inventory-no-filter.php:194
+#: listings/loop/default/grid/image.php:61
+#: listings/loop/default/list/image.php:38 partials/car-filter-ev-loop.php:23
+#: partials/car-filter-loop.php:45
+#: partials/inventory-search-results-carousel-loop.php:113
+#: partials/inventory-search-results-carousel-loop.php:122
+#: partials/inventory-search-results-carousel-loop.php:128
+#: partials/inventory-search-results-carousel-loop.php:134
+#: partials/inventory-search-results-carousel-loop.php:140
+#: partials/listing-cars/listing-list-directory-edit-loop.php:141
+#: partials/listing-cars/motos/image.php:43
+#: partials/listing-cars/motos/list.php:176
+#: partials/listing-cars/motos/moto-single-grid.php:138
+#: partials/single-aircrafts/gallery.php:18
+#: partials/single-aircrafts/gallery.php:81
+#: partials/single-car-boats/boat-image.php:14
+#: partials/single-car-listing/car-gallery.php:57
+#: partials/single-car-listing/car-gallery.php:205
+#: partials/single-car-motorcycle/car-gallery.php:30
+#: partials/single-car-motorcycle/car-gallery.php:83
+#: partials/single-car/car-gallery.php:46
+msgid "Placeholder"
+msgstr "Helyőrző"
+
+#: ulisting/account/my-plans/list.php:31 ulisting/add-listing/form.php:122
+msgid "Plan"
+msgstr "Terv"
+
+#: partials/modals/subscription_ended.php:12
+msgid "Plan days left:"
+msgstr "Terv nap van hátra:"
+
+#: ulisting/add-listing/form.php:228
+msgid "Plan for Feature"
+msgstr "Terv Funkció"
+
+#: partials/single-aircrafts/header-search.php:29
+msgid "Planes"
+msgstr "Gépek"
+
+#: partials/title_box.php:253
+msgid "Plans"
+msgstr "Előfizetési csomagok"
+
+#: inc/stm-ajax.php:1025
+msgid "Please add item price"
+msgstr "Kérjük, adja meg az árat!"
+
+#: inc/stm-ajax.php:577
+msgid "Please add rating"
+msgstr "Kérjük, add értékelés"
+
+#: inc/tgm/tgm-plugin-activation.php:409
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:940 inc/tgm/tgm-plugin-activation.php:950
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: inc/stm-ajax.php:83
+msgid "Please enter correct email"
+msgstr "Kérjük, írja be a megfelelő e-mail"
+
+#: inc/stm-ajax.php:87
+msgid "Please enter correct phone number"
+msgstr "Kérjük, írja be a megfelelő telefonszám"
+
+#: inc/value_my_car/value_my_car.php:44
+msgid "Please enter required fields"
+msgstr "Kérjük, töltse ki a kötelező mezőket."
+
+#: partials/trade-in.php:52 partials/trade-in.php:562 partials/trade-in.php:999
+msgid "Please fill"
+msgstr "Kérjük, töltse ki"
+
+#: inc/stm-ajax.php:79 inc/stm-ajax.php:91 inc/stm-ajax.php:96
+#: inc/stm-ajax.php:157 inc/stm-ajax.php:226 inc/stm-ajax.php:345
+msgid "Please fill all fields"
+msgstr "Kérem töltse ki a mezőket"
+
+#: partials/modals/car-calculator.php:180
+#: partials/single-car-boats/boats-calculator.php:144
+#: partials/single-car/car-calculator.php:160
+msgid "Please fill Down Payment field"
+msgstr "Kérjük, töltse ki az előleg mező"
+
+#: woocommerce/checkout/payment.php:45
+msgid "Please fill in your details above to see available payment methods."
+msgstr ""
+"Kérjük, töltse ki a részletek felett, hogy rendelkezésre álló fizetési módok."
+
+#: partials/modals/car-calculator.php:170
+#: partials/single-car-boats/boats-calculator.php:134
+#: partials/single-car/car-calculator.php:150
+msgid "Please fill Interest Rate field"
+msgstr "Kérjük, töltse ki Kamatláb mező"
+
+#: partials/modals/car-calculator.php:175
+#: partials/single-car-boats/boats-calculator.php:139
+#: partials/single-car/car-calculator.php:155
+msgid "Please fill Period field"
+msgstr "Kérjük, töltse ki az Időszak mező"
+
+#: inc/stm-ajax.php:727
+msgid "Please fill required fields"
+msgstr "Kérjük, töltse ki a kötelező mezőket."
+
+#: partials/modals/car-calculator.php:165
+#: partials/single-car-boats/boats-calculator.php:129
+#: partials/single-car/car-calculator.php:145
+msgid "Please fill Vehicle Price field"
+msgstr "Kérjük, töltse ki Jármű Ár mező"
+
+#: partials/user/private/become-dealer.php:185
+#: partials/user/private/dealer-settings.php:138
+#: partials/user/private/dealer-settings.php:217
+msgid "Please load image with right extension (jpg, jpeg, png)"
+msgstr "Kérem töltse kép jobb kiterjesztés (jpg, jpeg, png)"
+
+#: inc/woocommerce_setups.php:402
+msgid "Please make featured this Listing manually"
+msgstr "Kérjük, hogy szerepelt ez a Lista kézzel"
+
+#: inc/stm-ajax.php:165 inc/stm-ajax.php:234 partials/trade-in.php:15
+#: partials/trade-in.php:528 partials/trade-in.php:961
+msgid "Please prove you're not a robot"
+msgstr "Kérlek, bizonyítsd be, hogy nem egy robot"
+
+#: inc/woocommerce_setups.php:398
+msgid "Please publish this Listing manually"
+msgstr "Kérem, tegye közzé ezt a profilt kézzel"
+
+#: inc/stm-ajax.php:1059
+msgid "Please select plan"
+msgstr "Kérjük, válasszon előfizetést"
+
+#: partials/rental/common/order-info-empty.php:8
+msgid "Please select your vehicle "
+msgstr ""
+
+#: functions.php:79
+msgid ""
+"Please update the plugins right below as well! It is essential to update "
+"these plugins for the theme to work properly."
+msgstr ""
+"Kérjük, frissítse az plugins alatt is! Lényeges, hogy ezek a bővítmények "
+"frissítése a téma, hogy működik megfelelően."
+
+#: inc/stm-ajax.php:561 inc/stm-ajax.php:565
+msgid "Please, check you are not a dealer."
+msgstr "Kérjük, ellenőrizze, hogy nem egy kereskedő."
+
+#: inc/stm-ajax.php:556
+msgid "Please, enter review text."
+msgstr "Kérjük, adja meg felülvizsgálati szöveg."
+
+#: inc/stm-ajax.php:542
+msgid "Please, enter review title."
+msgstr "Kérjük, adja meg felülvizsgálati címet."
+
+#: hb_templates/elements/multi-currency/multi-currency.php:50
+#: partials/top-bar-auto-parts.php:75
+msgid "Please, install WooCommerce & Multi Currency for WooCommerce"
+msgstr "Kérjük, telepítse a WooCommerce & Multi Valuta WooCommerce"
+
+#: inc/stm-ajax.php:878
+msgid "Please, log in"
+msgstr "Kérem, jelentkezzen be"
+
+#: inc/helpers.php:409 listings/add_car/step_7.php:42
+msgid "Please, log in to view your available plans"
+msgstr "Kérem, jelentkezzen be, az adatok megtekintéséhez"
+
+#: inc/tgm/tgm-plugin-activation.php:2484
+msgid "Plugin"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:1135
+#: inc/tgm/tgm-plugin-activation.php:2877
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:403 inc/tgm/tgm-plugin-activation.php:3079
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:3078
+msgid "Plugin activation failed."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:406
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2319
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: partials/user/dealer-inventory.php:42
+msgid "Popular items"
+msgstr "Népszerű elemek"
+
+#: woocommerce/myaccount/my-address.php:99
+msgid "Postcode"
+msgstr "Irányítószám"
+
+#: partials/blog/content-list-loop.php:42 partials/blog/content.php:80
+msgid "Posted by:"
+msgstr "Írta:"
+
+#: inc/tgm/tgm-plugin-activation.php:2231
+msgid "Pre-Packaged"
+msgstr ""
+
+#: ulisting/listing-list/pagination.php:27
+msgid "Prev"
+msgstr "Prev"
+
+#: partials/magazine/content/previous_next_pagination.php:42
+msgid "PREVIOUS"
+msgstr "ELŐZŐ"
+
+#: inc/helpers.php:401 woocommerce/myaccount/orders.php:109
+msgid "Previous"
+msgstr "Előző"
+
+#: inc/rental/PriceForDatePeriod.php:530 inc/rental/PriceForDatePeriod.php:570
+#: inc/rental/PriceForQuantityDays.php:281
+#: inc/rental/PriceForQuantityDays.php:326 inc/rental/PricePerHour.php:201
+#: listings/add_car/price_templates/price.php:3 partials/compare.php:189
+#: partials/listing-layout-parts/boats-list-sort.php:29
+#: woocommerce/cart/cart.php:31 woocommerce/cart/cart.php:89
+#: woocommerce/emails/email-order-details.php:40
+msgid "Price"
+msgstr "Ár"
+
+#: inc/rental/PricePerHour.php:194
+msgid "Price For Date Period"
+msgstr "Ár Dátuma Időszak"
+
+#: inc/rental/PricePerHour.php:186
+msgid "Price Per Hour"
+msgstr "Ár / Óra"
+
+#: inc/woocommerce_setups.php:108
+msgid "Price Plan User Role"
+msgstr "Előfizetési terv felhasználói szerepkör"
+
+#: woocommerce/checkout/review-order.php:62
+msgid "Pricing plan"
+msgstr ""
+
+#: ulisting/account/my-plans/list.php:47
+msgid "Pricing Plan not found "
+msgstr ""
+
+#: inc/woocommerce_setups.php:91
+msgid "Pricing Plan Options (Works only with \"Subscription\" Product)"
+msgstr "Előfizetési terv opciók (csak \"Előfizetés\" termékkel működik)"
+
+#: ulisting/pricing-plan/list.php:41
+msgid ""
+"Pricing plans are currently under development. Please contact the site "
+"administrator for details."
+msgstr ""
+"Díjcsomagok jelenleg fejlesztés alatt áll. Kérjük, lépjen kapcsolatba az "
+"adminisztrátorral a részletekért."
+
+#: inc/setup.php:608
+msgid "Primary Sidebar"
+msgstr "Elsődleges Tálaló"
+
+#: partials/rental/common/order-print.php:3
+msgid "Print"
+msgstr "Nyomtatás"
+
+#: partials/single-aircrafts/action-bar.php:41
+#: partials/single-car/car-actions.php:123
+msgid "Print page"
+msgstr "Oldal nyomtatása"
+
+#: listings/add_car/registered.php:27 listings/add_car/user_info.php:104
+#: partials/single-car-listing/car-dealer.php:133
+#: partials/user/private/mobile/user-profile.php:22
+#: partials/user/private/user.php:38 partials/user/user-public-profile.php:35
+msgid "Private Seller"
+msgstr "Magánszemély"
+
+#: woocommerce/cart/cart.php:29 woocommerce/cart/cart.php:58
+#: woocommerce/checkout/review-order.php:23
+#: woocommerce/emails/email-order-details.php:38
+#: woocommerce/order/order-details.php:48
+msgid "Product"
+msgstr "Termék"
+
+#: woocommerce/cart/cart.php:29
+msgid "Product Name"
+msgstr "Termék Neve"
+
+#: woocommerce/global/quantity-input.php:51
+msgctxt "Product quantity input tooltip"
+msgid "Qty"
+msgstr "Db"
+
+#: partials/header/parts/mobile_menu_items.php:28
+msgid "Profile"
+msgstr "Profil"
+
+#: inc/custom.php:1765 partials/user/private/dealer-settings.php:390
+#: partials/user/private/user-settings.php:22
+msgid "Profile Settings"
+msgstr "Profilbeállítások"
+
+#: ulisting/account/my-listing.php:179
+msgid "Promotion ends:"
+msgstr "Promóció vége:"
+
+#: ulisting/account/my-listing.php:178
+msgid "Promotion over."
+msgstr "Promóció vége."
+
+#: ulisting/account/my-listing.php:180
+msgid "Promotion will start:"
+msgstr "Akció kezdete:"
+
+#: partials/trade-in.php:1179
+msgid "Provide a hosted video url of your boat"
+msgstr "Biztosítani egy adott otthont a videó url-jét a hajó"
+
+#: partials/trade-in.php:276 partials/trade-in.php:740
+msgid "Provide a hosted video url of your car"
+msgstr "Videó URL"
+
+#: inc/custom.php:5325
+msgid "Public, Sticky"
+msgstr ""
+
+#: ulisting/account/my-listing.php:82 ulisting/account/my-listing.php:141
+msgid "Publish"
+msgstr "Közzé"
+
+#: partials/rental/common/order-info-empty.php:53
+#: partials/rental/common/order-info.php:51
+#: partials/rental/common/order-info.php:213
+#: partials/rental/common/order-info.php:279
+#: partials/rental/main-shop/promo-popup.php:23 woocommerce/cart/cart.php:33
+msgid "QTY"
+msgstr "DB"
+
+#: woocommerce/cart/cart.php:33 woocommerce/cart/cart.php:95
+#: woocommerce/emails/email-order-details.php:39
+#: woocommerce/global/quantity-input.php:24
+msgid "Quantity"
+msgstr "Mennyiség"
+
+#: partials/listing-cars/motos/list-actions.php:46
+#: partials/single-car-motorcycle/car-links.php:35
+msgid "Quote by Phone"
+msgstr "Árajánlatot Telefonon"
+
+#: partials/rental/main-shop/promo-popup.php:24
+msgid "RATE"
+msgstr "SEBESSÉG"
+
+#: partials/rental/common/order-info-empty.php:26
+#: partials/rental/common/order-info-empty.php:54
+#: partials/rental/common/order-info.php:47
+#: partials/rental/common/order-info.php:52
+#: partials/rental/common/order-info.php:214
+msgid "Rate"
+msgstr "Sebesség"
+
+#: woocommerce/single-product-reviews.php:113
+msgid "Rate&hellip;"
+msgstr "Értékelje..."
+
+#: partials/single-car/car-review_rating.php:19
+msgid "Ratings"
+msgstr ""
+
+#: partials/user/dealer-reviews.php:24
+msgid "ratings"
+msgstr "értékelések"
+
+#: partials/user/private/dealer-settings.php:595
+#: partials/user/private/user-settings.php:142
+msgid "Re-enter New Password"
+msgstr "Új jelszó ismét"
+
+#: woocommerce/myaccount/form-reset-password.php:32
+msgid "Re-enter new password"
+msgstr "Új jelszó ismét"
+
+#: partials/user/dealer-inventory.php:43
+msgid "Recent items"
+msgstr "A legutóbbi elemek"
+
+#: woocommerce/myaccount/my-orders.php:49
+msgid "Recent Orders"
+msgstr "Utóbbi Parancs"
+
+#: partials/user/dealer-reviews.php:49
+msgid "Recommend"
+msgstr "Ajánlom"
+
+#: inc/tgm/tgm-plugin-activation.php:2209
+msgid "Recommended"
+msgstr ""
+
+#: partials/single-aircrafts/title.php:28
+msgid "Reg Number: "
+msgstr ""
+
+#: ulisting/add-listing/form.php:61
+msgid "Region"
+msgstr "Régió"
+
+#: partials/header/header-classified-five/parts/login-reg-links.php:12
+#: partials/header/header-ev-dealer/parts/login-reg-links.php:12
+#: partials/top-bar-auto-parts.php:39 partials/top-bar-boats.php:100
+#: partials/top-bar-parts/top-bar-auth.php:48
+#: partials/top-bar-parts/top-bar-auth.php:74 ulisting/account/register.php:89
+#: woocommerce/myaccount/form-login.php:124
+#: woocommerce/myaccount/form-login.php:195
+#: woocommerce/myaccount/form-login.php:200
+msgid "Register"
+msgstr "Regisztráljon"
+
+#: listings/add_car/step_1_additional_fields.php:21
+#: listings/loop/woo/listing_data.php:19 listings/loop/woo/listing_data.php:28
+#: partials/single-car-listing/car-data.php:24
+#: partials/single-car-listing/car-data.php:33
+msgid "Registered"
+msgstr "Regisztrált"
+
+#: ulisting/account/account.php:31
+msgid "Registration"
+msgstr "Regisztráció"
+
+#: woocommerce/single-product/related.php:26
+msgid "Related products"
+msgstr "Kapcsolódó termékek"
+
+#: listings/add_car/check_user.php:89
+#: partials/header/header-classified-five/parts/account-dropdown.php:64
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:64
+#: partials/user/private/mobile/user.php:19 partials/user/user-dropdown.php:57
+#: ulisting/account/login.php:42 woocommerce/myaccount/form-login.php:85
+#: woocommerce/myaccount/form-login.php:97
+msgid "Remember me"
+msgstr "Emlékezz rám"
+
+#: inc/rental/DiscountByDays.php:177 inc/rental/DiscountByDays.php:212
+#: inc/rental/PriceForDatePeriod.php:541 inc/rental/PriceForDatePeriod.php:579
+#: inc/rental/PriceForQuantityDays.php:298
+#: inc/rental/PriceForQuantityDays.php:342
+#: partials/rental/product/option.php:91
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: inc/scripts_styles.php:337 listings/loop/default/grid/image.php:11
+#: listings/loop/default/list/compare.php:13 partials/compare.php:123
+#: partials/listing-cars/motos/grid.php:41
+#: partials/listing-cars/motos/moto-single-grid.php:45
+msgid "Remove from compare"
+msgstr "Eltávolítás az összehasonlításból"
+
+#: inc/scripts_styles.php:338
+msgid "Remove from favorites"
+msgstr "Törlés a kedvencek közül"
+
+#: ulisting/listing-compare/compare-page.php:37
+msgid "Remove From List"
+msgstr "Eltávolítás a listáról"
+
+#: inc/stm-ajax.php:34 listings/loop/default/list/features.php:87
+#: partials/compare.php:87 partials/compare.php:181
+#: partials/listing-cars/listing-directive-list-loop-actions.php:62
+#: partials/listing-cars/listing-list-loop-actions.php:58
+#: partials/single-aircrafts/action-bar.php:60
+#: partials/single-car-boats/boats-actions.php:51
+#: partials/single-car/car-actions.php:70
+msgid "Remove from list"
+msgstr "Eltávolítás a listáról"
+
+#: woocommerce/cart/cart.php:125
+msgid "Remove this item"
+msgstr "Távolítsa el ez a tétel"
+
+#: partials/modals/subscription_ended.php:17
+msgid "Renew"
+msgstr "Megújítja"
+
+#: inc/helpers.php:23 inc/setup.php:41
+msgid "RENT A CAR SERVICE"
+msgstr "RENT A CAR SERVICE"
+
+#: inc/setup.php:47
+msgid "RENT A CAR SERVICE ELEMENTOR"
+msgstr ""
+
+#: inc/helpers.php:30 inc/setup.php:95
+msgid "RENT A CAR TWO"
+msgstr "BÉRELJEN AUTÓT, KÉT"
+
+#: partials/rental/common/order-info-empty.php:78
+#: partials/rental/common/order-info.php:199
+#: partials/rental/main-shop/promo-popup.php:147
+msgid "Rental Charges Rate"
+msgstr "Bérleti Díjak Mértéke"
+
+#: inc/custom.php:6382
+msgid "Rental icons"
+msgstr ""
+
+#: inc/value_my_car/admin-page.php:132
+msgid "Reply"
+msgstr "Válasz"
+
+#: inc/value_my_car/value_my_car.php:229
+msgid "Reply was sent"
+msgstr "Válasz küldték"
+
+#: partials/user/dealer-single-review.php:119
+msgid "Report"
+msgstr "Jelentés"
+
+#: inc/email_template_manager/email_template_manager.php:20
+msgid "Report Review"
+msgstr "Jelentés Felülvizsgálata"
+
+#: inc/stm-ajax.php:774
+msgid "Reported"
+msgstr "Jelentett"
+
+#: partials/modals/get-car-price.php:41 partials/modals/test-drive.php:93
+#: partials/modals/test-drive.php:95 partials/modals/trade-offer.php:98
+#: partials/modals/trade-offer.php:100
+msgid "Request"
+msgstr "Igény beküldése"
+
+#: partials/single-car-motorcycle/car-links.php:19
+msgid "Request a quote"
+msgstr "Kérjen árajánlatot"
+
+#: partials/modals/get-car-price.php:7
+msgid "Request car price"
+msgstr "Kérelem autó ár"
+
+#: inc/email_template_manager/email_template_manager.php:14
+msgid "Request car price [car]"
+msgstr ""
+
+#. translators: listing title
+#: partials/trade-in.php:41
+#, php-format
+msgid "Request for %s"
+msgstr "Kérelem %s"
+
+#: inc/email_template_manager/email_template_manager.php:22
+msgid "Request for becoming a dealer"
+msgstr "Kérés, hogy egy kereskedő"
+
+#: inc/email_template_manager/email_template_manager.php:13
+msgid "Request Test Drive [car]"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2206
+msgid "Required"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2260
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:2263
+msgid "Requires Update"
+msgstr ""
+
+#: partials/rental/wizard-nav/main.php:3
+msgid "Reservation"
+msgstr "Foglalás"
+
+#: woocommerce/myaccount/orders.php:68
+msgid "Reservation Period"
+msgstr "Foglalási Időszak"
+
+#: partials/rental/wizard-nav/nav-step-3.php:25
+msgid "Reserve Your Vehicle"
+msgstr "Fenntartjuk A Jármű"
+
+#: inc/helpers.php:400 listings/classified/filter/sidebar.php:45
+#: listings/motorcycles/filter/sidebar.php:42
+msgid "Reset All"
+msgstr "Összes Visszaállítása"
+
+#: listings/classified/filter/sidebar.php:177
+#: listings/filter/sidebar-mobile.php:194 listings/filter/sidebar.php:156
+#: listings/motorcycles/filter/sidebar.php:167
+#: ulisting/listing-list/filter.php:22
+msgid "Reset all"
+msgstr "Összes visszaállítása"
+
+#: listings/filter/results.php:83
+msgid "Reset filters"
+msgstr "Szűrők visszaállítása"
+
+#: woocommerce/myaccount/form-lost-password.php:42
+msgid "Reset password"
+msgstr "Jelszó visszaállítása"
+
+#: woocommerce/emails/email-order-details.php:81
+msgid "Return date"
+msgstr "Vissza dátuma"
+
+#: woocommerce/emails/email-order-details.php:89
+msgid "Return location"
+msgstr "Vissza helye"
+
+#: woocommerce/checkout/thankyou.php:130
+msgid "Return to account"
+msgstr "Vissza a fiókhoz"
+
+#: inc/tgm/tgm-plugin-activation.php:401
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:830 inc/tgm/tgm-plugin-activation.php:3465
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:402
+msgid "Return to the dashboard"
+msgstr ""
+
+#: inc/stm_single_dealer.php:68 partials/single-car-listing/car-dealer.php:61
+#: partials/user/dealer-reviews.php:78
+#: woocommerce/single-product-reviews.php:37
+msgid "Reviews"
+msgstr "Vélemények"
+
+#: ulisting/account/register.php:65
+msgid "Role"
+msgstr "Szerep"
+
+#: ulisting/account/my-listing.php:183
+msgid "Running"
+msgstr "Futó"
+
+#: listings/add_car/price_templates/sale_price.php:3
+msgid "Sale Price"
+msgstr "Eladási Ár"
+
+#: woocommerce/content-product.php:67
+msgid "Sale Product"
+msgstr "Eladó Termék"
+
+#: inc/user-extra.php:214 partials/user/dealer-public-profile.php:88
+#: partials/user/private/become-dealer.php:295
+#: partials/user/private/dealer-settings.php:562
+msgid "Sales Hours"
+msgstr "Értékesítési Óra"
+
+#: partials/user/dealer-public-profile.php:72
+msgid "Sales Phone"
+msgstr "Értékesítés Telefon"
+
+#: ulisting/account/my-listing.php:209
+#: woocommerce/myaccount/form-reset-password.php:45
+msgid "Save"
+msgstr "Mentés"
+
+#: partials/trade-in.php:313 partials/trade-in.php:398
+#: partials/trade-in.php:774 partials/trade-in.php:859
+#: partials/trade-in.php:1216 partials/trade-in.php:1301
+msgid "Save and continue"
+msgstr "Mentés és FOLYTATÁS"
+
+#: partials/trade-in.php:483 partials/trade-in.php:485
+#: partials/trade-in.php:914 partials/trade-in.php:916
+#: partials/trade-in.php:1357 partials/trade-in.php:1359
+msgid "Save and finish"
+msgstr "Mentés és KÜLDÉS"
+
+#: partials/user/private/dealer-settings.php:661
+#: partials/user/private/user-settings.php:218
+msgid "Save Changes"
+msgstr "Módosítások mentése"
+
+#: woocommerce/myaccount/form-edit-account.php:97
+msgid "Save changes"
+msgstr "Módosítások mentése"
+
+#: ulisting/saved-searches/add-button.php:12
+msgid "Save Search"
+msgstr "Keresés mentése"
+
+#: ulisting/wishlist/main.php:10 ulisting/wishlist/main.php:25
+msgid "Saved Search"
+msgstr "Mentett Keresés"
+
+#: partials/rental/main-shop/price.php:109
+#, php-format
+msgid "Saves you %s"
+msgstr "Takarít meg %s"
+
+#: partials/modals/test-drive.php:13
+msgid "Schedule a Test Drive"
+msgstr "Megtekintési idő egyeztetése"
+
+#: listings/loop/default/list/features.php:66
+#: partials/listing-cars/listing-list-loop-actions.php:38
+#: partials/single-car-boats/boats-actions.php:31
+#: partials/single-car/car-actions.php:57
+msgid "Schedule Test Drive"
+msgstr "Megtekintési idő ütemezése"
+
+#: partials/single-car-motorcycle/car-links.php:27
+msgid "Schedule test drive"
+msgstr "Megtekintési idő ütemezése"
+
+#: listings/classified/filter/sidebar.php:43
+#: listings/motorcycles/filter/sidebar.php:40 partials/modals/searchform.php:6
+#: partials/title_box.php:78 ulisting/filter/stm_search_form_category.php:216
+#: ulisting/filter/stm_search_form_type.php:158
+msgid "Search"
+msgstr "Keresés"
+
+#: listings/filter/types/keywords.php:29
+msgid "Search by keywords"
+msgstr "Keresés kulcsszavak alapján"
+
+#: listings/filter/types/keywords.php:31
+msgid "Search by keywords in listings"
+msgstr ""
+
+#: listings/filter/types/keywords.php:26
+msgid "Search by keywords..."
+msgstr "Keresés kulcsszavak alapján..."
+
+#: partials/listing-layout-parts/footer-copyright-top.php:19
+msgid "Search Inventory"
+msgstr "Keresés a kínálatban"
+
+#: listings/classified/filter/sidebar.php:39
+#: listings/filter/sidebar-mobile.php:13 listings/filter/sidebar-mobile.php:22
+#: listings/filter/sidebar.php:23
+msgid "Search Options"
+msgstr "Keresési Opciók"
+
+#: ulisting/listing-list/filter.php:20
+msgid "Search options"
+msgstr "Keresési opciók"
+
+#: partials/single-car/search-results-carousel.php:42
+msgid "Search results"
+msgstr "Keresési eredmények"
+
+#: listings/filter/types/keywords.php:24
+msgid "Search..."
+msgstr "Keresés..."
+
+#: inc/stm_single_dealer.php:118
+msgid "See map"
+msgstr "Lásd a térképen"
+
+#: partials/user/private/dealer-settings.php:171
+msgid ""
+"Seems like image too small, please load image with minimal dimensions 500x282"
+msgstr ""
+"Úgy tűnik, a kép túl kicsi, kérem töltse kép, minimális méretek 500x282"
+
+#: listings/add_car/step_1.php:96 listings/add_car/step_1.php:102
+#: listings/add_car/step_1.php:183
+msgid "Select"
+msgstr "Válassza ki a"
+
+#: ulisting/account/my-listing.php:198 ulisting/add-listing/form.php:173
+msgid "select"
+msgstr "válassza ki a"
+
+#. translators: %s name option
+#: listings/add_car/step_1.php:72 listings/add_car/step_1.php:149
+#, php-format
+msgid "Select %s"
+msgstr "Válassza a %s"
+
+#: listings/add_car/step_5.php:20
+msgid "Select all the phrases that apply to your vehicle."
+msgstr "Válassza ki a kifejezéseket alkalmazni, hogy a járművet."
+
+#: listings/filter/sidebar.php:104
+msgid "Select listing status"
+msgstr ""
+
+#: listings/add_car/step_7.php:20
+msgid "Select Plan"
+msgstr "Válassza Ki Terv"
+
+#: partials/modals/rental-notification-choose-another-class.php:14
+msgid "Select Vehicle"
+msgstr "Válassza Ki A Jármű"
+
+#: partials/rental/wizard-nav/nav-step-2.php:34
+msgid "Select Vehicle/Add-ons"
+msgstr "Válassza ki a Jármű/Add-ons"
+
+#: partials/rental/main-shop/archive-content.php:4
+msgid "Select vehicle/add-ons"
+msgstr "Válassza ki a jármű/add-ons"
+
+#: listings/add_car/step_2.php:3
+msgid "Select Your Car Features"
+msgstr "Válassza Ki Az Autóját Funkciók"
+
+#: inc/email_template_manager/email_template_manager.php:17
+msgid "Sell a car"
+msgstr "Eladni az autót"
+
+#: partials/user/private/mobile/user-profile.php:114
+#: partials/user/private/user.php:69
+msgid "Seller Contact Phone"
+msgstr "Eladó kapcsolattartó telefonszáma"
+
+#: partials/user/private/mobile/user-profile.php:122
+#: partials/user/private/user.php:76
+msgid "Seller Email"
+msgstr "Eladó e-mail címe"
+
+#: partials/user/dealer-public-profile.php:97
+#: partials/user/user-public-profile.php:42
+msgid "Seller email"
+msgstr "Eladó e-mail címe"
+
+#: ulisting/custom/widget/widget_dealer_info.php:62
+msgid "Seller Email:"
+msgstr "Eladó e-mail címe"
+
+#: partials/user/user-public-profile.php:60
+msgid "Seller Inventory"
+msgstr "Eladó garázsa"
+
+#: partials/single-car-listing/car-main-four.php:49
+#: partials/single-car-listing/car-main.php:45
+msgid "Seller Note"
+msgstr "Eladó Megjegyzés"
+
+#: inc/user-extra.php:224
+msgid "Seller Notes"
+msgstr "Eladó Megjegyzések"
+
+#: partials/user/user-public-profile.php:51
+msgid "Seller phone"
+msgstr "Eladó telefon"
+
+#: partials/user/dealer-public-profile.php:132
+msgid "Seller's Notes"
+msgstr "Eladó Megjegyzések"
+
+#: partials/single-aircrafts/title.php:24
+msgid "Serial Number: "
+msgstr ""
+
+#: inc/custom.php:6391
+msgid "Service icons"
+msgstr ""
+
+#: inc/woocommerce_setups_rental.php:1338
+msgid "Sessions:"
+msgstr "Ülések:"
+
+#: ulisting/add-listing/form.php:252
+msgid "Set feature"
+msgstr "Set funkció"
+
+#: partials/user/private/password-recovery.php:37
+msgid "Set new password"
+msgstr "Új jelszó beállítása"
+
+#: inc/tgm/tgm-plugin-activation.php:639
+msgid "Set the parent_slug config variable instead."
+msgstr ""
+
+#: listings/add_car/step_6.php:14
+msgid "Set Your Asking Price"
+msgstr "Állítsa Be A Kért Ár"
+
+#: listings/loop/default/list/features.php:138 partials/blog/content.php:153
+#: partials/blog/content.php:156
+#: partials/listing-cars/listing-directive-list-loop-actions.php:98
+#: partials/listing-cars/listing-list-loop-actions.php:99
+#: partials/listing-cars/listing-list-loop-actions.php:101
+#: partials/magazine/main-interview.php:60
+#: partials/magazine/main-interview.php:63 partials/magazine/main.php:65
+#: partials/magazine/main.php:68 partials/single-aircrafts/action-bar.php:72
+#: partials/single-aircrafts/action-bar.php:74
+#: partials/single-car-boats/boats-actions.php:91
+#: partials/single-car-boats/boats-actions.php:94
+#: partials/single-car-motorcycle/car-links.php:58
+#: partials/single-car/car-actions.php:104
+#: partials/single-car/car-actions.php:107
+msgid "Share this"
+msgstr "Megosztás"
+
+#: woocommerce/checkout/form-shipping.php:42
+msgid "Ship to a different address?"
+msgstr "A hajó egy másik címre?"
+
+#: woocommerce/cart/cart-totals.php:57
+msgid "Shipping"
+msgstr "Szállítás"
+
+#: woocommerce/myaccount/my-address.php:33
+#: woocommerce/order/order-details-customer.php:79
+msgid "Shipping address"
+msgstr "Szállítási cím"
+
+#: inc/setup.php:633
+msgid "Shop"
+msgstr "Bolt"
+
+#: partials/listing-layout-parts/items-per-page.php:18
+msgid "Show"
+msgstr "Térkép"
+
+#: listings/filter/sidebar-mobile.php:170
+msgid "Show "
+msgstr ""
+
+#: listings/classified/filter/featured.php:57
+msgid "Show all"
+msgstr "Összes"
+
+#: listings/classified/filter/sidebar.php:175
+#: listings/filter/sidebar-mobile.php:159 listings/filter/sidebar.php:153
+#: listings/motorcycles/filter/sidebar.php:165
+msgid "Show cars"
+msgstr "Mutatják, autók"
+
+#: partials/user/private/dealer-settings.php:513
+#: partials/user/private/user-settings.php:118
+msgid "Show Email Address on my Profile"
+msgstr "E-mail címed megjelenítése a profilodban."
+
+#: partials/user/dealer-inventory.php:81 partials/user/dealer-inventory.php:97
+#: partials/user/dealer-reviews.php:87
+msgid "Show more"
+msgstr "További részletek"
+
+#: listings/add_car/registered.php:34 listings/add_car/user_info.php:77
+#: listings/add_car/user_info.php:149 partials/user/private/dealer.php:125
+#: partials/user/private/mobile/dealer-profile.php:122
+#: partials/user/private/mobile/user-profile.php:130
+#: partials/user/private/user.php:143
+msgid "Show my Public Profile"
+msgstr "Mutasd meg a Nyilvános Profil"
+
+#: inc/stm_single_dealer.php:102 partials/single-car-listing/car-dealer.php:79
+#: partials/single-car-listing/car-dealer.php:147
+#: partials/user/dealer-public-profile.php:79
+#: partials/user/listing-list-user-info.php:70
+#: ulisting/custom/dealer_info.php:32
+msgid "Show number"
+msgstr "Telefonszám mutatása"
+
+#: listings/add_car/registration.php:3
+#: partials/header/header-classified-five/parts/account-dropdown.php:72
+#: partials/header/header-ev-dealer/parts/account-dropdown.php:72
+#: partials/top-bar-boats.php:74 partials/user/private/mobile/user.php:32
+#: partials/user/user-dropdown.php:65 ulisting/account/account-panel.php:39
+msgid "Sign Up"
+msgstr "Regisztráljon"
+
+#: listings/add_car/registration.php:143 listings/add_car/registration.php:145
+msgid "Sign up now!"
+msgstr "Regisztráljon most!"
+
+#: ulisting/builder/element/similar-listings.php:26
+msgid "Similar Listings"
+msgstr "Hasonló Listák"
+
+#: woocommerce/checkout/payment.php:58
+msgid ""
+"Since your browser does not support JavaScript, or it is disabled, please "
+"ensure you click the <em>Update Totals</em> button before placing your order."
+" You may be charged more than the amount stated above if you fail to do so."
+msgstr ""
+
+#: inc/woocommerce_setups_rental.php:1406
+msgid "Single pay for the option"
+msgstr "Egyetlen fizetni a lehetőség"
+
+#: inc/stm-ajax.php:850 partials/user/private/become-dealer.php:80
+#: partials/user/private/dealer-settings.php:373
+msgid "Site is on demo mode"
+msgstr "Oldal demó mód"
+
+#: inc/stm-ajax.php:529 inc/stm-ajax.php:725
+msgid "Site is on demo mode."
+msgstr "Oldal demó mód."
+
+#: partials/modals/limit_exceeded.php:3
+msgid "Slots available:"
+msgstr "Rendelkezésre álló garázshely:"
+
+#: ulisting/account/edit-profile.php:127
+msgid "Social"
+msgstr "Szociális"
+
+#: inc/custom.php:4287 listings/boats/filter/sidebar.php:102
+#: listings/classified/filter/sidebar.php:134
+#: listings/filter/sidebar-mobile.php:116 listings/filter/sidebar.php:112
+#: listings/loop/default/list/badge.php:33
+#: listings/modern_filter/filters/sold_filter.php:33
+#: listings/modern_filter/filters/sold_filter.php:34
+#: listings/motorcycles/filter/sidebar.php:124
+#: partials/listing-cars/listing-directory-badges.php:29
+#: partials/listing-cars/listing-directory-badges.php:39
+#: partials/single-aircrafts/action-bar.php:113
+#: partials/single-car-listing/car-gallery.php:168
+#: partials/single-car-listing/car-price-title.php:41
+#: partials/single-car-motorcycle/car-gallery.php:70
+#: partials/single-car/car-gallery.php:94
+msgid "Sold"
+msgstr "Eladva"
+
+#: listings/add_car/step_3.php:33
+msgid "Some error occurred, try again later"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:382
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to activate the %1$s "
+"plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to activate the %1$s "
+"plugins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/tgm-plugin-activation.php:352
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to install the %1$s "
+"plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to install the %1$s "
+"plugins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/tgm-plugin-activation.php:367
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to update the %1$s plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to update the %1$s "
+"plugins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: listings/add_car/step_3.php:40
+msgid "Sorry, image is too large:"
+msgstr ""
+
+#: woocommerce/checkout/payment.php:47
+msgid ""
+"Sorry, it seems that there are no available payment methods for your state. "
+"Please contact us if you require assistance or wish to make alternate "
+"arrangements."
+msgstr ""
+"Sajnáljuk, úgy tűnik, hogy nincs rendelkezésre álló fizetési módok az állam. "
+"Akkor kérjük lépjen velünk kapcsolatba, ha segítségre van szüksége, vagy "
+"szeretné, hogy az alternatív intézkedéseket."
+
+#: inc/perpay.php:298
+msgid "Sorry, item is out of stock and cannot be added to cart"
+msgstr "Sajnáljuk, a termék elfogyott, és nem adható a kosárhoz."
+
+#: listings/add_car/step_3.php:39
+msgid "Sorry, you are trying to upload the wrong image format:"
+msgstr ""
+
+#. translators: %d: images limit
+#: listings/add_car/step_3.php:54
+#, php-format
+msgid "Sorry, you can upload only %d images per add"
+msgstr ""
+
+#: partials/user/dealer-inventory.php:39
+#: partials/user/private/user-inventory.php:33
+msgid "Sort by"
+msgstr "Rendezés"
+
+#: ulisting/account/my-listing.php:74
+msgid "Sort by status"
+msgstr "Rendezés állapota"
+
+#: ulisting/listing-list/listing-order.php:24
+msgid "SORT BY:"
+msgstr "RENDEZÉS:"
+
+#: listings/boats/filter/actions.php:6
+#: listings/classified/filter/actions.php:32 listings/filter/actions.php:11
+#: listings/motorcycles/filter/actions.php:31
+msgid "Sort by:"
+msgstr "Rendezés:"
+
+#: inc/tgm/tgm-plugin-activation.php:2485
+msgid "Source"
+msgstr ""
+
+#: listings/loop/default/list/badge.php:14
+#: partials/listing-cars/listing-directory-badges.php:20
+#: partials/single-aircrafts/action-bar.php:24
+#: partials/single-car-listing/car-gallery.php:22
+#: partials/single-car-motorcycle/car-gallery.php:17
+#: partials/single-car/car-gallery.php:23
+msgid "Special"
+msgstr "Kiemelt"
+
+#: partials/user/private/user-plans.php:120
+msgid "Start"
+msgstr "Start"
+
+#: inc/rental/PriceForDatePeriod.php:510 inc/rental/PriceForDatePeriod.php:554
+msgid "Start Date"
+msgstr "Kezdés Dátuma"
+
+#: partials/modals/searchform.php:10
+msgid "Start typing here..."
+msgstr "Kezdje el beírni ide..."
+
+#: partials/listing-cars/listing-grid-loop-magazine.php:38
+msgid "Starting at"
+msgstr "Starting at"
+
+#: woocommerce/myaccount/my-address.php:95
+msgid "State"
+msgstr "Állam"
+
+#: inc/custom.php:5340 inc/tgm/tgm-plugin-activation.php:2491
+#: partials/user/private/user-plans.php:97
+#: ulisting/account/my-plans/list.php:32
+#: ulisting/account/payment-history.php:32
+#: woocommerce/myaccount/my-orders.php:31
+#: woocommerce/myaccount/my-orders.php:57
+#: woocommerce/myaccount/my-orders.php:78
+msgid "Status"
+msgstr "Állapot"
+
+#: ulisting/pricing-plan/list.php:29 ulisting/pricing-plan/list.php:61
+#: ulisting/pricing-plan/payment.php:50
+msgid "Status:"
+msgstr "Állapot:"
+
+#: listings/add_car/step_1.php:23 listings/add_car/step_2.php:4
+#: listings/add_car/step_3.php:76 listings/add_car/step_4.php:5
+#: listings/add_car/step_4.php:38 listings/add_car/step_5.php:11
+#: listings/add_car/step_6.php:15 listings/add_car/step_7.php:14
+msgid "step"
+msgstr "lépés"
+
+#: inc/custom.php:5324
+msgid "Stick this post to the front page"
+msgstr ""
+
+#: inc/custom.php:5342 partials/blog/content-grid-loop.php:61
+#: partials/blog/grid-loop.php:32
+msgid "Sticky"
+msgstr "Ragadós"
+
+#: partials/blog/content-grid-loop.php:48 partials/blog/content-list-loop.php:7
+#: partials/blog/grid-loop.php:25
+msgid "Sticky Post"
+msgstr "Ragadós Post"
+
+#: inc/setup.php:647
+msgid "STM Listing Car Sidebar"
+msgstr "STM Lista Autó Tálaló"
+
+#: inc/setup.php:660
+msgid "STM Single Boat Sidebar"
+msgstr "STM Egyetlen Hajó Tálaló"
+
+#: inc/user-extra.php:10
+msgid "STM User/Dealer additional fields"
+msgstr "STM User/Kereskedő további mezők"
+
+#: inc/user-extra.php:62
+msgid "STM User/Dealer additional fields (socials)"
+msgstr "STM User/Kereskedő további mezők (taj számot)"
+
+#: listings/loop/default/list/features.php:52
+#: partials/listing-cars/listing-directive-list-loop-actions.php:35
+#: partials/listing-cars/listing-list-loop-actions.php:29
+#: partials/single-car-boats/boats-actions.php:22
+#: partials/single-car/car-actions.php:47
+msgid "stock"
+msgstr "raktáron"
+
+#: listings/loop/woo/listing_data.php:58 listings/loop/woo/listing_data.php:67
+msgid "Stock ID"
+msgstr "Állomány"
+
+#: partials/single-car-listing/car-data.php:63
+#: partials/single-car-listing/car-data.php:72
+msgid "Stock id"
+msgstr "Állomány"
+
+#: inc/custom.php:5858
+msgid "Stock Number"
+msgstr ""
+
+#: partials/listing-cars/motos/list.php:336
+#: partials/single-car-boats/boat-top.php:17
+msgid "Stock#"
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "StylemixThemes"
+msgstr "StylemixThemes"
+
+#: woocommerce/single-product-reviews.php:97
+msgid "Submit"
+msgstr "Benyújtaniuk"
+
+#: partials/user/private/become-dealer.php:314
+msgid "Submit for review"
+msgstr "A küldés felülvizsgálat"
+
+#: listings/add_car/check_user.php:117 listings/add_car/user_info.php:52
+#: listings/add_car/user_info.php:125
+msgid "Submit listing"
+msgstr "Küldje lista"
+
+#: partials/user/dealer-write-review.php:37
+#: partials/user/dealer-write-review.php:79
+msgid "Submit review"
+msgstr "Küldje felülvizsgálat"
+
+#: ulisting/pricing-plan/list.php:46
+msgid "Subscription"
+msgstr "Előfizetés"
+
+#: partials/user/private/main.php:54
+msgid "Subscription Listings"
+msgstr "Előfizetési Listák"
+
+#: partials/user/private/dealer.php:86 partials/user/private/dealer.php:100
+#: partials/user/private/mobile/dealer-profile.php:43
+#: partials/user/private/mobile/user-profile.php:59
+#: partials/user/private/user.php:103 partials/user/private/user.php:117
+msgid "Subscription renewal"
+msgstr "Előfizetés megújítása"
+
+#: partials/rental/main-shop/promo-popup.php:25
+msgid "SUBTOTAL"
+msgstr "RÉSZÖSSZEG"
+
+#: partials/rental/common/order-info-empty.php:55
+#: partials/rental/common/order-info.php:53
+#: partials/rental/common/order-info.php:215
+#: woocommerce/cart/cart-totals.php:35 woocommerce/checkout/review-order.php:83
+msgid "Subtotal"
+msgstr "Részösszeg"
+
+#: partials/rental/common/order-details.php:4
+msgid "Summary"
+msgstr "Összefoglaló"
+
+#: partials/magazine/main-interview.php:47 partials/magazine/main.php:52
+msgid "Tags"
+msgstr "Kategória"
+
+#: partials/blog/content.php:140
+msgid "Tags:"
+msgstr "Kategória:"
+
+#: ulisting/account/edit-profile.php:117
+msgid "Tax number"
+msgstr "Adószám"
+
+#: ulisting/account/dashboard.php:82
+msgid "Tax number:"
+msgstr "Adó szám:"
+
+#: partials/rental/common/tax.php:8
+msgid "Taxes & Fees"
+msgstr "Adó & Díjak"
+
+#: woocommerce/order/order-details-customer.php:45
+msgid "Telephone:"
+msgstr "Telefonszám:"
+
+#: inc/stm-ajax.php:1762
+#: partials/listing-cars/listing-directive-list-loop-actions.php:44
+msgid "Test Drive"
+msgstr "Megtekintési idő egyeztetése"
+
+#: partials/listing-cars/motos/list-actions.php:22
+msgid "Test drive"
+msgstr "Megtekintési idő egyeztetése"
+
+#: inc/custom.php:76
+msgid "Text Link"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:52 woocommerce/checkout/thankyou.php:168
+msgid "Thank you. Your order has been received."
+msgstr "Köszönjük. A rendelését megkaptuk."
+
+#: inc/value_my_car/value_my_car.php:88 inc/value_my_car/value_my_car.php:155
+msgid ""
+"Thanks for your request, we will contact you as soon as we review you car."
+msgstr ""
+"Köszönöm a kérést, felvesszük önnel a kapcsolatot, amint felülvizsgálat autó."
+
+#: woocommerce/myaccount/my-address.php:50
+msgid "The following addresses will be used on the checkout page by default."
+msgstr "Az alábbi címek lesznek alapértelmezésként használva fizetéskor."
+
+#: inc/tgm/tgm-plugin-activation.php:357
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/tgm-plugin-activation.php:404 inc/tgm/tgm-plugin-activation.php:2881
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/tgm-plugin-activation.php:377
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/tgm-plugin-activation.php:372
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/tgm-plugin-activation.php:3396
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:3392
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:3402
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: 404.php:7
+msgid "The page you are looking for does not exist"
+msgstr "Az oldal keres nem létezik"
+
+#: inc/tgm/tgm-plugin-activation.php:950
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:940
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: partials/rental/main-shop/archive-content.php:38
+msgid "There are no cars in this office"
+msgstr "Nincsenek autók, ebben az irodában"
+
+#: woocommerce/single-product-reviews.php:67
+msgid "There are no reviews yet."
+msgstr "Nincsenek vélemények még."
+
+#: inc/tgm/tgm-plugin-activation.php:362
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: partials/modals/rental-notification-choose-another-class.php:8
+msgid ""
+"There is no selected car class in current office. Please choose another "
+"Class!"
+msgstr ""
+"Nincs kiválasztott autó osztály aktuális office. Kérjük, válasszon egy másik "
+"Osztály!"
+
+#: partials/user/private/demo-alert.php:18
+msgid ""
+"This action cannot be performed while the website is on demo mode. For more "
+"details, please contact the website administrator."
+msgstr ""
+"Ezt a műveletet nem lehet végrehajtani, amíg a weboldal a demo mód. További "
+"részletekért, kérjük, lépjen kapcsolatba a webhely rendszergazdájával."
+
+#: inc/stm-ajax.php:1548 inc/woocommerce_setups_rental.php:1272
+#: partials/rental/main-shop/loop.php:141
+msgid "This Class is already booked in: "
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:524
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/user-extra.php:120
+msgid ""
+"This settings will only be filled by dealers, and shown only on dealer page."
+msgstr ""
+"Ez a beállítás csak akkor lesz tele a kereskedők, de csak akkor látható a "
+"kereskedő oldalon."
+
+#: inc/tgm/tgm-plugin-activation.php:347
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm/tgm-plugin-activation.php:342
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/myaccount/form-edit-account.php:50
+msgid ""
+"This will be how your name will be displayed in the account section and in "
+"reviews"
+msgstr ""
+"Ez lesz, hogy a név jelenik meg a számlán a részben, valamint az értékelés "
+"alapján"
+
+#: listings/add_car/title.php:10 partials/user/dealer-write-review.php:22
+#: ulisting/add-listing/form.php:192
+msgid "Title"
+msgstr "Cím"
+
+#: inc/tgm/tgm-plugin-activation.php:2328
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: listings/add_car/registered.php:39 listings/add_car/user_info.php:82
+#: listings/add_car/user_info.php:153
+msgid "to choose a different account"
+msgstr "válasszon egy másik fiókot"
+
+#: inc/tgm/tgm-plugin-activation.php:2322
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: partials/user/dealer-write-review.php:176
+msgid "to leave a review"
+msgstr "hagyja a véleményét"
+
+#: woocommerce/order/form-tracking.php:34
+msgid ""
+"To track your order please enter your Order ID in the box below and press "
+"the \"Track\" button. This was given to you on your receipt and in the "
+"confirmation email you should have received."
+msgstr ""
+"Nyomon követheti a rendelését, kérjük, írja be a Rendelési AZONOSÍTÓ az "
+"alábbi mezőbe, majd nyomja meg a \"Track\" gomb. Ez volt tekintettel arra, "
+"hogy a számla, valamint a visszaigazoló e-mailben megkapta."
+
+#: inc/setup.php:601
+msgid "Top bar menu"
+msgstr "Top bár menü"
+
+#: inc/setup.php:600
+msgid "Top primary menu"
+msgstr "Felső főmenü"
+
+#: woocommerce/content-product.php:73
+msgid "Top Rated Product"
+msgstr "Első Helyezett Termék"
+
+#: woocommerce/cart/cart-totals.php:94 woocommerce/cart/cart.php:35
+#: woocommerce/cart/cart.php:117 woocommerce/checkout/review-order.php:24
+#: woocommerce/checkout/review-order.php:130
+#: woocommerce/myaccount/my-orders.php:32
+#: woocommerce/myaccount/my-orders.php:58
+#: woocommerce/myaccount/my-orders.php:81
+#: woocommerce/order/order-details.php:69
+msgid "Total"
+msgstr "Összesen"
+
+#: partials/modals/car-calculator.php:113
+#: partials/single-car-boats/boats-calculator.php:77
+#: partials/single-car/car-calculator.php:88
+msgid "Total Amount to Pay"
+msgstr "Teljes fizetendő Összeg"
+
+#: partials/rental/common/coupon.php:35 partials/rental/common/coupon.php:53
+msgid "Total discount"
+msgstr "Teljes kedvezmény"
+
+#: partials/modals/car-calculator.php:109
+#: partials/single-car-boats/boats-calculator.php:74
+#: partials/single-car/car-calculator.php:84
+msgid "Total Interest Payment"
+msgstr "Teljes Kamat"
+
+#: woocommerce/checkout/thankyou.php:75
+msgid "Total:"
+msgstr "Összesen:"
+
+#: woocommerce/order/form-tracking.php:49
+msgid "Track"
+msgstr "Pálya"
+
+#: partials/single-car-motorcycle/car-links.php:43
+msgid "Trade In"
+msgstr "Csereajánlat küldése"
+
+#: partials/modals/trade-in.php:8
+msgid "Trade in"
+msgstr "Csereajánlat küldése"
+
+#: partials/single-car/car-buttons.php:11
+msgid "Trade in form"
+msgstr "Kereskedelmi formában"
+
+#: partials/modals/trade-offer.php:9
+msgid "Trade Offer"
+msgstr "Kereskedelmi Ajánlat"
+
+#: inc/email_template_manager/email_template_manager.php:15
+msgid "Trade offer [car]"
+msgstr ""
+
+#: partials/modals/trade-offer.php:51
+msgid "Trade price"
+msgstr "Kereskedelmi ár"
+
+#: partials/listing-cars/motos/list-actions.php:38
+msgid "Trade value"
+msgstr "Kereskedelmi érték"
+
+#: ulisting/account/payment-history.php:33
+msgid "Transaction"
+msgstr "Tranzakció"
+
+#: partials/trade-in.php:26 partials/trade-in.php:217
+msgid "Transmission"
+msgstr "Váltó típusa"
+
+#: ulisting/account/my-listing.php:45
+msgid "Transport Type"
+msgstr "Közlekedési Típus"
+
+#: inc/value_my_car/admin-page.php:70 inc/value_my_car/admin-page.php:137
+#: ulisting/account/my-listing.php:92
+msgid "Trash"
+msgstr "Szemetet"
+
+#: listings/filter/results.php:81
+msgid "Try another filter, location or keywords"
+msgstr "Próbáljon ki egy másik szűrőt, helyszínt vagy kulcsszavakat"
+
+#: inc/user-extra.php:77 partials/user/private/dealer-settings.php:623
+#: partials/user/private/user-settings.php:172
+msgid "Twitter"
+msgstr "Twitter"
+
+#: inc/tgm/tgm-plugin-activation.php:2486 ulisting/account/my-plans/list.php:33
+msgid "Type"
+msgstr "Típus"
+
+#: partials/single-aircrafts/title.php:18
+msgid "Type: "
+msgstr ""
+
+#: partials/user/private/user-favourite.php:130
+msgid "Under review"
+msgstr "Felülvizsgálat alatt"
+
+#: woocommerce/checkout/thankyou.php:36
+msgid ""
+"Unfortunately your order cannot be processed as the originating "
+"bank/merchant has declined your transaction. Please attempt your purchase "
+"again."
+msgstr ""
+"Sajnos a parancs nem dolgozható fel, mint a származó bank/kereskedő csökkent "
+"a tranzakció. Kérjük, próbálja a vásárlás újra."
+
+#: partials/listing-cars/listing-list-owner-actions.php:71
+msgid "Unmark as sold"
+msgstr "Még sincs eladva"
+
+#: ulisting/account/my-listing.php:135
+msgid "Unpublish"
+msgstr "A közzététel megszüntetése"
+
+#: inc/tgm/tgm-plugin-activation.php:2657 ulisting/account/edit-profile.php:146
+#: ulisting/add-listing/edit.php:29
+msgid "Update"
+msgstr "Frissítés"
+
+#: inc/tgm/tgm-plugin-activation.php:2325
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/cart/cart.php:148
+msgid "Update Cart"
+msgstr "Kosár frissítése"
+
+#: ulisting/account/edit-profile.php:180
+msgid "Update password"
+msgstr "Frissítés jelszó"
+
+#: inc/tgm/tgm-plugin-activation.php:2266
+msgid "Update recommended"
+msgstr ""
+
+#: inc/tgm/tgm-plugin-activation.php:525
+msgid "Update Required"
+msgstr ""
+
+#: woocommerce/checkout/payment.php:58
+msgid "Update totals"
+msgstr "Update totals"
+
+#: ulisting/account/payment-history.php:36
+msgid "Updated"
+msgstr "Frissítve"
+
+#: inc/tgm/tgm-plugin-activation.php:3389
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: partials/modals/limit_exceeded.php:11
+msgid "Upgrade"
+msgstr "Előfizetési csomagok"
+
+#: inc/tgm/tgm-plugin-activation.php:2618
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: partials/user/private/dealer.php:117
+#: partials/user/private/mobile/dealer-profile.php:83
+#: partials/user/private/mobile/user-profile.php:96
+#: partials/user/private/user.php:134
+msgid "Upgrade plan"
+msgstr "Csomagok"
+
+#: partials/user/private/dealer-settings.php:456
+msgid "Upload Dealer Image"
+msgstr "Feltöltés Kereskedő Kép"
+
+#: partials/user/private/user-settings.php:61
+msgid "Upload new avatar"
+msgstr "Profilkép feltöltése"
+
+#: partials/user/private/dealer-settings.php:420
+msgid "Upload new logo"
+msgstr "Feltöltés új logó"
+
+#: listings/add_car/step_3.php:75
+msgid "Upload photo"
+msgstr "Fotó feltöltése"
+
+#: partials/trade-in.php:1168
+msgid "Upload your boat Photos"
+msgstr "Töltsd fel a hajó Fotók"
+
+#: partials/trade-in.php:265 partials/trade-in.php:729
+msgid "Upload your car Photos"
+msgstr "Töltse fel autója fényképeit"
+
+#: partials/user/private/become-dealer.php:240
+msgid "Upload your company logo"
+msgstr "Feltöltés a cég logója"
+
+#: partials/user/private/user-plans.php:103
+msgid "Used slots"
+msgstr "Felhasznált garázshely"
+
+#: inc/woocommerce_setups.php:111
+msgid "User"
+msgstr "Felhasználó"
+
+#: inc/user-extra.php:48
+msgid "User Avatar"
+msgstr "Felhasználói Avatar"
+
+#: inc/user-extra.php:57
+msgid "User avatar(stores URL and path to image)"
+msgstr "Felhasználói avatar(üzletek URL-t, majd utat kép)"
+
+#: partials/trade-in.php:21 partials/trade-in.php:534 partials/trade-in.php:968
+msgid "User details<br/>First name"
+msgstr ""
+
+#: inc/email_template_manager/email_template_manager.php:27
+msgid "User Email Confirm"
+msgstr "A Felhasználó E-Mailben Megerősíti"
+
+#: inc/user-extra.php:107
+msgid "User favorite car ids"
+msgstr "A felhasználó kedvenc autó azonosítók"
+
+#: inc/user-extra.php:42
+msgid "User has WhatApp account with this number"
+msgstr "A felhasználónak van WhatsApp fiókja ezen a számon"
+
+#: inc/stm-ajax.php:693
+msgid "User not found"
+msgstr "Felhasználó nem található"
+
+#: inc/user-extra.php:32
+msgid "User phone"
+msgstr "Felhasználói telefon"
+
+#: woocommerce/myaccount/form-login.php:143
+msgid "Username"
+msgstr "Felhasználónév"
+
+#: woocommerce/myaccount/form-lost-password.php:32
+msgid "Username or email"
+msgstr "A felhasználónév vagy email"
+
+#: woocommerce/myaccount/form-login.php:49
+msgid "Username or email address"
+msgstr "A felhasználónév vagy email cím"
+
+#: inc/value_my_car/admin-page.php:39 inc/value_my_car/value_my_car.php:24
+msgid "Value My Car"
+msgstr "Érték Az Autó"
+
+#: woocommerce/order/order-details.php:55
+msgid "Vehicle"
+msgstr "Jármű"
+
+#: partials/rental/product/content.php:17
+msgid "Vehicle Add-ons"
+msgstr "Jármű bővítmények"
+
+#: partials/trade-in.php:143 partials/trade-in.php:664
+msgid "Vehicle Condition"
+msgstr "A Jármű Állapota"
+
+#: listings/add_car/step_1_additional_fields.php:64
+msgid "Vehicle history"
+msgstr "Jármű történelem"
+
+#: listings/add_car/step_1_additional_fields.php:55
+msgid "Vehicle History Report"
+msgstr "Jármű Történelem Jelentés"
+
+#: partials/modals/car-calculator.php:60
+#: partials/single-car-boats/boats-calculator.php:30
+#: partials/single-car/car-calculator.php:44
+msgid "Vehicle price"
+msgstr "A jármű ára"
+
+#: inc/woocommerce_setups_rental.php:538 partials/trade-in.php:539
+#: partials/trade-in.php:687
+msgid "Vehicle Type"
+msgstr "Jármű Típusa"
+
+#: partials/listing-layout-parts/items-per-page.php:16
+msgid "Vehicles per page:"
+msgstr "Járművek oldalanként:"
+
+#: inc/tgm/tgm-plugin-activation.php:2490
+msgid "Version"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:118
+msgid "Very poor"
+msgstr "Nagyon rossz"
+
+#: listings/loop/default/list/video.php:5
+#: partials/blog/content-grid-loop.php:43
+#: partials/blog/content-list-loop.php:23 partials/blog/grid-loop.php:20
+#: partials/single-aircrafts/gallery.php:53
+#: partials/single-aircrafts/gallery.php:121
+#: partials/single-car/car-gallery.php:59
+msgid "Video"
+msgstr "Videó"
+
+#: listings/add_car/step_4.php:13 listings/add_car/step_4.php:47
+msgid "Video link"
+msgstr "Videó link"
+
+#: partials/single-aircrafts/gallery.php:46
+#: partials/single-aircrafts/gallery.php:114
+#: partials/single-car-boats/boats-video.php:20
+#: partials/single-car-boats/boats-video.php:33
+#: partials/single-car-boats/boats-video.php:51
+#: partials/single-car-boats/boats-video.php:64
+#: partials/single-car/car-gallery.php:131
+#: partials/single-car/car-gallery.php:143
+#: partials/single-car/car-gallery.php:174
+#: partials/single-car/car-gallery.php:200
+#: partials/single-car/car-gallery.php:228
+msgid "Video preview"
+msgstr "Video-előnézeti"
+
+#: partials/trade-in.php:36 partials/trade-in.php:549 partials/trade-in.php:983
+msgid "Video url"
+msgstr "Videó url"
+
+#: ulisting/saved-searches/saved-searches.php:34
+#: woocommerce/myaccount/my-orders.php:104
+msgid "View"
+msgstr "Nézet"
+
+#: listings/modern_filter/filters/images.php:82
+msgid "View all"
+msgstr "Összes megtekintése"
+
+#: partials/header/header-car_magazine.php:120
+#: partials/header/header-classified-five/parts/compare.php:18
+#: partials/header/header-ev-dealer/parts/compare.php:18
+#: partials/header/header-listing.php:101 partials/header/header-nav.php:42
+#: partials/header/parts/compare.php:9
+#: partials/header/parts/mobile_menu_items.php:56
+msgid "View compared items"
+msgstr "Összehasonlítás"
+
+#: partials/listing-cars/motos/list-actions.php:15
+#: ulisting/loop/stm_quickview.php:57
+msgid "View Details"
+msgstr "Részletek Megtekintése"
+
+#: woocommerce/checkout/thankyou.php:118
+msgid "View Listing"
+msgstr ""
+
+#: partials/listing-cars/listing-list-directory-edit-loop.php:159
+#: partials/listing-cars/listing-list-directory-loop-animate.php:305
+#: partials/listing-cars/listing-list-directory-loop.php:41
+#: partials/listing-cars/listing-list-loop-boats.php:91
+#: partials/listing-cars/motos/list.php:351
+msgid "View more"
+msgstr "Részletek"
+
+#: partials/header/header-car_dealer.php:266
+msgid "View on map"
+msgstr "Megtekintése térképen"
+
+#: partials/user/dealer-public-profile.php:107
+msgid "View Website"
+msgstr "Weboldal Megtekintése"
+
+#: inc/custom.php:5435 listings/add_car/step_1_additional_fields.php:41
+#: partials/single-car/car-data.php:114 partials/trade-in.php:233
+#: partials/trade-in.php:717
+msgid "VIN"
+msgstr "Alvázszám"
+
+#: partials/single-car-motorcycle/car-data.php:105 partials/trade-in.php:28
+#: partials/trade-in.php:541
+msgid "Vin"
+msgstr "Alvázszám"
+
+#: listings/loop/woo/listing_data.php:79 listings/loop/woo/listing_data.php:89
+#: partials/single-car-listing/car-data.php:83
+#: partials/single-car-listing/car-data.php:93
+msgid "VIN:"
+msgstr "Alvázszám"
+
+#: listings/add_car/step_3.php:41
+msgid "Wait, converting image"
+msgstr "Várjon, kép konvertálása folyamatban"
+
+#. translators: %s: rendering image dotted
+#: listings/add_car/step_3.php:44
+#, php-format
+msgid "Wait, rendering image%s"
+msgstr "Várjon, kép renderelése%s"
+
+#. translators: %s: optimized image dotted
+#: listings/add_car/step_3.php:49
+#, php-format
+msgid "Wait, the image is being optimized%s"
+msgstr "Várjon, a kép optimalizálása folyamatban van%s"
+
+#. translators: %s: uploading image dotted
+#: listings/add_car/step_3.php:36
+#, php-format
+msgid "Wait, uploading image%s"
+msgstr "Várjon, a kép feltöltése folyamatban van%s"
+
+#: partials/header/header-auto-parts.php:104
+#: partials/header/header-auto-parts.php:167 partials/header/header-nav.php:55
+#: partials/header/parts/cart.php:17
+#: partials/header/parts/mobile_menu_items.php:37
+msgid "Watch shop items"
+msgstr "Óra bolt tételek"
+
+#: inc/custom.php:238
+msgid "Website"
+msgstr ""
+
+#: inc/user-extra.php:147
+msgid "Website URL"
+msgstr "Honlap URL"
+
+#: inc/email_template_manager/email_template_manager.php:23
+msgid "Welcome"
+msgstr "Üdv"
+
+#: partials/trade-in.php:322 partials/trade-in.php:783
+#: partials/trade-in.php:1225
+msgid "What is the Exterior Condition?"
+msgstr "Milyen állapotban van az autó?"
+
+#: partials/trade-in.php:351 partials/trade-in.php:812
+#: partials/trade-in.php:1254
+msgid "What is the Interior Condition?"
+msgstr "Milyen a beltér állapota?"
+
+#: inc/user-extra.php:37
+msgid "WhatsApp Account"
+msgstr "WhatsApp-Fiók"
+
+#: partials/header/header-classified-five/header.php:114
+#: ulisting/wishlist/main.php:10 ulisting/wishlist/main.php:17
+msgid "Wishlist"
+msgstr "Kívánságlista"
+
+#: inc/setup.php:635
+msgid "Woocommerce pages sidebar"
+msgstr "Woocommerce oldalak tálaló"
+
+#: inc/tgm/tgm-plugin-activation.php:2225
+msgid "WordPress Repository"
+msgstr ""
+
+#: partials/user/dealer-single-review.php:108
+msgid "Would I recommend this Dealer:"
+msgstr "Ajánlom ezt az Osztó:"
+
+#: partials/user/dealer-write-review.php:65
+msgid "Would you recommend this dealer?"
+msgstr "Ajánlaná ezt a kereskedő?"
+
+#: partials/user/dealer-public-profile.php:155
+msgid "Write a review"
+msgstr "Írja meg a véleményét"
+
+#: inc/custom.php:5433 partials/trade-in.php:35 partials/trade-in.php:210
+#: partials/trade-in.php:548 partials/trade-in.php:705
+#: partials/trade-in.php:982 partials/trade-in.php:1137
+msgid "Year"
+msgstr "Évjárat"
+
+#: partials/trade-in.php:382 partials/trade-in.php:383
+#: partials/trade-in.php:843 partials/trade-in.php:844
+#: partials/trade-in.php:1285 partials/trade-in.php:1286
+#: partials/user/dealer-reviews.php:53
+#: partials/user/dealer-single-review.php:110
+#: partials/user/dealer-write-review.php:68
+msgid "Yes"
+msgstr "Igen"
+
+#: inc/stm-ajax.php:590
+msgid "You are not logged in"
+msgstr "Ön nincs bejelentkezve"
+
+#: ulisting/saved-searches/saved-searches.php:44
+msgid "You don't have a saved search yet!"
+msgstr "Nem mentett keresés még!"
+
+#: ulisting/account/payment-history.php:73
+msgid "You don't have any invoices."
+msgstr "Nincs számla."
+
+#: inc/stm-ajax.php:53
+#, php-format
+msgid "You have already added %d cars"
+msgstr "Már %d autó hozzá lett adva."
+
+#: partials/user/dealer-write-review.php:13
+msgid ""
+"You have already added review. If you leave another one review, previous "
+"will be deleted."
+msgstr ""
+"Már ki a felülvizsgálat. Ha elmész egy másik felülvizsgálat előző törlődik."
+
+#: ulisting/account/my-plans/list.php:88
+msgid "You have no plans yet."
+msgstr "Ön még nem tudom."
+
+#: ulisting/listing-compare/compare-page.php:69
+msgid "You have not added cars to compare!"
+msgstr "Nem adott autó összehasonlítani!"
+
+#: partials/user/private/user-favourite.php:169
+#: partials/user/private/user-favourite.php:176
+msgid "You have not added favorites yet"
+msgstr "Nem vett fel kedvenceket még"
+
+#: woocommerce/myaccount/my-address.php:107
+msgid "You have not set up this type of address yet."
+msgstr "Még nem állítottuk be ez a fajta cím még nincs."
+
+#: woocommerce/single-product-reviews.php:105
+#, php-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a review."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:26
+msgid "You must be logged in to checkout."
+msgstr "Meg kell bejelentkezve hogy a pénztár."
+
+#: inc/custom.php:200
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: partials/trade-in.php:151 partials/trade-in.php:672
+#: partials/trade-in.php:1108
+msgid "Your contact details"
+msgstr "Az elérhetőségi adatokat"
+
+#: partials/trade-in.php:60 partials/trade-in.php:570
+#: partials/trade-in.php:1007
+msgid "Your E-mail address is invalid"
+msgstr "Az E-mail cím érvénytelen"
+
+#: ulisting/pricing-plan/payment.php:68 ulisting/pricing-plan/payment.php:109
+msgid "Your Email"
+msgstr "Az E-Mail"
+
+#: inc/woocommerce_setups_rental.php:546
+msgid "Your Information"
+msgstr "Az Információ"
+
+#: partials/rental/wizard-nav/nav-step-3.php:29
+msgid "Your information"
+msgstr "Az információ"
+
+#: partials/rental/wizard-nav/nav-step-1.php:29
+msgid "Your Itinerary"
+msgstr "Az Útvonalterv"
+
+#: ulisting/pricing-plan/payment.php:64 ulisting/pricing-plan/payment.php:105
+msgid "Your Name"
+msgstr "Az Ön Neve"
+
+#: woocommerce/checkout/form-checkout.php:68
+#: woocommerce/checkout/form-checkout.php:98
+#: woocommerce/checkout/form-checkout.php:141
+msgid "Your order"
+msgstr "A rendelés tartalma"
+
+#: partials/trade-in.php:67 partials/trade-in.php:577
+#: partials/trade-in.php:1014
+msgid "Your Phone is invalid"
+msgstr "A Telefon érvénytelen"
+
+#: ulisting/pricing-plan/payment.php:34
+msgid "Your plan"
+msgstr "A terv"
+
+#: partials/modals/subscription_ended.php:13
+msgid "Your plan period time is expired, please renew the subscription."
+msgstr ""
+"Az előfizetés időszaka lejárt, kérlek, hosszabbítsd meg az előfizetést."
+
+#: woocommerce/single-product-reviews.php:110
+msgid "Your rating:"
+msgstr "Az értékelés:"
+
+#: partials/modals/limit_exceeded.php:4
+msgid "Your reached the limit of ads. Please upgrade your plan."
+msgstr ""
+"Ön elérte az előfizetési limitjét. Kérjük váltson előfizetési csomagot."
+
+#: inc/stm-ajax.php:123 inc/stm-ajax.php:207 inc/stm-ajax.php:316
+msgid "Your request was sent"
+msgstr "A kérelem elküldése"
+
+#: partials/user/dealer-write-review.php:28
+msgid "Your Review"
+msgstr "A Felülvizsgálat"
+
+#: woocommerce/single-product-reviews.php:122
+msgid "Your review"
+msgstr "A felülvizsgálat"
+
+#: partials/user/private/become-dealer.php:12
+#: partials/user/private/become-dealer.php:18
+#: partials/user/private/become-dealer.php:45
+#: partials/user/private/become-dealer.php:113
+msgid "Your review is under submission"
+msgstr "A felülvizsgálat alatt benyújtása"
+
+#: partials/user/private/become-dealer.php:21
+msgid "Your review is under submission. Paypal status - Completed"
+msgstr "A felülvizsgálat alatt benyújtása. Paypal állapot - Befejezett"
+
+#: partials/user/private/become-dealer.php:23
+msgid "Your review is under submission. Paypal status - Pending"
+msgstr "A felülvizsgálat alatt benyújtása. Paypal állapot - Függő"
+
+#: partials/user/private/become-dealer.php:27
+msgid "Your review is under submission. Redirecting to Paypal"
+msgstr "A felülvizsgálat alatt benyújtása. Átirányítása a Paypal"
+
+#: partials/user/private/dealer-settings.php:606
+#: partials/user/private/user-settings.php:153
+msgid "Your Social Networks"
+msgstr "Közösségi hálózatok"
+
+#: inc/user-extra.php:97 partials/user/private/dealer-settings.php:643
+#: partials/user/private/user-settings.php:196
+msgid "Youtube"
+msgstr "Youtube"
+
+#: partials/listing-cars/motos/list-actions.php:30
+msgid "Сalculate"
+msgstr "Számítsuk ki"
+
+#: partials/single-car-motorcycle/car-links.php:51
+msgid "Сalculate Payment"
+msgstr "Kiszámítja A Fizetési"

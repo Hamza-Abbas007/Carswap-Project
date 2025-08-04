@@ -1,0 +1,59 @@
+@media (max-width: 767px) {
+    .stm-car-compare-row .compare-title {
+        text-align: center;
+    }
+}
+
+.stm-compare-cars-module .compare-col-stm-empty .image {
+    height: 135px;
+}
+
+.stm-compare-cars-module .compare-col-stm-empty .image .stm-compare-empty {
+    height: 100%;
+    background-color: #bec5cd;
+}
+
+.stm-compare-cars-module .compare-col-stm-empty .image .stm-compare-empty img {
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+    width: 100%;
+}
+
+.stm-compare-cars-module .compare-col-stm-empty .image .stm-compare-car-img {
+    height: 135px;
+}
+
+.stm-compare-cars-module .compare-col-stm-empty .image .stm-compare-car-img img {
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.stm-compare-cars-module .compare-col-stm-empty .image .stm-icon-add-car-wrapper {
+    display: block;
+    overflow: hidden;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    z-index: 15;
+}
+
+.stm-compare-cars-module .compare-col-stm-empty .image .stm-icon-add-car-wrapper i {
+    position: relative;
+    top: unset;
+    left: unset;
+    margin: unset;
+}
+
+.stm-compare-cars-module .add-compare-mobile .image svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    z-index: 15;
+    fill: #d1d7dc;
+    width: 52px;
+    height: 52px;
+}

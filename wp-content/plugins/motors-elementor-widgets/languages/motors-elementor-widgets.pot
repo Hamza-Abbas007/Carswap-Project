@@ -1,0 +1,5316 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Motors Elementor Widgets\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-11-20 06:36+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.14; wp-6.7\n"
+"X-Domain: motors-elementor-widgets"
+
+#: templates/pro/widgets/listings-grid-tabs.php:205
+msgid " cars"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:109
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:108
+msgid "\"Show All\" Button"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:118
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:118
+msgid "\"Show All\" Button Text"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:252
+msgid "\"Show all\" label"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:577
+msgid "\"Show all\" Label Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:591
+msgid "\"Show all\" Label Color On Hover"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:513
+msgid "\"Show all\" Label Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:137
+msgid "\"Special\", \"Sold\" etc."
+msgstr ""
+
+#. number of remaining photos
+#: templates/pro/widgets/listings-grid.php:200
+#: templates/pro/widgets/listings-carousel.php:205
+msgid "%d more photo"
+msgid_plural "%d more photos"
+msgstr[0] ""
+msgstr[1] ""
+
+#. post title
+#. %s post title
+#: templates/pro/widgets/single-listing/gallery.php:190
+#: templates/pro/widgets/single-listing/gallery.php:233
+#: templates/pro/widgets/single-listing/gallery.php:309
+#: templates/pro/widgets/single-listing/gallery-carousel-mini.php:62
+#, php-format
+msgid "%s full"
+msgstr ""
+
+#. formatted price
+#: templates/widgets/rental/rental-product-grid.php:47
+#, php-format
+msgid "%s/day"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:130
+msgid "-1 will show all cars from category"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:283
+msgid "/ month"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:97
+#: inc/Pro/Widgets/TestimonialsCarousel.php:112
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:94
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:112
+msgid "1 item"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:438
+#: templates/pro/widgets/pricing-plan.php:128
+msgid "10 active listing quotas"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:142
+msgid "123-456-7890"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:96
+#: inc/Pro/Widgets/TestimonialsCarousel.php:111
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:95
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:113
+msgid "2 items"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:121
+msgid "213x142"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:53
+msgid "257x170"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCarousel.php:71
+msgid "270x180"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:95
+#: inc/Pro/Widgets/TestimonialsCarousel.php:110
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:96
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:114
+msgid "3 items"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:97
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:115
+msgid "4 items"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:226
+msgid "42"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:98
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:116
+msgid "5 items"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:99
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:117
+msgid "6 items"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:441
+msgid "7 days listing period"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:176
+msgid ""
+"<a href=\"https://snazzymaps.com\" target=\"_blank\">SnazzyMaps</a> is a "
+"free tool for you to create and explore map styles"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:55 inc/Widgets/GoogleMap.php:65
+msgid ""
+"<a href=\"https://www.latlong.net\" target=\"_blank\">Here is a tool</a> "
+"where you can find Latitude & Longitude of your location"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:114
+msgid "Above Title"
+msgstr ""
+
+#: inc/Pro/Widgets/SellYourCar.php:44
+msgid "Accent Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:181
+#: inc/Pro/Widgets/ListingsCarousel.php:197
+#: inc/Pro/Widgets/ImageCategories.php:345
+#: inc/Pro/Widgets/ImageCarousel.php:122
+#: inc/Pro/Widgets/TestimonialsCarousel.php:151
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:72
+msgid "Accept mouse events like touch events (click and drag to change slides)"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:39
+msgid "Accordion"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:105
+msgid "Accordion Panels"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:51
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:165
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:76
+#: templates/pro/widgets/single-listing/actions.php:16
+msgid "Actions"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:419
+#: inc/Pro/Widgets/InventorySearchFilter.php:1177
+#: inc/Pro/Widgets/InventorySearchFilter.php:1614
+#: inc/Pro/Widgets/InventorySearchFilter.php:1919
+#: inc/Pro/Widgets/InventorySearchResults.php:185
+#: inc/Pro/Widgets/ListingSearchTabs.php:514
+#: inc/Pro/Widgets/CarListingTabs.php:445
+#: inc/Pro/Widgets/ListingsGridTabs.php:354
+#: inc/Pro/Widgets/ListingsList.php:179
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:366
+#: templates/pro/widgets/inventory-search-filter.php:170
+msgid "Active"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:156
+msgid "Active Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:149
+msgid "Active Listing Border Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:319
+msgid "Active Tab Background Color"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:179
+msgid "Active Tab Border Top Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:309
+msgid "Active Tab Line Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:330
+msgid "Active Tab Text Color"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:177
+msgid "Active Title Color"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/user_info.php:45
+#: templates/pro/widgets/add-listing/parts/user_info.php:118
+msgid "Add a Listing using Free or Paid Plan limits"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:204 inc/Pro/Widgets/HeroBanner.php:185
+msgid "Add Button Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:93
+msgid "Add Car To Compare"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/image-gallery.php:45
+msgid "Add image"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:100
+#: inc/Pro/Widgets/ListingsCompare.php:144
+msgid "Add Item Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:246
+msgid "Add Item Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:258
+msgid "Add Item Icon Size"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:92
+#: inc/Pro/Widgets/ListingsCompare.php:136
+msgid "Add Item Label"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:211
+msgid "Add Item Label Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:137
+msgid "Add Item To Compare"
+msgstr ""
+
+#: inc/Pro/Widgets/AddListing.php:69
+msgid "Add Listing"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_seller_note.php:74
+msgid "Add the Template Phrases"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:144
+#: templates/pro/widgets/single-listing/gallery.php:78
+msgid "Add to compare"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/gallery.php:73
+msgid "Add to favorites"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_videos.php:14
+msgid "Add Videos"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:71
+msgid "Added Date"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:203
+msgid "Added Date Icon Size"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:171
+msgid "Added Date Typography"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:42
+msgid "ADDED: "
+msgstr ""
+
+#: templates/pro/widgets/listings-compare.php:408
+msgid "Additional features"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsMap.php:60
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:64
+msgid "Address"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:99
+msgid "Address Content"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:76
+msgid "Address Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:111
+msgid "Address Settings"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:89
+msgid "Address Title"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:199
+msgid "Advanced Search"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:545
+msgid "Advanced Search toggle font size"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:198
+msgid "Advanced Search toggle label"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:581
+#: inc/Pro/Widgets/ListingSearchTabs.php:601
+msgid "Advanced Search toggle label color"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:95
+msgid "Advertisement Image"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:127
+msgid "Advertisement Link"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:87
+msgid "Advertising"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:114
+msgid "Advertising position"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:138
+msgid "Ajax Loading"
+msgstr ""
+
+#: inc/Widgets/ColoredSeparator.php:52
+msgid "Align"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:230
+#: inc/Widgets/MegaMenu/TopMakesTabs.php:45
+msgid "All"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:221
+msgid "All Categories Tab"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:229
+msgid "All Categories Tab Title"
+msgstr ""
+
+#: templates/pro/widgets/dealers-list.php:25
+msgid "Alphabet"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/registration.php:10
+msgid "Already Registered? Members"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:80
+msgid "Amount"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1038
+#: inc/Pro/Widgets/InventorySearchFilter.php:1080
+#: inc/Pro/Widgets/InventorySearchFilter.php:1814
+msgid "Amount Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:91
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:154
+msgid "and"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:118
+msgid "Animated Arrow"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:97
+msgid "Animation Duration"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:212
+#: inc/Pro/Widgets/ImageCategories.php:365
+#: inc/Pro/Widgets/ImageCarousel.php:136 inc/Pro/Widgets/HeroSlider.php:240
+#: inc/Pro/Widgets/TestimonialsCarousel.php:166
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:88
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:122
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:80
+msgid "Animation Speed"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/additional_fields.php:84
+#: templates/pro/widgets/add-listing/parts/item_seller_note.php:42
+msgid "Apply"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1999
+#: inc/Pro/Widgets/InventorySearchFilter.php:2404
+msgid "Apply Button"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:62
+msgid "Arrow Banner"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:369
+msgid "Arrow Bottom In Pixels"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:359
+msgid "Arrow Bottom Offset"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:290
+msgid "Arrow Direction"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:392
+msgid "Arrow Left In Pixels"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:381
+msgid "Arrow Left Offset"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:347
+msgid "Arrow Right In Pixels"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:337
+msgid "Arrow Right Offset"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:325
+msgid "Arrow Top In Pixels"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:314
+msgid "Arrow Top Offset"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:165
+msgid "As Dealer"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:44
+msgid "Attribute Boxes"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:55
+msgid "Author Email"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:289
+#: inc/Pro/Widgets/TestimonialsCarousel.php:399
+#: inc/Pro/Widgets/TestimonialsCarousel.php:499
+msgid "Author name"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:711
+msgid "Author Name Color"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:831
+msgid "Author Name Text Style"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:57
+msgid "Author Phone Number"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:408
+msgid "Author Position"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:722
+msgid "Author Position Color"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:840
+msgid "Author Position Text Style"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:298
+msgid "Author Vehicle Model"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:848
+msgid "Author Vehicle Model Text Style"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:202
+#: inc/Pro/Widgets/ListingsCarousel.php:204
+#: inc/Pro/Widgets/ImageCategories.php:355
+#: inc/Pro/Widgets/ImageCarousel.php:129 inc/Pro/Widgets/HeroSlider.php:251
+#: inc/Pro/Widgets/TestimonialsCarousel.php:158
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:99
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:133
+msgid "Autoplay"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:190
+#: templates/pro/widgets/listings-grid-tabs.php:204
+msgid "available"
+msgstr ""
+
+#: inc/Widgets/FlipBox.php:107
+msgid "Backface Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:262
+#: inc/Pro/Widgets/InventorySearchFilter.php:528
+#: inc/Pro/Widgets/InventorySearchFilter.php:655
+#: inc/Pro/Widgets/InventorySearchFilter.php:726
+#: inc/Pro/Widgets/InventorySearchFilter.php:950
+#: inc/Pro/Widgets/InventorySearchFilter.php:989
+#: inc/Pro/Widgets/InventorySearchFilter.php:1270
+#: inc/Pro/Widgets/InventorySearchFilter.php:1405
+#: inc/Pro/Widgets/InventorySearchFilter.php:1487
+#: inc/Pro/Widgets/InventorySearchFilter.php:1673
+#: inc/Pro/Widgets/InventorySearchFilter.php:2008
+#: inc/Pro/Widgets/InventorySearchFilter.php:2129
+#: inc/Pro/Widgets/InventorySearchFilter.php:2148
+#: inc/Pro/Widgets/InventorySearchFilter.php:2301
+#: inc/Pro/Widgets/InventorySearchFilter.php:2421
+#: inc/Pro/Widgets/InventorySearchFilter.php:2486
+#: inc/Pro/Widgets/InventorySearchResults.php:173
+#: inc/Pro/Widgets/InventorySearchResults.php:192
+#: inc/Pro/Widgets/CarListingTabs.php:517 inc/Pro/Widgets/ListingsList.php:164
+#: inc/Pro/Widgets/ListingsList.php:189
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:89
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:147
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:101
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:177
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:119
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:206
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:111
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:187
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:84
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:142
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:347
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:428
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:698
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:779
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1049
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1141
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1459
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1539
+msgid "Background"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:185
+#: inc/Pro/Widgets/ListingSearchTabs.php:433
+#: inc/Pro/Widgets/CarListingTabs.php:421
+#: inc/Pro/Widgets/CarListingTabs.php:452 inc/Pro/Widgets/PricingPlan.php:694
+#: inc/Pro/Widgets/PricingPlan.php:1219 inc/Pro/Widgets/PricingPlan.php:1447
+msgid "Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:196
+#: inc/Pro/Widgets/SingleListing/Actions.php:248
+#: inc/Pro/Widgets/SingleListing/Actions.php:305
+msgid "Background color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:677
+msgid "Badge Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:663
+msgid "Badge Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:179
+msgid "Badge Position"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:136
+msgid "Badge position"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:170
+msgid "Badge Text"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:610
+msgid "Badge Typography"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/restricted-popup.php:55
+msgid "Become a Dealer"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:643
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:230
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:298
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:410
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:308
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:225
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:557
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:908
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1318
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1667
+msgid "Border"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:959
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:120
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:178
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:135
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:211
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:164
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:251
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:145
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:221
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:115
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:173
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:282
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:384
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:465
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:735
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:816
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1097
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1189
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1495
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1575
+msgid "Border Color"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:392
+#: inc/Pro/Widgets/InventorySearchFilter.php:481
+#: inc/Pro/Widgets/InventorySearchFilter.php:637
+#: inc/Pro/Widgets/InventorySearchFilter.php:708
+#: inc/Pro/Widgets/InventorySearchFilter.php:1154
+#: inc/Pro/Widgets/InventorySearchFilter.php:1224
+#: inc/Pro/Widgets/InventorySearchFilter.php:1586
+#: inc/Pro/Widgets/InventorySearchFilter.php:1895
+#: inc/Pro/Widgets/InventorySearchFilter.php:1969
+#: inc/Pro/Widgets/InventorySearchFilter.php:2035
+#: inc/Pro/Widgets/InventorySearchFilter.php:2175
+#: inc/Pro/Widgets/InventorySearchFilter.php:2281
+#: inc/Pro/Widgets/InventorySearchFilter.php:2447
+#: inc/Pro/Widgets/InventorySearchFilter.php:2512
+#: inc/Pro/Widgets/PricingPlan.php:1579 inc/Pro/Widgets/PricingPlan.php:1652
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:239
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:321
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:433
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:331
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:234
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:584
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:935
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1345
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1694
+msgid "Border Radius"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:313
+msgid "Border Top Color"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:259
+msgid "Borders Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:324
+#: inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:40
+#: inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:80
+msgid "Bottom"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:632
+msgid "Bottom border color"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:608
+msgid "Bottom border size"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:186
+msgid "Bottom Left"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1684 inc/Pro/Widgets/PricingPlan.php:1729
+msgid "Bottom Line Height"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1709 inc/Pro/Widgets/PricingPlan.php:1754
+msgid "Bottom Line Separator Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:187
+msgid "Bottom Right"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:271
+#: inc/Pro/Widgets/InventorySearchFilter.php:512
+#: inc/Pro/Widgets/InventorySearchFilter.php:847
+#: inc/Pro/Widgets/InventorySearchFilter.php:1376
+#: inc/Pro/Widgets/InventorySearchFilter.php:1416
+#: inc/Pro/Widgets/InventorySearchFilter.php:2104
+#: inc/Pro/Widgets/InventorySearchFilter.php:2239
+#: inc/Pro/Widgets/InventorySearchFilter.php:2580
+msgid "Box Padding"
+msgstr ""
+
+#: inc/Widgets/ContactFormSeven.php:124
+#: inc/Pro/Widgets/InventorySearchFilter.php:254
+#: inc/Pro/Widgets/InventorySearchFilter.php:666
+#: inc/Pro/Widgets/InventorySearchFilter.php:737
+#: inc/Pro/Widgets/InventorySearchFilter.php:868
+#: inc/Pro/Widgets/InventorySearchFilter.php:981
+#: inc/Pro/Widgets/InventorySearchFilter.php:1281
+#: inc/Pro/Widgets/InventorySearchFilter.php:1433
+#: inc/Pro/Widgets/InventorySearchFilter.php:2047
+#: inc/Pro/Widgets/InventorySearchFilter.php:2187
+#: inc/Pro/Widgets/InventorySearchFilter.php:2313
+#: inc/Pro/Widgets/InventorySearchFilter.php:2459
+#: inc/Pro/Widgets/InventorySearchFilter.php:2524
+#: inc/Pro/Widgets/CarListingTabs.php:539
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:130
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:188
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:146
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:222
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:175
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:262
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:125
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:183
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:747
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:828
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1109
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1201
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1507
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1587
+msgid "Box Shadow"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:156
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:232
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:396
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:477
+msgid "Box shadow"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:82
+msgid "Boxed"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:86
+msgid "Business "
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:375
+msgid "Button"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:125 inc/Pro/Widgets/LoginRegister.php:154
+#: inc/Pro/Widgets/DealersList.php:204 inc/Pro/Widgets/DealersList.php:233
+#: inc/Pro/Widgets/ListingSearchTabs.php:625
+#: inc/Pro/Widgets/ListingSearchTabs.php:654
+#: inc/Pro/Widgets/ListingsGridTabs.php:412
+#: inc/Pro/Widgets/ListingsGridTabs.php:441
+#: inc/Pro/Widgets/PricingPlan.php:1545 inc/Pro/Widgets/PricingPlan.php:1621
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:201
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:230
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:424
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:453
+msgid "Button Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:372
+#: inc/Pro/Widgets/InventorySearchFilter.php:466
+#: inc/Pro/Widgets/InventorySearchFilter.php:622
+#: inc/Pro/Widgets/InventorySearchFilter.php:693
+#: inc/Pro/Widgets/InventorySearchFilter.php:1139
+#: inc/Pro/Widgets/InventorySearchFilter.php:1209
+#: inc/Pro/Widgets/InventorySearchFilter.php:1571
+#: inc/Pro/Widgets/InventorySearchFilter.php:1879
+#: inc/Pro/Widgets/InventorySearchFilter.php:1953
+#: inc/Pro/Widgets/InventorySearchFilter.php:2020
+#: inc/Pro/Widgets/InventorySearchFilter.php:2160
+#: inc/Pro/Widgets/InventorySearchFilter.php:2266
+#: inc/Pro/Widgets/InventorySearchFilter.php:2432
+#: inc/Pro/Widgets/InventorySearchFilter.php:2497
+#: inc/Pro/Widgets/PricingPlan.php:1561 inc/Pro/Widgets/PricingPlan.php:1634
+msgid "Button Border"
+msgstr ""
+
+#: inc/Pro/Widgets/PlayVideo.php:57
+msgid "Button color"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:509
+msgid "Button Colors"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:141
+msgid "Button Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:723 inc/Pro/Widgets/HeroSlider.php:1184
+#: inc/Pro/Widgets/HeroSlider.php:1446 inc/Pro/Widgets/HeroBanner.php:722
+msgid "Button Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:273
+#: inc/Pro/Widgets/ListingSearchTabs.php:694
+msgid "Button Icon Margin"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:734 inc/Pro/Widgets/HeroSlider.php:1195
+#: inc/Pro/Widgets/HeroSlider.php:1457 inc/Pro/Widgets/HeroBanner.php:733
+msgid "Button Icon Size"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:188 inc/Pro/Widgets/PricingPlan.php:309
+#: inc/Pro/Widgets/HeroBanner.php:171
+msgid "Button Link"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:335
+msgid "Button Margin Top"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:759 inc/Pro/Widgets/HeroSlider.php:1220
+#: inc/Pro/Widgets/HeroSlider.php:1482 inc/Pro/Widgets/HeroBanner.php:758
+msgid "Button Padding"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:320
+msgid "Button Position"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:132 inc/Pro/Widgets/HeroSlider.php:675
+#: inc/Pro/Widgets/HeroSlider.php:1136 inc/Pro/Widgets/HeroSlider.php:1398
+#: inc/Pro/Widgets/PricingPlan.php:290 inc/Pro/Widgets/HeroBanner.php:674
+msgid "Button Text"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:214
+msgid "Button text"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:135 inc/Pro/Widgets/LoginRegister.php:164
+#: inc/Pro/Widgets/DealersList.php:214 inc/Pro/Widgets/DealersList.php:243
+#: inc/Pro/Widgets/ListingSearchTabs.php:635
+#: inc/Pro/Widgets/ListingSearchTabs.php:664
+#: inc/Pro/Widgets/ListingsGridTabs.php:402
+#: inc/Pro/Widgets/ListingsGridTabs.php:431 inc/Pro/Widgets/HeroSlider.php:712
+#: inc/Pro/Widgets/HeroSlider.php:1173 inc/Pro/Widgets/HeroSlider.php:1435
+#: inc/Pro/Widgets/HeroBanner.php:711
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:211
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:240
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:414
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:443
+msgid "Button Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:196 inc/Pro/Widgets/HeroBanner.php:178
+msgid "Button Title"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:259
+#: inc/Pro/Widgets/ListingSearchTabs.php:680
+#: inc/Pro/Widgets/PricingPlan.php:1396
+msgid "Button Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1531 inc/Pro/Widgets/PricingPlan.php:1606
+msgid "Button Typography Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:67
+msgid "Buttons"
+msgstr ""
+
+#: templates/pro/widgets/listings-grid.php:291
+#: templates/pro/widgets/listings-carousel.php:291
+msgid "BUY ONLINE"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:86
+#: templates/pro/widgets/calculator-inline.php:89
+#: templates/pro/widgets/calculator-horizontal.php:86
+msgid "Calculate"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:922
+msgid "Call to Action"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:271
+msgid "Call to action"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:71
+msgid "Call Us"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:276
+msgid "Call-to-Action"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:164
+msgid "Car brochure"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/CarMPG.php:34
+msgid "Car MPG"
+msgstr ""
+
+#: templates/pro/widgets/listings-search-tabs.php:102
+msgid "Car reviews"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:263
+msgid "Car Reviews Tab"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/CarGuru.php:35
+#: templates/pro/widgets/single-listing/car-guru.php:21
+msgid "CarGurus"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:162
+#: inc/Pro/Widgets/ImageCategories.php:131
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:305
+msgid "Carousel"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCarousel.php:62
+msgid "Carousel Images"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:76
+msgid "Carousel title"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:381
+msgid "Cars"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:122
+#: inc/Pro/Widgets/CarListingTabs.php:200
+#: templates/pro/widgets/listings-categories-masonry.php:89
+msgid "cars"
+msgstr ""
+
+#: templates/pro/widgets/dealers-list.php:28
+msgid "Cars number"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:129
+msgid "Cars Per Load"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:237
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:69
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:108
+msgid "Categories"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:118
+#: inc/Pro/Widgets/ListingSearchTabs.php:278
+#: inc/Pro/Widgets/CarListingTabs.php:102
+msgid "Category"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:492
+msgid "Category Icons Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:503
+msgid "Category Icons Position"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:475
+msgid "Category Margins"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:515
+msgid "Category Name Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:525
+msgid "Category Name Font Size"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:213
+msgid "Category Tabs"
+msgstr ""
+
+#: inc/Widgets/ColoredSeparator.php:56 inc/Pro/Widgets/HeroSlider.php:109
+#: inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:36
+#: inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:76
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:31
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:77
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:123
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:169
+msgid "Center"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingData.php:70
+msgid "Certified Logo 1"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingData.php:77
+msgid "Certified Logo 2"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:69
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:143
+msgid "CHAT VIA WHATSAPP"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1757
+msgid "Checkbox Label"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:968
+msgid "Checkbox Label Color"
+msgstr ""
+
+#: inc/Helpers/Helper.php:557 templates/pro/widgets/dealers-list.php:59
+msgid "Choose"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:93 inc/Pro/Widgets/HeroBanner.php:70
+msgid "Choose Image"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:55
+#: templates/widgets/rental/rental-form.php:87
+msgid "Choose office"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:300
+msgid "Choose Plan"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_plans.php:31
+msgid "Choose plan"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:205
+msgid "Circle"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/car-mpg.php:16
+msgid "city mpg"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:81
+msgid "Classic"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:126
+#: templates/widgets/rental/rental-form.php:133
+msgid "Clear Data"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:180
+#: inc/Pro/Widgets/ListingsCarousel.php:196
+#: inc/Pro/Widgets/ImageCategories.php:344
+#: inc/Pro/Widgets/ImageCarousel.php:121
+#: inc/Pro/Widgets/TestimonialsCarousel.php:150
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:71
+msgid "Click & Drag"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:146
+msgid "Clickable items"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1465
+msgid "Close Button Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsMap.php:120
+msgid "Cluster Image"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:910
+msgid "Collapse Indicatior Color"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1725
+msgid "Collapse Indicator"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:927
+#: inc/Pro/Widgets/InventorySearchFilter.php:1734
+#: inc/Pro/Widgets/InventorySearchFilter.php:1764
+#: inc/Pro/Widgets/CarListingTabs.php:789
+#: inc/Pro/Widgets/CarListingTabs.php:876
+#: inc/Pro/Widgets/SingleListing/Title.php:97
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:295
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:206
+msgid "Color"
+msgstr ""
+
+#: inc/Widgets/ColoredSeparator.php:26
+msgid "Colored Separator"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:141 inc/Widgets/ContactFormSeven.php:164
+#: inc/Widgets/TeamMember.php:94 inc/Pro/Widgets/ContactTabs.php:293
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:134
+msgid "Colors"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:201
+#: inc/Pro/Widgets/ImageCategories.php:266
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:68
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:84
+msgid "Columns"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:283
+msgid "Common"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:80
+msgid "Compact"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:90
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:178
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:89
+msgid "Compare"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:85
+#: inc/Pro/Widgets/ListingsCompare.php:129
+msgid "Compare vehicles"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:121
+msgid "Comparison"
+msgstr ""
+
+#: inc/Widgets/ContactFormSeven.php:103
+msgid "Contact Form"
+msgstr ""
+
+#: inc/Widgets/ContactFormSeven.php:44
+msgid "Contact form 7"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:56
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:149
+msgid "Contact Info"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:70
+msgid "Contact Information"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:189
+msgid "Contact Tabs"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:43
+msgid "Contact tabs"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:363
+msgid "Container Background Color"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:81 inc/Pro/Widgets/DealersList.php:97
+#: inc/Pro/Widgets/ArrowBanner.php:78 inc/Pro/Widgets/ListingsGridTabs.php:62
+#: inc/Pro/Widgets/PricingPlan.php:1340
+#: inc/Pro/Widgets/TestimonialsCarousel.php:279
+#: inc/Pro/Widgets/TestimonialsCarousel.php:389
+#: inc/Pro/Widgets/TestimonialsCarousel.php:489
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:62
+msgid "Content"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:943
+msgid "Content Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:396
+msgid "Content Color"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:927
+msgid "Content Padding"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:954
+#: inc/Pro/Widgets/TestimonialsCarousel.php:701
+msgid "Content Text Color"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:200 inc/Pro/Widgets/ContactTabs.php:427
+#: inc/Pro/Widgets/TestimonialsCarousel.php:819
+msgid "Content Text Style"
+msgstr ""
+
+#: templates/pro/widgets/posts-grid/posts-grid-loop.php:79
+msgid "Continue reading"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:129
+msgid "Continue reservation"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:99
+msgid "Control Tools"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:397 inc/Pro/Widgets/HeroSlider.php:858
+#: inc/Pro/Widgets/PricingPlan.php:234 inc/Pro/Widgets/HeroBanner.php:316
+msgid "Currency"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1302
+msgid "Currency Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:243
+msgid "Currency Position"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1069
+msgid "Currency Typography"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_price_templates/custom_label.php:4
+msgid "Custom label instead of price"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySortBy.php:59
+msgid "Custom Sort Options"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingData.php:39
+msgid "Data"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:42
+msgid "Data Classified"
+msgstr ""
+
+#: templates/pro/widgets/dealers-list.php:27
+msgid "Date"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:123
+msgid "Dealer Fields"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:89
+msgid "Dealers List"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:83 inc/Pro/Widgets/HeroBanner.php:84
+#: inc/Pro/Widgets/SingleListing/Actions.php:66
+msgid "Default"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:431
+msgid "Default (On both sides)"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:73
+msgid "Default Down Payment Type"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:79
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:118
+msgid "Default Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:57
+msgid "Default Interest Rate"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:74
+#: inc/Pro/Widgets/SingleListing/Similar.php:65
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:59
+msgid "Default Listing type"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingAddItemButtons.php:68
+msgid "Default listing type Icon"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingAddItemButtons.php:60
+msgid "Default listing type label"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:65
+msgid "Default Loan Term"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:315
+msgid "Default style"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:72
+msgid "Default zoom"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:236
+msgid "Delay between transitions (in ms)"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:235
+#: inc/Pro/Widgets/ImageCategories.php:388
+#: inc/Pro/Widgets/ImageCarousel.php:153 inc/Pro/Widgets/HeroSlider.php:266
+#: inc/Pro/Widgets/TestimonialsCarousel.php:183
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:114
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:148
+msgid "Delay between transitions in milliseconds"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:319
+msgid "Delimiter color"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:513 inc/Pro/Widgets/HeroSlider.php:974
+#: inc/Pro/Widgets/HeroBanner.php:472
+msgid "Delimiter Margin"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:484 inc/Pro/Widgets/HeroSlider.php:945
+#: inc/Pro/Widgets/HeroBanner.php:433
+msgid "Delimiter Month"
+msgstr ""
+
+#: inc/Widgets/FlipBox.php:65 inc/Pro/Widgets/HeroSlider.php:180
+#: inc/Pro/Widgets/HeroSlider.php:618 inc/Pro/Widgets/HeroSlider.php:1079
+#: inc/Pro/Widgets/HeroSlider.php:1341 inc/Pro/Widgets/HeroBanner.php:164
+#: inc/Pro/Widgets/HeroBanner.php:617
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:107
+msgid "Description"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:664 inc/Pro/Widgets/HeroSlider.php:1125
+#: inc/Pro/Widgets/HeroSlider.php:1387 inc/Pro/Widgets/HeroBanner.php:663
+msgid "Description Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:268
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:423
+msgid "Description color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:279
+msgid "Description Content Padding"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:1323 inc/Pro/Widgets/HeroBanner.php:288
+msgid "Description Margin"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:233
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:388
+msgid "Description Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1315
+msgid "Discount Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:273
+msgid "Discount Price"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1117
+msgid "Discount Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:363
+msgid "Display Items"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:80
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:119
+msgid "Displays when selected category has no icon"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:321
+msgid "Divider Color"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:75
+#: templates/pro/widgets/calculator-inline.php:81
+#: templates/pro/widgets/calculator-horizontal.php:81
+msgid "Down Payment"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:91
+msgid "Down Payment Amount"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:174
+#: templates/pro/widgets/calculator-inline.php:197
+#: templates/pro/widgets/calculator-horizontal.php:189
+msgid "Down payment can not be more than vehicle price"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:98
+msgid "Down Payment Percent (%)"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/gallery-carousel.php:140
+#: templates/pro/widgets/single-listing/actions.php:161
+#: templates/pro/widgets/single-listing/gallery.php:60
+#: templates/pro/widgets/single-listing/gallery-mosaic.php:34
+msgid "Download brochure"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:102
+msgid "Drop Date/Time*"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:224
+msgid "Duration of transition between slides (in ms)"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:2615
+#: inc/Pro/Widgets/InventorySearchFilter.php:2626
+msgid "Edit Custom Fields"
+msgstr ""
+
+#: inc/Helpers/Helper.php:129 inc/Widgets/TeamMember.php:78
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:102
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:684
+msgid "Email"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:127
+#: templates/pro/widgets/add-listing/parts/registration.php:53
+msgid "Email *"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:99
+msgid "Email Button Background Color"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:109
+msgid "Email Button Text Color"
+msgstr ""
+
+#: templates/pro/widgets/listings-compare.php:112
+#: templates/pro/widgets/listings-compare.php:173
+#: templates/pro/widgets/listings-compare.php:320
+#: templates/pro/widgets/listings-compare.php:356
+#: templates/pro/widgets/listings-compare.php:443
+msgid "Empty"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsList.php:100
+msgid "Enable pagination"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:259
+#: inc/Pro/Widgets/ListingsCarousel.php:254
+#: inc/Pro/Widgets/ImageCategories.php:412
+#: inc/Pro/Widgets/ImageCarousel.php:171
+#: inc/Pro/Widgets/TestimonialsCarousel.php:201
+msgid "Enables autoplay in reverse direction"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:73
+msgid "Ending Number"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:189
+#, php-format
+msgid "Enter %1$s %2$s"
+msgstr ""
+
+#: templates/pro/widgets/dealers-list.php:94
+msgid "Enter a location"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:171
+msgid "Enter Badge Text"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:310
+msgid "Enter Button Link"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:133 inc/Pro/Widgets/PricingPlan.php:291
+msgid "Enter Button Text"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:235
+msgid "Enter Currency"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/additional_fields.php:27
+msgid "Enter date"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:274
+msgid "Enter Discount Price"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:129
+#: templates/pro/widgets/add-listing/parts/registration.php:54
+msgid "Enter E-mail"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:106
+#: templates/pro/widgets/add-listing/parts/registration.php:34
+msgid "Enter First name"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCarousel.php:73
+#: inc/Pro/Widgets/TestimonialsCarousel.php:125
+msgid ""
+"Enter image size. Example: thumbnail, medium, large, full or other sizes "
+"defined by current theme. Alternatively enter image size in pixels: 200x100 "
+"(Width x Height). Leave empty to use \"thumbnail\" size."
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:111
+#: templates/pro/widgets/add-listing/parts/registration.php:38
+msgid "Enter Last name"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:289
+msgid "Enter Latitude"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:137
+#: templates/pro/widgets/add-listing/parts/registration.php:61
+msgid "Enter Login"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:44
+#: templates/pro/widgets/login_register.php:77
+#: templates/pro/widgets/add-listing/parts/check_user.php:96
+msgid "Enter login or E-mail"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:296
+msgid "Enter Longitude"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalOfficesMap.php:73
+msgid "Enter map height in pixels"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalOfficesMap.php:83
+msgid "Enter map zoom"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:144
+#: templates/pro/widgets/add-listing/parts/registration.php:67
+msgid "Enter Password"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:49
+#: templates/pro/widgets/add-listing/parts/check_user.php:102
+msgid "Enter password"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:282
+msgid "Enter Period Text"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:119
+#: templates/pro/widgets/add-listing/parts/registration.php:45
+msgid "Enter Phone"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:55
+msgid ""
+"Enter photo size. Example: thumbnail, medium, large, full or other sizes "
+"defined by current theme. Alternatively enter image size in pixels: 200x100 "
+"(Width x Height). Leave empty to use \"medium\" size."
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:265
+msgid "Enter Price"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_seller_note.php:20
+msgid "Enter Seller's notes"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Similar.php:76
+#: inc/Pro/Widgets/SingleListing/Similar.php:102
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:70
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:109
+msgid "Enter slug of listing category"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:94
+msgid "Enter Subtitle"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:91
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:154
+msgid "Enter text with shortcodes like"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:85 inc/Pro/Widgets/PricingPlan.php:375
+msgid "Enter Title"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/additional_fields.php:44
+msgid "Enter VIN"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:282
+msgid "Enter ZIP or Address"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalForm.php:92
+msgid "Example: 9-18"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:163 inc/Pro/Widgets/PostsGrid.php:193
+msgid "Excerpt Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:90
+msgid "External Link"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:107
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:195
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:106
+msgid "Favorite"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:176
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:209
+msgid "Featured items"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/gallery-carousel.php:36
+#: templates/pro/widgets/single-listing/gallery-mosaic.php:18
+msgid "Featured Listing"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:224
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:135
+msgid "Featured listing label"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:175
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:208
+msgid "Featured Tab Label"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Features.php:45
+msgid "Features"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:289
+#: inc/Pro/Widgets/InventorySearchFilter.php:1095
+msgid "Field"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:359
+#: inc/Pro/Widgets/InventorySearchFilter.php:1558
+msgid "Field Title Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:143
+#: inc/Pro/Widgets/ListingSearchTabs.php:303
+msgid "Field width"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:178
+#: inc/Pro/Widgets/ListingSearchTabs.php:338
+#: inc/Pro/Widgets/ListingSearchTabs.php:364
+msgid "Fields"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1834
+msgid "Fields Settings"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1508
+msgid "Fields settings"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalForm.php:68
+msgid "Filled"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1480
+msgid "Filter Background"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:124
+msgid "Find a vehicle"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:134
+msgid "Find Dealer "
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:104
+#: templates/pro/widgets/add-listing/parts/registration.php:33
+msgid "First Name"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:279
+msgid "Flip Arrow"
+msgstr ""
+
+#: inc/Widgets/FlipBox.php:43
+msgid "Flip Box"
+msgstr ""
+
+#: inc/Widgets/FlipBox.php:58
+msgid "Flip Box Title"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:95
+msgid "for dealers"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:58
+msgid "Forgot Password"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:103
+msgid "Form Fields"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalForm.php:66
+msgid "Form Style"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:175
+msgid "Found Cars Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:348
+msgid "Found Cars Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:385
+msgid "Found Cars Icon Margin"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:360
+msgid "Found Cars Icon Size"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:337
+msgid "Found Cars Number Color"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:188
+msgid "Found Cars Prefix"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:198
+msgid "Found Cars Suffix"
+msgstr ""
+
+#: templates/widgets/rental/rental-product-grid.php:43
+msgid "From"
+msgstr ""
+
+#: inc/Helpers/Helper.php:93
+msgid "Full"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:92
+msgid "Full Phone"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:53
+msgid "Gallery"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:59
+msgid "Gallery Carousel"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:55
+msgid "Gallery Carousel Mini"
+msgstr ""
+
+#: templates/pro/widgets/image-carousel.php:42
+msgid "Gallery image"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:43
+msgid "Gallery Mosaic"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:60 inc/Widgets/IconCounter.php:196
+#: inc/Widgets/Accordion.php:48 inc/Widgets/FlipBox.php:52
+#: inc/Widgets/GoogleMap.php:47 inc/Widgets/ContactFormSeven.php:67
+#: inc/Widgets/TeamMember.php:40 inc/Pro/Widgets/PostsGrid.php:51
+#: inc/Pro/Widgets/PostsGrid.php:136 inc/Pro/Widgets/Info.php:60
+#: inc/Pro/Widgets/Info.php:128
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:94
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:266
+#: inc/Pro/Widgets/LoginRegister.php:56 inc/Pro/Widgets/LoginRegister.php:111
+#: inc/Pro/Widgets/DealersList.php:180 inc/Pro/Widgets/ListingsCarousel.php:70
+#: inc/Pro/Widgets/ListingsCarousel.php:274
+#: inc/Pro/Widgets/InventorySearchFilter.php:94
+#: inc/Pro/Widgets/InventorySearchFilter.php:223
+#: inc/Pro/Widgets/InventorySearchFilter.php:247
+#: inc/Pro/Widgets/InventorySearchResults.php:63
+#: inc/Pro/Widgets/PlayVideo.php:45 inc/Pro/Widgets/ListingsCompare.php:67
+#: inc/Pro/Widgets/LoanCalculator.php:52 inc/Pro/Widgets/ContactTabs.php:52
+#: inc/Pro/Widgets/ListingSearchTabs.php:428
+#: inc/Pro/Widgets/CarListingTabs.php:85 inc/Pro/Widgets/CarListingTabs.php:321
+#: inc/Pro/Widgets/ImageCategories.php:104
+#: inc/Pro/Widgets/ImageCategories.php:445
+#: inc/Pro/Widgets/ListingsGridTabs.php:210 inc/Pro/Widgets/AddListing.php:77
+#: inc/Pro/Widgets/ListingsList.php:60 inc/Pro/Widgets/ImageCarousel.php:57
+#: inc/Pro/Widgets/ListingsGrid.php:51 inc/Pro/Widgets/HeroSlider.php:72
+#: inc/Pro/Widgets/InventorySortBy.php:52 inc/Pro/Widgets/PricingPlan.php:79
+#: inc/Pro/Widgets/HeroBanner.php:65
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:64
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:174
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:232
+#: inc/Widgets/MultiListing/MultiListingAddItemButtons.php:55
+#: inc/Widgets/Rental/RentalProductGrid.php:36
+#: inc/Widgets/Rental/RentalReservationSteps.php:34
+#: inc/Widgets/Rental/RentalForm.php:61
+#: inc/Widgets/Rental/RentalOfficesMap.php:48
+#: inc/Widgets/MegaMenu/TopMakesTabs.php:42
+#: inc/Widgets/MegaMenu/TopVehicles.php:44
+#: inc/Widgets/MegaMenu/TopCategories.php:44
+#: inc/Pro/Widgets/SingleListing/CarMPG.php:42
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:64
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:63
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:63
+#: inc/Pro/Widgets/SingleListing/Features.php:54
+#: inc/Pro/Widgets/SingleListing/Features.php:116
+#: inc/Pro/Widgets/SingleListing/Similar.php:50
+#: inc/Pro/Widgets/SingleListing/Title.php:43
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:63
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:103
+#: inc/Pro/Widgets/SingleListing/Actions.php:59
+#: inc/Pro/Widgets/SingleListing/Actions.php:141
+#: inc/Pro/Widgets/SingleListing/Gallery.php:62
+#: inc/Pro/Widgets/SingleListing/Gallery.php:131
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:65
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:52
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:135
+#: inc/Pro/Widgets/SingleListing/CarGuru.php:43
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:64
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:158
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:66
+#: inc/Pro/Widgets/SingleListing/Price.php:38
+#: inc/Pro/Widgets/SingleListing/ListingData.php:47
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:63
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:59
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:106
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:58
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:50
+#: inc/Pro/Widgets/SingleListing/Classified/Price.php:39
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:50
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:44
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:56
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:208
+msgid "General"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:71
+msgid "Genral"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:292
+msgid "Get Started"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:35
+msgid "Google Map"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:68
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:68
+msgid "Grid Title"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:57
+msgid "Grid title"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:86
+msgid "Group Title Tag"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:506
+msgid "Header"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:90
+msgid "Header Text"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:56 inc/Widgets/ContactFormSeven.php:82
+#: inc/Pro/Widgets/TestimonialsCarousel.php:245
+msgid "Heading 1"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:57 inc/Widgets/ContactFormSeven.php:83
+#: inc/Pro/Widgets/TestimonialsCarousel.php:246
+msgid "Heading 2"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:58 inc/Widgets/ContactFormSeven.php:84
+#: inc/Pro/Widgets/TestimonialsCarousel.php:247
+msgid "Heading 3"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:59 inc/Widgets/ContactFormSeven.php:85
+#: inc/Pro/Widgets/TestimonialsCarousel.php:248
+msgid "Heading 4"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:60 inc/Widgets/ContactFormSeven.php:86
+#: inc/Pro/Widgets/TestimonialsCarousel.php:249
+msgid "Heading 5"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:61 inc/Widgets/ContactFormSeven.php:87
+#: inc/Pro/Widgets/TestimonialsCarousel.php:250
+msgid "Heading 6"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:212
+msgid "Heading color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:235
+msgid "Heading margin"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:136
+#: inc/Pro/Widgets/SingleListing/Title.php:48
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:55
+msgid "Heading Tag"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:222
+msgid "Heading typography"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:130
+msgid "Height"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:90
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:153
+msgid "Hello, I am interested in your"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroBanner.php:49
+msgid "Hero Banner"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:63
+msgid "Hero Slider"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:206
+msgid "Hexagon"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:111
+msgid "Hide"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:158
+msgid "Hide action buttons by default"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:156
+msgid "Hide Found Cars block on mobile"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:98
+msgid "Hide number"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:191
+msgid "Hide optional fields and show it by clicking on special link"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:76
+#: templates/pro/widgets/single-listing/classified/listing-data.php:38
+#: templates/pro/widgets/single-listing/classified/listing-data.php:48
+#: templates/pro/widgets/add-listing/parts/additional_fields.php:61
+msgid "History"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:121
+#: inc/Pro/Widgets/SingleListing/Features.php:66
+msgid "Horizontal"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:96
+msgid "Horizontal Align"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:175 inc/Pro/Widgets/LoginRegister.php:147
+#: inc/Pro/Widgets/DealersList.php:226
+#: inc/Pro/Widgets/InventorySearchFilter.php:686
+#: inc/Pro/Widgets/InventorySearchFilter.php:943
+#: inc/Pro/Widgets/InventorySearchFilter.php:1051
+#: inc/Pro/Widgets/InventorySearchFilter.php:2479
+#: inc/Pro/Widgets/ListingSearchTabs.php:594
+#: inc/Pro/Widgets/ListingSearchTabs.php:647
+#: inc/Pro/Widgets/CarListingTabs.php:717
+#: inc/Pro/Widgets/CarListingTabs.php:869
+#: inc/Pro/Widgets/ListingsGridTabs.php:424 inc/Pro/Widgets/PricingPlan.php:738
+#: inc/Pro/Widgets/PricingPlan.php:1599 inc/Pro/Widgets/PricingPlan.php:1722
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:223
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:436
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:140
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:170
+#: inc/Pro/Widgets/SingleListing/Actions.php:211
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:199
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:180
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:135
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:421
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:772
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1134
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1532
+msgid "Hover"
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "https://stylemixthemes.com/"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:62
+#: templates/pro/widgets/add-listing/parts/registration.php:76
+msgid "I accept the terms of the"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:123
+#: templates/pro/widgets/add-listing/parts/registration.php:49
+msgid "I have a WhatsApp account with this number"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:136 inc/Widgets/Accordion.php:91
+#: inc/Widgets/FlipBox.php:73 inc/Widgets/ContactFormSeven.php:95
+#: inc/Pro/Widgets/Info.php:90 inc/Pro/Widgets/InventorySearchFilter.php:187
+#: inc/Pro/Widgets/LoanCalculator.php:152
+#: inc/Pro/Widgets/ListingSearchTabs.php:388
+#: inc/Pro/Widgets/CarListingTabs.php:236 inc/Pro/Widgets/PricingPlan.php:102
+#: inc/Pro/Widgets/PricingPlan.php:383
+#: inc/Pro/Widgets/SingleListing/CarMPG.php:47
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:280
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:76
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:362
+#: inc/Pro/Widgets/SingleListing/Features.php:100
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:78
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:474
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:257
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:77
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:117
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:168
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:76
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:372
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:72
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:275
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:79
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:70
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:120
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:162
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:184
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:628
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:979
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1389
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1738
+msgid "Icon"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:166 inc/Pro/Widgets/PricingPlan.php:1002
+msgid "Icon Alignment"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:897
+msgid "Icon Background"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:907
+#: inc/Pro/Widgets/SingleListing/CarMPG.php:100
+msgid "Icon Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:949
+msgid "Icon Border"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:921
+msgid "Icon Border Radius"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:973
+msgid "Icon Border Width"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:218
+msgid "Icon box background color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:202
+msgid "Icon box style"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:201 inc/Widgets/Accordion.php:146
+#: inc/Widgets/ContactFormSeven.php:169
+#: inc/Pro/Widgets/InventorySearchFilter.php:566
+#: inc/Pro/Widgets/InventorySearchFilter.php:1016
+#: inc/Pro/Widgets/InventorySearchFilter.php:1058
+#: inc/Pro/Widgets/InventorySearchFilter.php:1790
+#: inc/Pro/Widgets/InventorySearchFilter.php:2321
+#: inc/Pro/Widgets/ContactTabs.php:374 inc/Pro/Widgets/PricingPlan.php:419
+#: inc/Pro/Widgets/PricingPlan.php:883
+#: inc/Pro/Widgets/TestimonialsCarousel.php:732
+#: inc/Pro/Widgets/SingleListing/CarMPG.php:88
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:99
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:157
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:112
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:188
+#: inc/Pro/Widgets/SingleListing/Features.php:146
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:152
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:239
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:195
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:122
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:198
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:118
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:94
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:152
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:127
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:371
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:452
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:722
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:803
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1060
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1152
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1470
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1550
+msgid "Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:221
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:305
+msgid "Icon color"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:51
+msgid "Icon Counter"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:784
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:328
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:395
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:507
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:405
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:323
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:663
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1014
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1424
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1773
+msgid "Icon Margin"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:856
+msgid "Icon Padding"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:158
+#: inc/Pro/Widgets/InventorySearchFilter.php:1302
+#: inc/Pro/Widgets/PricingPlan.php:110
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:313
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:308
+msgid "Icon Position"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:235 inc/Widgets/ContactFormSeven.php:132
+#: inc/Pro/Widgets/Info.php:166 inc/Pro/Widgets/DealersList.php:153
+#: inc/Pro/Widgets/InventorySearchFilter.php:541
+#: inc/Pro/Widgets/InventorySearchFilter.php:759
+#: inc/Pro/Widgets/InventorySearchFilter.php:1314
+#: inc/Pro/Widgets/InventorySearchFilter.php:2336
+#: inc/Pro/Widgets/LoanCalculator.php:178 inc/Pro/Widgets/ContactTabs.php:269
+#: inc/Pro/Widgets/ListingSearchTabs.php:401
+#: inc/Pro/Widgets/PricingPlan.php:396 inc/Pro/Widgets/PricingPlan.php:827
+#: inc/Pro/Widgets/SingleListing/CarMPG.php:63
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:288
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:370
+#: inc/Pro/Widgets/SingleListing/Features.php:121
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:152
+#: inc/Pro/Widgets/SingleListing/Gallery.php:175
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:482
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:171
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:270
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:196
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:317
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:181
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:380
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:139
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:283
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:102
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:637
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:988
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1398
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1747
+msgid "Icon Size"
+msgstr ""
+
+#: inc/Pro/Widgets/Info.php:178
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:174
+msgid "Icon Solor"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:138
+msgid "Icon&Label Wrapper Line Height"
+msgstr ""
+
+#: inc/Widgets/FlipBox.php:82 inc/Pro/Widgets/ListingsCategoriesMasonry.php:145
+#: inc/Pro/Widgets/TestimonialsCarousel.php:261
+#: inc/Pro/Widgets/TestimonialsCarousel.php:371
+#: inc/Pro/Widgets/TestimonialsCarousel.php:481
+msgid "Image"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCarousel.php:49
+msgid "Image Carousel"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:95
+msgid "Image Categories"
+msgstr ""
+
+#: templates/pro/widgets/image-carousel.php:39
+msgid "Image full version"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:369
+#: inc/Pro/Widgets/InventorySearchResults.php:130
+#: inc/Pro/Widgets/CarListingTabs.php:486
+#: inc/Pro/Widgets/ListingsGridTabs.php:455
+#: inc/Pro/Widgets/ListingsList.php:119 inc/Pro/Widgets/ListingsGrid.php:316
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:467
+msgid "Image Height"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCarousel.php:70
+#: inc/Pro/Widgets/TestimonialsCarousel.php:120
+msgid "Image Size"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:166
+#: inc/Pro/Widgets/CarListingTabs.php:208
+#: inc/Pro/Widgets/ListingsGridTabs.php:203
+#: inc/Pro/Widgets/ListingsList.php:107 inc/Pro/Widgets/ListingsGrid.php:147
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:217
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:127
+msgid "Image size"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchResults.php:110
+msgid "Image size on Grid View"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchResults.php:118
+msgid "Image size on List View"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:136
+msgid "in compare list"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:433
+msgid "In Heading"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:341
+msgid "Inactive Tabs Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:352
+msgid "Inactive Tabs Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:165
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:198
+msgid "Include Featured Listings"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:127
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:160
+msgid "Include Popular Listings"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:146
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:179
+msgid "Include Recent Listings"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:184
+msgid "Include Sale Listings"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:111 inc/Pro/Widgets/ListingsList.php:93
+#: inc/Pro/Widgets/ListingsGrid.php:127
+msgid "Include Sold Listings"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:73
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:57
+msgid "Include videos"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:170
+#: inc/Pro/Widgets/ListingsCarousel.php:211
+#: inc/Pro/Widgets/ImageCategories.php:334
+#: inc/Pro/Widgets/ImageCarousel.php:114 inc/Pro/Widgets/HeroSlider.php:232
+#: inc/Pro/Widgets/TestimonialsCarousel.php:132
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:114
+msgid "Infinite Loop"
+msgstr ""
+
+#: inc/Pro/Widgets/Info.php:52 inc/Pro/Widgets/Info.php:189
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:185
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:297
+msgid "Info"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:1249 inc/Pro/Widgets/HeroSlider.php:1500
+#: inc/Pro/Widgets/HeroBanner.php:797
+msgid "Info Block Background"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:1238 inc/Pro/Widgets/HeroBanner.php:776
+msgid "Info Block Border Color"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:104 inc/Pro/Widgets/HeroBanner.php:94
+msgid "Info Block Position"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroBanner.php:81
+msgid "Info Block Style"
+msgstr ""
+
+#: inc/Pro/Widgets/Info.php:119
+msgid "Info Data"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:107
+msgid "Info window text"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:125
+msgid "Inline"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/additional_fields.php:83
+msgid "Insert link"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:56
+#: templates/pro/widgets/calculator-inline.php:62
+#: templates/pro/widgets/calculator-horizontal.php:61
+msgid "Interest rate"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:235
+msgid "Inventory Link Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:90
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:153
+msgid "Is it available for rent?"
+msgstr ""
+
+#: inc/Pro/Widgets/Info.php:278
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:274
+msgid "Item Border"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:321
+msgid "Item Box background"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:304
+msgid "Item Box border radius"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:288
+msgid "Item Box padding"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:348
+msgid "Item Count Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:362
+#: inc/Pro/Widgets/ImageCategories.php:619
+msgid "Item Font Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:374
+#: inc/Pro/Widgets/ImageCategories.php:630
+msgid "Item Font Color on Hover"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:671
+msgid "Item Paddings"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:334
+msgid "Item Title Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:606
+msgid "Item Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:153
+#: inc/Pro/Widgets/PricingPlan.php:431
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:129
+msgid "Items"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:152
+msgid "Items Align"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:123
+msgid "Items Count"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1488
+msgid "Items Default Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1459
+msgid "Items Default Icon Size"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:140
+msgid "Items gap"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:163
+msgid "Items Margin Bottom"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:475
+msgid "Items Margin Top"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:463
+msgid "Items Text Alignment"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1502
+msgid "Items Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1345
+msgid "Items Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:109
+#: templates/pro/widgets/dealers-list.php:117
+msgid "Keyword"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:128 inc/Widgets/IconCounter.php:306
+#: inc/Pro/Widgets/LoginRegister.php:61
+#: inc/Pro/Widgets/InventorySearchFilter.php:199
+#: inc/Pro/Widgets/ListingSearchTabs.php:127
+#: inc/Pro/Widgets/ListingSearchTabs.php:287
+#: inc/Pro/Widgets/CarListingTabs.php:284
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:68
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:68
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:68
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:63
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:111
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:142
+msgid "Label"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:158
+msgid "Label Alignment"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:899
+#: inc/Pro/Widgets/InventorySearchFilter.php:1709
+msgid "Label Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Similar.php:167
+msgid "Label Border"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:224
+#: inc/Pro/Widgets/InventorySearchFilter.php:888
+#: inc/Pro/Widgets/InventorySearchFilter.php:1697
+#: inc/Pro/Widgets/CarListingTabs.php:432
+#: inc/Pro/Widgets/CarListingTabs.php:463
+#: inc/Pro/Widgets/SingleListing/Similar.php:156
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:130
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:217
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:199
+msgid "Label Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:168
+#: inc/Pro/Widgets/SingleListing/Actions.php:221
+#: inc/Pro/Widgets/SingleListing/Actions.php:275
+msgid "Label color"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:291
+msgid "Label Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:990
+#: inc/Pro/Widgets/CarListingTabs.php:1040
+msgid "Label Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:310
+msgid "Label Icon Right"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:976
+#: inc/Pro/Widgets/CarListingTabs.php:1026
+msgid "Label Icon Size"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Similar.php:207
+msgid "Label Margin"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Similar.php:190
+msgid "Label Padding"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:129
+msgid "Label Placeholder"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:303
+msgid "Label Right"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:236
+#: inc/Pro/Widgets/SingleListing/Similar.php:120
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:295
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:140
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:168
+msgid "Label Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:231
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:142
+msgid "Label typography"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:80
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:64
+msgid "Labels"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:248
+msgid "Labels Color"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:268
+msgid "Labels color"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:280
+msgid "Labels meta color"
+msgstr ""
+
+#: inc/Helpers/Helper.php:92
+msgid "Large"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:109
+#: templates/pro/widgets/add-listing/parts/registration.php:37
+msgid "Last Name"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:299
+msgid "Lat and Long Finder"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:52
+#: templates/pro/widgets/add-listing/parts/item_details.php:287
+msgid "Latitude"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsMap.php:67
+msgid "Lattitute"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:97 inc/Pro/Widgets/ListingsList.php:79
+#: inc/Pro/Widgets/ListingsGrid.php:78
+msgid "Leave empty or input \"-1\" to show infinite number of listings"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:60
+msgid "Leave empty or input \"-1\" to show infinite number of posts"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalProductGrid.php:45
+msgid "Leave empty or input \"-1\" to show infinite number of product"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:90
+#: inc/Pro/Widgets/ListingsGridTabs.php:102
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:141
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:153
+msgid "Leave empty to show default number of listings"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:84 inc/Pro/Widgets/SingleListing/ListingMap.php:97
+msgid "Leave empty to use default pin icon from Google"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalOfficesMap.php:55
+#: inc/Widgets/Rental/RentalOfficesMap.php:64
+msgid ""
+"Leave empty to use default pin icon from Google, <br> Recommended size not "
+"bigger: 70x70"
+msgstr ""
+
+#: inc/Widgets/ColoredSeparator.php:55 inc/Pro/Widgets/ListingsCarousel.php:506
+#: inc/Pro/Widgets/HeroSlider.php:108 inc/Pro/Widgets/PricingPlan.php:113
+#: inc/Pro/Widgets/PricingPlan.php:247 inc/Pro/Widgets/HeroBanner.php:97
+#: inc/Widgets/Rental/RentalForm.php:81
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:315
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:310
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:27
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:73
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:119
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:165
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:264
+msgid "Left"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:141
+msgid "Left bottom"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:184
+msgid "Left Middle"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:969
+msgid "Left Part"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:139
+msgid "Left top"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCarousel.php:107
+msgid "Lightbox"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:172
+msgid "Lines Gap"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:97
+msgid "Link"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1027
+#: inc/Pro/Widgets/InventorySearchFilter.php:1069
+#: inc/Pro/Widgets/InventorySearchFilter.php:1802
+msgid "Link Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:137 inc/Pro/Widgets/ListingsGrid.php:92
+msgid "Link Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:279
+#: inc/Pro/Widgets/ListingsGrid.php:159
+msgid "Link Icon Size"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:148
+#: inc/Pro/Widgets/ListingsGrid.php:102
+msgid "Link label"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:69
+msgid "Link Name"
+msgstr ""
+
+#: inc/Pro/Widgets/PlayVideo.php:50
+msgid "Link to Video"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:158
+#: inc/Pro/Widgets/ListingsGrid.php:112
+msgid "Link URL"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:68
+msgid "Links with delimiters"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:344
+#: inc/Pro/Widgets/CarListingTabs.php:478
+msgid "Listing Card"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:85
+msgid "Listing Categories Masonry"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:295
+msgid "Listing Category Icons Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:306
+msgid "Listing Category Name Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingDescription.php:32
+msgid "Listing Description"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:215
+msgid "Listing Image Height"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:32
+msgid "Listing Item Details"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:269
+msgid "Listing item Location"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:51
+msgid "Listing Map"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:225
+msgid "Listing Meta Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:235
+msgid "Listing Meta Line Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:255
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:180
+msgid "Listing Normal Price Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:245
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:159
+msgid "Listing Price Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:169
+msgid "Listing Price Label Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:265
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:193
+msgid "Listing Regular Price Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:55
+msgid "Listing Specifications"
+msgstr ""
+
+#: templates/pro/widgets/inventory-search-filter.php:167
+msgid "Listing status"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:81
+msgid "Listing Tabs"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/title.php:17
+msgid "Listing Title"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:275
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:204
+msgid "Listing Title Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:285
+msgid "Listing Title Label Color"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:101
+#: inc/Pro/Widgets/InventorySearchResults.php:70
+#: inc/Pro/Widgets/AddListing.php:84
+msgid "Listing Type"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:79
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:86
+msgid "Listing type"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:83
+#: inc/Pro/Widgets/ListingsGridTabs.php:76 inc/Pro/Widgets/ListingsList.php:65
+#: inc/Pro/Widgets/ListingsGrid.php:64
+msgid "Listing Types"
+msgstr ""
+
+#: inc/Helpers/Helper.php:312 inc/Helpers/Helper.php:341
+#: templates/pro/widgets/inventory-search-filter.php:85
+msgid "Listings"
+msgstr ""
+
+#: inc/Helpers/Helper.php:169
+msgid "Listings (default)"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:108
+msgid "Listings Amount of Category"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:62
+msgid "Listings Carousel"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCompare.php:46
+msgid "Listings Compare"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:43
+msgid "Listings Grid"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:54
+msgid "Listings Grid Tabs"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsList.php:52
+msgid "Listings List"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsMap.php:46
+msgid "Listings Map"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:174
+msgid "Listings Per View"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:95
+msgid "Listings Search Tabs"
+msgstr ""
+
+#: inc/Helpers/RegisterActions.php:382
+#: templates/pro/widgets/car-listing-tabs.php:196
+msgid "Load more"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:44 inc/Pro/Widgets/LoanCalculator.php:106
+#: inc/Pro/Widgets/SingleListing/Actions.php:98
+#: templates/pro/widgets/single-listing/actions.php:82
+msgid "Loan Calculator"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:65
+#: templates/pro/widgets/calculator-inline.php:71
+#: templates/pro/widgets/calculator-horizontal.php:70
+msgid "Loan Term"
+msgstr ""
+
+#: inc/Helpers/Helper.php:155 inc/Pro/Widgets/DealersList.php:106
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:175
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1445
+#: templates/pro/widgets/add-listing/parts/item_details.php:275
+msgid "Location"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/registered.php:37
+#: templates/pro/widgets/add-listing/parts/user_info.php:81
+#: templates/pro/widgets/add-listing/parts/user_info.php:153
+msgid "Log out"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:65
+msgid "Login"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:135
+#: templates/pro/widgets/add-listing/parts/registration.php:60
+msgid "Login *"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/registration.php:11
+msgid "Login Here"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:42
+#: templates/pro/widgets/login_register.php:72
+#: templates/pro/widgets/add-listing/parts/check_user.php:94
+msgid "Login or E-mail"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:37
+msgid "Login Register"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingData.php:88
+msgid "Logotypes layout"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:62 inc/Pro/Widgets/ListingsMap.php:75
+#: templates/pro/widgets/add-listing/parts/item_details.php:294
+msgid "Longitude"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:242
+msgid "Main"
+msgstr ""
+
+#: inc/Helpers/Helper.php:131
+msgid "Make"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:69
+msgid "Make an Offer Price"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:87
+msgid "Map"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:150 inc/Pro/Widgets/ListingsMap.php:90
+#: inc/Widgets/Rental/RentalOfficesMap.php:71
+msgid "Map Height"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsMap.php:105
+msgid "Map ScrollWheel"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:174
+msgid "Map Style"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:120
+msgid "Map Width"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsMap.php:97
+#: inc/Widgets/Rental/RentalOfficesMap.php:81
+msgid "Map Zoom"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:241
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:274
+msgid "Margin"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:88
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:151
+msgid "Massage to owner"
+msgstr ""
+
+#: inc/Helpers/Helper.php:449
+msgid "Max"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:225
+msgid "Max Title Length"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:68
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:52
+msgid "Media"
+msgstr ""
+
+#: inc/Helpers/Helper.php:91
+msgid "Medium"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:112
+msgid "Message To Dealer"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:69
+msgid "Message Us"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:438
+msgid "Meta Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:458
+msgid "Meta Box Padding"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:448
+msgid "Meta Line Color"
+msgstr ""
+
+#: inc/Helpers/Helper.php:134
+msgid "Mileage"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:91
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:92
+msgid "Minimum width: 1024px."
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:106
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:110
+msgid "Minimum width: 768px."
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingAddItemButtons.php:46
+msgid "MLT Add Item Buttons"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:54
+msgid "MLT Listings Grid Tabs"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:55
+msgid "MLT Search Tabs"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:207
+msgid "Mobile Result Button"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1251
+msgid "Mobile Settings"
+msgstr ""
+
+#: inc/Helpers/Helper.php:132
+msgid "Model"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:531 inc/Pro/Widgets/HeroSlider.php:992
+#: inc/Pro/Widgets/HeroBanner.php:500
+msgid "Month"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:66
+#: templates/pro/widgets/calculator-inline.php:72
+#: templates/pro/widgets/calculator-horizontal.php:71
+msgid "month"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:92
+#: templates/pro/widgets/calculator-inline.php:102
+#: templates/pro/widgets/calculator-horizontal.php:94
+msgid "Monthly Payment"
+msgstr ""
+
+#. Name of the plugin
+#. Description of the plugin
+msgid "Motors Elementor Widgets"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/restricted-popup.php:60
+msgid "My inventory"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/classified/listing-data.php:29
+#: templates/pro/widgets/single-listing/classified/listing-data.php:49
+#: templates/pro/widgets/single-listing/classified/listing-data.php:68
+#: templates/pro/widgets/single-listing/classified/listing-data.php:131
+msgid "N/A"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:62
+msgid "Name"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:191
+#: inc/Pro/Widgets/ListingsCarousel.php:268
+#: inc/Pro/Widgets/ListingsCarousel.php:548
+#: inc/Pro/Widgets/ImageCategories.php:419
+#: inc/Pro/Widgets/ImageCarousel.php:185
+#: inc/Pro/Widgets/TestimonialsCarousel.php:208
+msgid "Navigation"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:312
+msgid "Navigation Arrow Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:386
+#: inc/Pro/Widgets/ImageCategories.php:641
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:246
+msgid "Navigation Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:400
+#: inc/Pro/Widgets/ImageCategories.php:656
+msgid "Navigation Background Color On Hover"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:553
+#: inc/Pro/Widgets/TestimonialsCarousel.php:742
+msgid "Navigation Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:564
+#: inc/Pro/Widgets/TestimonialsCarousel.php:753
+msgid "Navigation Hover Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:414
+#: inc/Pro/Widgets/ImageCategories.php:671
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:257
+msgid "Navigation Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:428
+#: inc/Pro/Widgets/ImageCategories.php:686
+msgid "Navigation Icon Color On Hover"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:429
+msgid "Navigation Style"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:69
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:69
+msgid "New/Used Cars"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:111
+#: inc/Pro/Widgets/ListingsGridTabs.php:129
+#: inc/Pro/Widgets/ListingsGridTabs.php:148
+#: inc/Pro/Widgets/ListingsGridTabs.php:167
+#: inc/Pro/Widgets/ListingsGridTabs.php:186
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:162
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:181
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:200
+msgid "No"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/main.php:63
+msgid "No car to edit."
+msgstr ""
+
+#: templates/pro/widgets/dealers-list.php:178
+msgid "No dealers on your search parameters"
+msgstr ""
+
+#: templates/pro/widgets/listings-compare.php:276
+#: templates/pro/widgets/listings-compare.php:280
+#: inc/Pro/Widgets/SingleListing/Gallery.php:204
+msgid "None"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:145 inc/Pro/Widgets/LoginRegister.php:118
+#: inc/Pro/Widgets/DealersList.php:197
+#: inc/Pro/Widgets/InventorySearchFilter.php:301
+#: inc/Pro/Widgets/InventorySearchFilter.php:615
+#: inc/Pro/Widgets/InventorySearchFilter.php:920
+#: inc/Pro/Widgets/InventorySearchFilter.php:1009
+#: inc/Pro/Widgets/InventorySearchFilter.php:1107
+#: inc/Pro/Widgets/InventorySearchFilter.php:1519
+#: inc/Pro/Widgets/InventorySearchFilter.php:1845
+#: inc/Pro/Widgets/InventorySearchFilter.php:2414
+#: inc/Pro/Widgets/InventorySearchResults.php:166
+#: inc/Pro/Widgets/ListingSearchTabs.php:485
+#: inc/Pro/Widgets/ListingSearchTabs.php:574
+#: inc/Pro/Widgets/ListingSearchTabs.php:618
+#: inc/Pro/Widgets/CarListingTabs.php:414
+#: inc/Pro/Widgets/CarListingTabs.php:629
+#: inc/Pro/Widgets/CarListingTabs.php:782
+#: inc/Pro/Widgets/ListingsGridTabs.php:325
+#: inc/Pro/Widgets/ListingsGridTabs.php:395
+#: inc/Pro/Widgets/ListingsList.php:154 inc/Pro/Widgets/PricingPlan.php:708
+#: inc/Pro/Widgets/PricingPlan.php:1524 inc/Pro/Widgets/PricingPlan.php:1677
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:194
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:337
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:407
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:82
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:94
+#: inc/Pro/Widgets/SingleListing/Actions.php:158
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:112
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:104
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:77
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:340
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:691
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1042
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1452
+msgid "Normal"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:418
+msgid "Normal Price Text Color"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:260
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:91
+msgid "Number"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:167
+msgid "Number affix"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:213
+msgid "Number Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:90
+msgid "Number Label"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:248
+msgid "Number of Filter Columns"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:90
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:91
+msgid "Number of Items on Desktop"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:105
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:109
+msgid "Number of Items on Tablet"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalProductGrid.php:41
+msgid "Number of items to show"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:97
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:148
+msgid "Number Of Listings Per Row"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:86
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:137
+msgid "Number Of Listings Per Tab"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:56
+msgid "Number of Posts"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCarousel.php:80
+msgid "Number of Visible Items"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:81
+msgid "Number Prefix"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:160
+msgid "Number prefix"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:89
+msgid "Number Suffix"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:331
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:367
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1236
+msgid "Number Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:172
+#: inc/Pro/Widgets/LoanCalculator.php:166
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:63
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:94
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:104
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:135
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:177
+msgid "Off"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:55
+msgid "Offer Price Button"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalForm.php:78
+msgid "Offices position"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:171
+#: inc/Pro/Widgets/LoanCalculator.php:165
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:62
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:93
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:103
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:134
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:176
+msgid "On"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:71
+msgid "One Column"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingData.php:91
+msgid "One column"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:104 inc/Pro/Widgets/ListingsList.php:86
+#: inc/Pro/Widgets/ListingsGrid.php:120
+msgid "Only Featured Listings"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:146
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:310
+msgid "Only for User Role Dealer"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:97
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:109
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:261
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:273
+msgid "Only for User Role Subscriber"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:95
+msgid "Order items by"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalForm.php:69
+msgid "Outlined"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:432
+msgid "Outstanding"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:93 inc/Pro/Widgets/ListingsList.php:75
+#: inc/Pro/Widgets/ListingsGrid.php:74
+msgid "Overall Number of Listings"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:241
+msgid "Overlay opacity (%)"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:283
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:316
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:263
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:345
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:457
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:355
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:258
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:610
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:961
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1371
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1720
+msgid "Padding"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:261
+#: inc/Pro/Widgets/InventorySearchResults.php:156
+#: inc/Pro/Widgets/ListingsList.php:141 inc/Pro/Widgets/ImageCarousel.php:178
+#: inc/Pro/Widgets/TestimonialsCarousel.php:231
+msgid "Pagination"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:777
+msgid "Pagination Active Border Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:585
+msgid "Pagination Active Bullet Color"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:764
+msgid "Pagination Active Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:575
+msgid "Pagination Bullets Color"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:790
+msgid "Pagination Color"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:999
+#: inc/Pro/Widgets/InventorySearchFilter.php:1781
+msgid "Params as Links"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:47
+#: templates/pro/widgets/add-listing/parts/check_user.php:100
+msgid "Password"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:140
+#: templates/pro/widgets/add-listing/parts/registration.php:64
+msgid "Password *"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:242
+#: inc/Pro/Widgets/ListingsCarousel.php:243
+#: inc/Pro/Widgets/ImageCategories.php:395
+#: inc/Pro/Widgets/ImageCarousel.php:160 inc/Pro/Widgets/HeroSlider.php:273
+#: inc/Pro/Widgets/TestimonialsCarousel.php:190
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:121
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:155
+msgid "Pause on Mouseover"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/user_info.php:67
+#: templates/pro/widgets/add-listing/parts/user_info.php:141
+msgid "Pay for Listing"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/user_info.php:63
+#: templates/pro/widgets/add-listing/parts/user_info.php:137
+msgid "Pay for this Listing"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:124
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:212
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:123
+msgid "PDF"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:135
+msgid "PDF Brochure"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:164
+msgid "PDF brochure"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:605 inc/Pro/Widgets/HeroSlider.php:1066
+#: inc/Pro/Widgets/HeroBanner.php:594
+msgid "Per Month Color"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:144 inc/Pro/Widgets/HeroBanner.php:130
+msgid "Per Month Title"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:76
+msgid "Percent"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:162 inc/Pro/Widgets/HeroSlider.php:568
+#: inc/Pro/Widgets/HeroSlider.php:1029 inc/Pro/Widgets/HeroBanner.php:147
+#: inc/Pro/Widgets/HeroBanner.php:547
+msgid "Period"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1328
+msgid "Period Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:281
+msgid "Period Text"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1168
+msgid "Period Typography"
+msgstr ""
+
+#: inc/Helpers/Helper.php:130 inc/Widgets/TeamMember.php:86
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:132
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:61
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1035
+msgid "Phone"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:119
+msgid "Phone Button Background Color"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:129
+msgid "Phone Button Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1073
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1165
+msgid "Phone Color"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:139
+msgid "Phone Icon Color"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:117
+#: templates/pro/widgets/add-listing/parts/registration.php:44
+msgid "Phone number"
+msgstr ""
+
+#: inc/Helpers/Helper.php:136 inc/Widgets/TeamMember.php:45
+msgid "Photo"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:52
+msgid "Photo Size"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:49
+msgid "Pick Up"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:70
+msgid "Pick-up Date/Time*"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:72
+msgid "Pickup Date"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsMap.php:113
+#: inc/Widgets/Rental/RentalOfficesMap.php:53
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:95
+msgid "Pin Image"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:82
+msgid "Pin image"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalOfficesMap.php:62
+msgid "Pin Image On Hover"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:83
+msgid "Place to drop the Car*"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:51
+msgid "Place to pick up the Car*"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:135
+#: inc/Pro/Widgets/ListingSearchTabs.php:295
+#: templates/pro/widgets/listings-grid.php:140
+#: templates/pro/widgets/listings-carousel.php:144
+#: templates/pro/widgets/single-listing/gallery.php:216
+msgid "Placeholder"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:84
+msgid "Plan Title"
+msgstr ""
+
+#: inc/Pro/Widgets/PlayVideo.php:32
+msgid "Play Video"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:168
+#: templates/pro/widgets/calculator-inline.php:191
+#: templates/pro/widgets/calculator-horizontal.php:183
+msgid "Please fill Down Payment field"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:158
+#: templates/pro/widgets/calculator-inline.php:181
+#: templates/pro/widgets/calculator-horizontal.php:173
+msgid "Please fill Interest Rate field"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:163
+#: templates/pro/widgets/calculator-inline.php:186
+#: templates/pro/widgets/calculator-horizontal.php:178
+msgid "Please fill Period field"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:153
+#: templates/pro/widgets/calculator-inline.php:176
+#: templates/pro/widgets/calculator-horizontal.php:168
+msgid "Please fill Vehicle Price field"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/main.php:47
+msgid "Please login."
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_plans.php:64
+msgid "Please, log in to view your available plans"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:90
+msgid "Plus"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:172
+msgid "Popular"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:138
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:171
+msgid "Popular items"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:137
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:170
+msgid "Popular Tab Label"
+msgstr ""
+
+#: templates/pro/widgets/dealers-list.php:29
+msgid "Popularity"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:70
+msgid "Position"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/restricted-popup.php:40
+msgid "Posts Available"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:43
+msgid "Posts Grid"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchResults.php:89
+msgid "Posts Per Page on Grid View"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchResults.php:81
+msgid "Posts Per Page on List View"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:444
+msgid "Premium Listing Credit"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:224
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:80
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:106
+msgid "Previous/Next Buttons"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:126 inc/Pro/Widgets/HeroSlider.php:434
+#: inc/Pro/Widgets/HeroSlider.php:895 inc/Pro/Widgets/PricingPlan.php:264
+#: inc/Pro/Widgets/PricingPlan.php:1013 inc/Pro/Widgets/HeroBanner.php:113
+#: inc/Pro/Widgets/HeroBanner.php:363
+#: templates/pro/widgets/listings-compare.php:229
+#: inc/Pro/Widgets/SingleListing/Price.php:34
+#: templates/pro/widgets/add-listing/parts/item_price_templates/price.php:3
+msgid "Price"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:170
+msgid "Price As Single Block"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:391
+msgid "Price Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:379 inc/Pro/Widgets/HeroSlider.php:840
+#: inc/Pro/Widgets/HeroBanner.php:260
+msgid "Price Block Margin"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:401
+msgid "Price Box Padding"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/Price.php:35
+msgid "Price Classified"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:472 inc/Pro/Widgets/HeroSlider.php:933
+#: inc/Pro/Widgets/PricingPlan.php:1289 inc/Pro/Widgets/HeroBanner.php:411
+msgid "Price Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:198
+msgid "Price Separator"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1232
+msgid "Price Separator Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:207
+msgid "Price Separator Height"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:1018
+msgid "Price Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:63
+msgid "Pricing Plan"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:82
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:170
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:81
+msgid "Print"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:84
+msgid "Print Button"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:207
+msgid "Print page"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/registered.php:26
+#: templates/pro/widgets/add-listing/parts/user_info.php:104
+msgid "Private Seller"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:77
+msgid "Published Date"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchResults.php:97
+msgid "Quantity of Listing Per Row on Grid View"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:228
+msgid "Range Slider Control Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:157
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:190
+msgid "Recent items"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:156
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:189
+msgid "Recent Tab Label"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:85 inc/Pro/Widgets/HeroSlider.php:1259
+#: inc/Pro/Widgets/HeroBanner.php:86
+msgid "Rectangle content"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:334
+#: inc/Pro/Widgets/ListingsGrid.php:214
+msgid "Redirect Link Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:324
+#: inc/Pro/Widgets/ListingsGrid.php:204
+msgid "Redirect Link Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:130 inc/Pro/Widgets/ListingsGrid.php:85
+msgid "Redirect Link to Search Results"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/classified/listing-data.php:19
+#: templates/pro/widgets/single-listing/classified/listing-data.php:28
+#: templates/pro/widgets/add-listing/parts/additional_fields.php:30
+msgid "Registered"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:69
+msgid "Registered Date"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/restricted-popup.php:62
+msgid "Registration"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:428
+msgid "Regular Price Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchResults.php:98
+msgid "Reload the page to apply the settings."
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:54
+#: templates/pro/widgets/add-listing/parts/check_user.php:108
+msgid "Remember me"
+msgstr ""
+
+#: templates/pro/widgets/listings-compare.php:160
+msgid "Remove from compare"
+msgstr ""
+
+#: templates/pro/widgets/listings-compare.php:124
+#: templates/pro/widgets/listings-compare.php:221
+#: templates/pro/widgets/single-listing/actions.php:139
+msgid "Remove from list"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalCheckoutForm.php:27
+msgid "Rental Checkout Form"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalCoupon.php:26
+msgid "Rental Coupon"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalForm.php:53
+msgid "Rental Form"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalOfficesMap.php:40
+msgid "Rental Offices Map"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalProductGrid.php:28
+msgid "Rental Product Grid"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalReservationInfo.php:26
+msgid "Rental Reservation Info"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalReservationSteps.php:26
+msgid "Rental Reservation Steps"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalVehicleAddons.php:26
+msgid "Rental Vehicle Addons"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:368
+msgid "Required fields: Email, Phone, Make and Model"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:200
+msgid "Reset All"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:180
+#: inc/Pro/Widgets/InventorySearchFilter.php:605
+#: inc/Pro/Widgets/InventorySearchFilter.php:2256
+msgid "Reset Button"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:815
+#: inc/Pro/Widgets/CarListingTabs.php:886
+msgid "Reset Button Background"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:833
+#: inc/Pro/Widgets/CarListingTabs.php:904
+msgid "Reset Button Border"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:825
+#: inc/Pro/Widgets/CarListingTabs.php:896
+msgid "Reset Button Box Shadow"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:771
+msgid "Reset Button Color"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:799
+msgid "Reset Button Padding"
+msgstr ""
+
+#: templates/pro/widgets/car-listing-tabs.php:343
+msgid "Reset search fields"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:2122
+msgid "Result buttons"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:80
+msgid "Return"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:106
+msgid "Return Date"
+msgstr ""
+
+#: templates/widgets/rental/rental-form.php:67
+msgid "Return to the same location"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:254
+#: inc/Pro/Widgets/ListingsCarousel.php:252
+#: inc/Pro/Widgets/ImageCategories.php:407
+#: inc/Pro/Widgets/ImageCarousel.php:169
+#: inc/Pro/Widgets/TestimonialsCarousel.php:199
+msgid "Reverse Direction"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:145
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:309
+msgid "Review Amount Color"
+msgstr ""
+
+#: templates/pro/widgets/dealers-list.php:26
+msgid "Reviews"
+msgstr ""
+
+#: inc/Widgets/ColoredSeparator.php:57 inc/Pro/Widgets/ListingsCarousel.php:507
+#: inc/Pro/Widgets/HeroSlider.php:110 inc/Pro/Widgets/PricingPlan.php:115
+#: inc/Pro/Widgets/PricingPlan.php:251 inc/Pro/Widgets/HeroBanner.php:98
+#: inc/Widgets/Rental/RentalForm.php:80
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:316
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:311
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:35
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:81
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:127
+#: inc/Widgets/Controls/StyleControls/AlignControl.php:173
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:268
+msgid "Right"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:142
+msgid "Right bottom"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:185
+msgid "Right Middle"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:1019
+msgid "Right Part"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:140
+msgid "Right top"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:84 inc/Pro/Widgets/HeroSlider.php:776
+#: inc/Pro/Widgets/HeroBanner.php:85
+msgid "Rounded content"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Features.php:77
+msgid "Rows"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:195
+msgid "Sale items"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_price_templates/sale_price.php:3
+msgid "Sale Price"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:194
+msgid "Sale Tab Label"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:179
+msgid "Sales Hours Content"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:156
+msgid "Sales Hours Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:169
+msgid "Sales Hours Title"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:139
+msgid "Sales Phone Content"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:116
+msgid "Sales Phone Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:129
+msgid "Sales Phone Title"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:117
+msgid "Schedule Test Drive"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:220
+#: inc/Pro/Widgets/CarListingTabs.php:229
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:122
+#: templates/pro/widgets/car-listing-tabs.php:339
+msgid "Search"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1260
+msgid "Search Button"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:697
+#: inc/Pro/Widgets/CarListingTabs.php:750
+msgid "Search Button Background"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:647
+#: inc/Pro/Widgets/CarListingTabs.php:735
+msgid "Search Button Border"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:662
+#: inc/Pro/Widgets/CarListingTabs.php:848
+msgid "Search Button Border Radius"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:707
+#: inc/Pro/Widgets/CarListingTabs.php:760
+msgid "Search Button Box Shadow"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:120
+msgid "Search button label"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:681
+msgid "Search Button Padding"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:380
+msgid "Search button postfix"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:618
+msgid "Search Button Settings"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:636
+#: inc/Pro/Widgets/CarListingTabs.php:724
+msgid "Search Button Text"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:62
+msgid "Search Filter"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1447
+msgid "Search Filter Header"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1454
+msgid "Search Heading Color"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:606
+msgid "Search Icon Color"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:587
+msgid "Search Icon Margin"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:562
+msgid "Search Icon Size"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:228
+msgid "Search Label"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:551
+msgid "Search Label Color"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:151
+msgid "Search Options"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsMap.php:83
+msgid "Search Radius"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchResults.php:55
+msgid "Search Result"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/search-results.php:26
+msgid "Search results"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:58
+msgid "Search results carousel"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:157
+#: inc/Pro/Widgets/ListingsGrid.php:111
+msgid "Search Results Link"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:147
+#: inc/Pro/Widgets/ListingsGrid.php:101
+msgid "Search Results Link Label"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:215
+#: inc/Pro/Widgets/CarListingTabs.php:546
+msgid "Search Tab"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:208
+msgid "Search Tabs"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:863
+msgid "Secondary"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1666
+msgid "Secondary Block Settings"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:100
+#: templates/pro/widgets/add-listing/parts/item_details.php:135
+#: templates/pro/widgets/add-listing/parts/item_details.php:141
+#: templates/pro/widgets/add-listing/parts/item_details.php:237
+msgid "Select"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:201
+#, php-format
+msgid "Select %s"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:153
+msgid "Select affix"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_seller_note.php:32
+msgid "Select all the phrases that apply to your vehicle."
+msgstr ""
+
+#: inc/Pro/Widgets/DealersList.php:114 inc/Widgets/MegaMenu/TopMakesTabs.php:59
+#: inc/Widgets/MegaMenu/TopCategories.php:56
+msgid "Select Categories"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:115
+msgid "Select Category"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:263
+msgid "Select Filter Options"
+msgstr ""
+
+#: templates/pro/widgets/inventory-search-filter.php:165
+msgid "Select listing status"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:122
+msgid "Select Parameter"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_plans.php:37
+msgid "Select Plan"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:146
+msgid "Select prefix"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:88
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:105
+msgid "Select Taxonomies, which will be in this tab as filter"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_features.php:13
+#: templates/pro/widgets/add-listing/parts/item_grouped_features.php:12
+msgid "Select Your Listing Features"
+msgstr ""
+
+#: inc/Pro/Widgets/SellYourCar.php:31
+msgid "Sell Your Car"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingSellersNotes.php:32
+msgid "Seller's notes"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:79
+msgid "Send password"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:113
+msgid "Separator"
+msgstr ""
+
+#: inc/Widgets/ColoredSeparator.php:40
+msgid "Separator Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:785 inc/Pro/Widgets/PricingPlan.php:1246
+msgid "Separator Hover"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:802 inc/Pro/Widgets/PricingPlan.php:1263
+msgid "Separator Narrow Effect"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:813 inc/Pro/Widgets/PricingPlan.php:1274
+msgid "Separator Title Color Hover"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:70
+msgid "service"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySortBy.php:60
+msgid ""
+"Set custom options for sorting listings in Motors Plugin Settings > Search "
+"Filters > Filter by Listing Categories."
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:189
+#: inc/Pro/Widgets/ImageCarousel.php:100
+#: inc/Pro/Widgets/TestimonialsCarousel.php:143
+msgid "Set numbers of slides to define and enable group sliding"
+msgstr ""
+
+#: inc/Widgets/Rental/RentalForm.php:91
+msgid "Set working hours"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_price.php:40
+msgid "Set Your Asking Price"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:98
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:186
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:97
+msgid "Share"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:183
+#: templates/pro/widgets/single-listing/actions.php:186
+msgid "Share this"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:128
+msgid "Sharing"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:110
+msgid "Show"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:119
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:119
+msgid "Show All"
+msgstr ""
+
+#: inc/Helpers/RegisterActions.php:393
+#: templates/pro/widgets/car-listing-tabs.php:211
+msgid "Show all"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:268
+msgid "Show Car Reviews Tab"
+msgstr ""
+
+#: templates/pro/widgets/inventory-search-filter.php:216
+msgid "Show cars"
+msgstr ""
+
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:139
+msgid "Show Category Listings amount"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:148
+msgid "Show Found Cars block"
+msgstr ""
+
+#: templates/pro/widgets/dealers-list.php:173
+msgid "Show more"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/registered.php:33
+#: templates/pro/widgets/add-listing/parts/user_info.php:77
+#: templates/pro/widgets/add-listing/parts/user_info.php:150
+msgid "Show my Public Profile"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:84
+msgid "Show Number"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1085
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1177
+msgid "Show Number Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:83
+msgid "Show Number Label"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1273
+msgid "Show Number Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:159
+msgid "Show on hover"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:233
+msgid "Show overlay"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/Price.php:59
+msgid "Show price labels"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/Price.php:51
+msgid "Show Regural price"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:2141
+msgid "Show Results Button"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Similar.php:75
+#: inc/Pro/Widgets/SingleListing/Similar.php:101
+msgid "Show Similar By"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:85
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:69
+msgid "Show Sold label"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingData.php:52
+msgid "Show Table"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:356
+msgid "Show Value My Car Tab"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:106
+msgid "Show VIN"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:167
+msgid "Show zoom icon"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:18
+#: templates/pro/widgets/add-listing/parts/check_user.php:86
+msgid "Sign In"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:190
+msgid "Sign In Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:178
+msgid "Sign In Text Color"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:98
+#: templates/pro/widgets/add-listing/parts/registration.php:9
+msgid "Sign Up"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:212
+msgid "Sign Up Background Color"
+msgstr ""
+
+#: templates/pro/widgets/login_register.php:237
+#: templates/pro/widgets/login_register.php:241
+#: templates/pro/widgets/add-listing/parts/registration.php:152
+#: templates/pro/widgets/add-listing/parts/registration.php:154
+msgid "Sign up now!"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:200
+msgid "Sign Up Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Similar.php:56
+msgid "Similar listing"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Similar.php:42
+msgid "Similar Listings"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:227
+#: inc/Pro/Widgets/ListingsCarousel.php:231
+#: inc/Pro/Widgets/ImageCategories.php:380
+#: inc/Pro/Widgets/ImageCarousel.php:148 inc/Pro/Widgets/HeroSlider.php:259
+#: inc/Pro/Widgets/TestimonialsCarousel.php:178
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:107
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:141
+msgid "Slide Duration"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:79
+msgid "Slide Style"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:92
+msgid "Slider"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:288 inc/Pro/Widgets/HeroBanner.php:819
+msgid "Slider Height"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:214
+msgid "Slides"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:69
+msgid "Slides Count per view"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:185
+#: inc/Pro/Widgets/ImageCategories.php:300 inc/Pro/Widgets/ImageCarousel.php:96
+#: inc/Pro/Widgets/TestimonialsCarousel.php:139
+msgid "Slides Per Transition"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:224
+msgid "Social Login Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:235
+msgid "Social Text Color"
+msgstr ""
+
+#: templates/pro/widgets/inventory-search-filter.php:173
+#: templates/pro/widgets/single-listing/gallery-carousel.php:194
+#: templates/pro/widgets/single-listing/gallery.php:269
+#: templates/pro/widgets/single-listing/gallery-mosaic.php:88
+msgid "Sold"
+msgstr ""
+
+#. %d: images limit
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:51
+msgid "Sorry, you can upload only %d images per add"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySortBy.php:37
+msgid "Sort By"
+msgstr ""
+
+#: templates/pro/widgets/dealers-list.php:139
+#: templates/pro/widgets/inventory-sort-by.php:2
+msgid "Sort by:"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/gallery.php:41
+msgid "Special"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:216
+#: inc/Pro/Widgets/ImageCategories.php:369
+#: inc/Pro/Widgets/ImageCarousel.php:141 inc/Pro/Widgets/HeroSlider.php:244
+#: inc/Pro/Widgets/TestimonialsCarousel.php:171
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:92
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:126
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:84
+msgid "Speed of slide animation in milliseconds"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:65
+msgid "Starting Number"
+msgstr ""
+
+#: templates/pro/widgets/posts-grid/posts-grid-loop.php:63
+msgid "Sticky"
+msgstr ""
+
+#: templates/pro/widgets/posts-grid/posts-grid-loop.php:19
+#: templates/pro/widgets/posts-grid/posts-grid-loop.php:56
+msgid "Sticky Post"
+msgstr ""
+
+#: inc/Pro/Widgets/PostsGrid.php:79
+msgid "Sticky posts"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:1398
+msgid "Sticky Search"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:91
+msgid "Stock"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:63
+msgid "stock"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/classified/listing-data.php:58
+#: templates/pro/widgets/single-listing/classified/listing-data.php:67
+msgid "Stock id"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:62
+msgid "Stock Number"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:97
+msgid "Stretch Carousel"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:115 inc/Widgets/ColoredSeparator.php:35
+#: inc/Pro/Widgets/PostsGrid.php:67 inc/Pro/Widgets/SellYourCar.php:39
+#: inc/Pro/Widgets/ArrowBanner.php:125 inc/Pro/Widgets/ListingsCompare.php:161
+#: inc/Pro/Widgets/LoanCalculator.php:173 inc/Pro/Widgets/HeroBanner.php:196
+#: inc/Pro/Widgets/SingleListing/CarMPG.php:58
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:75
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:87
+#: inc/Pro/Widgets/SingleListing/Similar.php:115
+#: inc/Pro/Widgets/SingleListing/Actions.php:64
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:105
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:219
+#: inc/Pro/Widgets/SingleListing/ListingData.php:83
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:130
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:97
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:70
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:91
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:97
+msgid "Style"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:121
+#: inc/Pro/Widgets/ListingsGrid.php:137
+msgid "Style 1"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:122
+#: inc/Pro/Widgets/ListingsGrid.php:138
+msgid "Style 2"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGrid.php:139
+msgid "Style 3"
+msgstr ""
+
+#. Author of the plugin
+msgid "StylemixThemes"
+msgstr ""
+
+#: inc/Widgets/FlipBox.php:89 inc/Widgets/ContactFormSeven.php:119
+#: inc/Pro/Widgets/InventorySearchResults.php:125
+#: inc/Pro/Widgets/ContactTabs.php:264 inc/Pro/Widgets/ListingsList.php:114
+#: inc/Pro/Widgets/ImageCarousel.php:191 inc/Pro/Widgets/ListingsGrid.php:154
+#: inc/Pro/Widgets/TestimonialsCarousel.php:568
+msgid "Styles"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/user_info.php:52
+#: templates/pro/widgets/add-listing/parts/user_info.php:125
+msgid "Submit listing"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:110 inc/Pro/Widgets/PricingPlan.php:93
+msgid "Subtitle"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:725 inc/Pro/Widgets/PricingPlan.php:756
+msgid "Subtitle Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:224 inc/Pro/Widgets/PricingPlan.php:562
+msgid "Subtitle Typography"
+msgstr ""
+
+#: templates/widgets/contact-form-seven.php:11
+#: templates/widgets/accordion.php:18
+#: templates/pro/widgets/listings-grid.php:74
+#: templates/pro/widgets/listings-carousel.php:76
+#: templates/pro/widgets/testimonials-carousel.php:81
+#: templates/pro/widgets/testimonials-carousel.php:122
+#: templates/pro/widgets/testimonials-carousel.php:159
+#: templates/pro/widgets/single-listing/contact-info.php:17
+msgid "SVG icon"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:492
+#: inc/Pro/Widgets/ListingSearchTabs.php:521
+#: inc/Pro/Widgets/ListingsGridTabs.php:342
+#: inc/Pro/Widgets/ListingsGridTabs.php:371
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:354
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:383
+msgid "Tab Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:444
+#: inc/Pro/Widgets/ListingsGridTabs.php:258
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:291
+msgid "Tab Border"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:411
+msgid "Tab Heading Text Style"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:246
+#: inc/Pro/Widgets/CarListingTabs.php:112
+msgid "Tab Prefix"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:254
+#: inc/Pro/Widgets/CarListingTabs.php:120
+msgid "Tab Suffix"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:502
+#: inc/Pro/Widgets/ListingSearchTabs.php:531
+#: inc/Pro/Widgets/ListingsGridTabs.php:332
+#: inc/Pro/Widgets/ListingsGridTabs.php:361
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:344
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:373
+msgid "Tab Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:59
+msgid "Tab Title"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:469
+#: inc/Pro/Widgets/ListingsGridTabs.php:228
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:261
+msgid "Tab Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:404
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:127
+msgid "Tabs"
+msgstr ""
+
+#: inc/Pro/Widgets/ContactTabs.php:298
+msgid "Tabs Background Color"
+msgstr ""
+
+#: inc/Widgets/TeamMember.php:31
+msgid "Team Member"
+msgstr ""
+
+#: templates/widgets/team-member.php:37
+msgid "Team member photo"
+msgstr ""
+
+#: inc/Pro/Widgets/LoginRegister.php:79
+msgid "Terms Page"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Gallery.php:116
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:204
+#: inc/Pro/Widgets/SingleListing/GalleryMosaic.php:115
+msgid "Test Drive"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:114
+msgid "Test Drive Schedule"
+msgstr ""
+
+#: templates/pro/widgets/testimonials-carousel.php:60
+#: templates/pro/widgets/testimonials-carousel.php:140
+msgid "Testimonial photo"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:320
+#: inc/Pro/Widgets/TestimonialsCarousel.php:430
+#: inc/Pro/Widgets/TestimonialsCarousel.php:521
+msgid "Testimonials"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:63
+msgid "Testimonials Carousel"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:528
+msgid "Text"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:150
+#: inc/Pro/Widgets/InventorySearchFilter.php:838
+#: inc/Pro/Widgets/PricingPlan.php:161
+msgid "Text Alignment"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:338
+#: inc/Pro/Widgets/InventorySearchFilter.php:451
+#: inc/Pro/Widgets/InventorySearchFilter.php:674
+#: inc/Pro/Widgets/InventorySearchFilter.php:745
+#: inc/Pro/Widgets/InventorySearchFilter.php:1126
+#: inc/Pro/Widgets/InventorySearchFilter.php:1196
+#: inc/Pro/Widgets/InventorySearchFilter.php:1290
+#: inc/Pro/Widgets/InventorySearchFilter.php:1540
+#: inc/Pro/Widgets/InventorySearchFilter.php:1636
+#: inc/Pro/Widgets/InventorySearchFilter.php:1865
+#: inc/Pro/Widgets/InventorySearchFilter.php:1939
+#: inc/Pro/Widgets/InventorySearchFilter.php:2055
+#: inc/Pro/Widgets/InventorySearchFilter.php:2229
+#: inc/Pro/Widgets/InventorySearchFilter.php:2467
+#: inc/Pro/Widgets/InventorySearchFilter.php:2532
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:110
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:168
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:124
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:200
+#: inc/Pro/Widgets/SingleListing/Features.php:190
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:141
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:228
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:134
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:210
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:129
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:105
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:163
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:359
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:440
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:710
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:791
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1483
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1563
+msgid "Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:182
+#: inc/Pro/Widgets/SingleListing/Actions.php:235
+#: inc/Pro/Widgets/SingleListing/Actions.php:290
+msgid "Text color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Features.php:157
+#: inc/Pro/Widgets/SingleListing/ListingMap.php:160
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:1622
+msgid "Text Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Features.php:110
+msgid ""
+"The features shown are only for customization purposes. Actual listing "
+"features can be added when creating a listing."
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Price.php:43
+#: inc/Pro/Widgets/SingleListing/Classified/Price.php:44
+msgid ""
+"The listing price value can be edited in<br />the Listing Manager > Prices "
+"section<br />individually for each single listing."
+msgstr ""
+
+#: inc/Helpers/Helper.php:69
+msgid "Theme Default"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/Price.php:52
+msgid ""
+"This setting works when the listing includes a discounted price. It will be "
+"shown with a strikethrough."
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:255
+#: inc/Pro/Widgets/CarListingTabs.php:121
+msgid "This will appear after category name"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:199
+msgid "This will appear after found cars count"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:247
+#: inc/Pro/Widgets/CarListingTabs.php:113
+msgid "This will appear before category name"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:189
+msgid "This will appear before found cars count"
+msgstr ""
+
+#: inc/Widgets/IconCounter.php:105
+msgid "Thousand Separator"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:71 inc/Widgets/FlipBox.php:57
+#: inc/Widgets/ContactFormSeven.php:72 inc/Pro/Widgets/Info.php:65
+#: inc/Pro/Widgets/Info.php:101
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:111
+#: inc/Pro/Widgets/ListingsCarousel.php:75 inc/Pro/Widgets/ArrowBanner.php:102
+#: inc/Pro/Widgets/InventorySearchFilter.php:150
+#: inc/Pro/Widgets/ListingsCompare.php:84
+#: inc/Pro/Widgets/ListingsCompare.php:128
+#: inc/Pro/Widgets/LoanCalculator.php:105
+#: inc/Pro/Widgets/ImageCategories.php:242
+#: inc/Pro/Widgets/ListingsGridTabs.php:67 inc/Pro/Widgets/ListingsGrid.php:56
+#: inc/Pro/Widgets/HeroSlider.php:118 inc/Pro/Widgets/HeroSlider.php:320
+#: inc/Pro/Widgets/HeroSlider.php:781 inc/Pro/Widgets/HeroSlider.php:1264
+#: inc/Pro/Widgets/PricingPlan.php:372 inc/Pro/Widgets/HeroBanner.php:106
+#: inc/Pro/Widgets/HeroBanner.php:201
+#: inc/Pro/Widgets/TestimonialsCarousel.php:269
+#: inc/Pro/Widgets/TestimonialsCarousel.php:379
+#: inc/Widgets/MultiListing/MultiListingSearchTabs.php:71
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:67
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:78
+#: inc/Widgets/MegaMenu/TopVehicles.php:49
+#: inc/Widgets/MegaMenu/TopCategories.php:49
+#: inc/Pro/Widgets/SingleListing/Similar.php:55
+#: inc/Pro/Widgets/SingleListing/Title.php:35
+#: inc/Pro/Widgets/SingleListing/DealerPhoneNumber.php:70
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:69
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:129
+#: templates/pro/widgets/add-listing/parts/title.php:18
+msgid "Title"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:504
+msgid "Title Block"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:42
+msgid "Title Classified"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:166 inc/Widgets/ContactFormSeven.php:180
+#: inc/Pro/Widgets/PostsGrid.php:152 inc/Pro/Widgets/PostsGrid.php:182
+#: inc/Pro/Widgets/Info.php:226 inc/Pro/Widgets/ListingsCarousel.php:304
+#: inc/Pro/Widgets/ListingsCarousel.php:349
+#: inc/Pro/Widgets/InventorySearchFilter.php:578
+#: inc/Pro/Widgets/ContactTabs.php:385 inc/Pro/Widgets/ListingsGridTabs.php:302
+#: inc/Pro/Widgets/ListingsGrid.php:184 inc/Pro/Widgets/HeroSlider.php:357
+#: inc/Pro/Widgets/HeroSlider.php:818 inc/Pro/Widgets/HeroSlider.php:1301
+#: inc/Pro/Widgets/PricingPlan.php:715 inc/Pro/Widgets/PricingPlan.php:745
+#: inc/Pro/Widgets/HeroBanner.php:238
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:250
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:141
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:222
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:129
+msgid "Title Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:377
+msgid "Title color"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:53 inc/Widgets/ContactFormSeven.php:79
+#: inc/Pro/Widgets/TestimonialsCarousel.php:242
+msgid "Title Heading"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:138
+msgid "Title Icon"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:359
+msgid "Title Label Color"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:314
+#: inc/Pro/Widgets/ListingsCompare.php:201 inc/Pro/Widgets/ListingsGrid.php:194
+msgid "Title Line Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:126
+msgid "Title Separator"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:771
+msgid "Title Separator Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:134
+msgid "Title Separator Height"
+msgstr ""
+
+#: inc/Pro/Widgets/Info.php:72 inc/Pro/Widgets/SingleListing/ContactInfo.php:89
+msgid "Title Tag"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:691
+msgid "Title Text Color"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:192 inc/Widgets/ContactFormSeven.php:157
+#: inc/Pro/Widgets/ContactTabs.php:419
+#: inc/Pro/Widgets/TestimonialsCarousel.php:807
+msgid "Title Text Style"
+msgstr ""
+
+#: inc/Pro/Widgets/HeroSlider.php:368 inc/Pro/Widgets/HeroSlider.php:829
+#: inc/Pro/Widgets/HeroSlider.php:1312 inc/Pro/Widgets/HeroBanner.php:249
+msgid "Title Two First Words Color"
+msgstr ""
+
+#: inc/Widgets/FlipBox.php:94 inc/Widgets/IconBox.php:169
+#: inc/Pro/Widgets/Info.php:133 inc/Pro/Widgets/Info.php:196
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:271
+#: inc/Pro/Widgets/ArrowBanner.php:184 inc/Pro/Widgets/ListingsCompare.php:166
+#: inc/Pro/Widgets/LoanCalculator.php:203
+#: inc/Pro/Widgets/ImageCategories.php:450
+#: inc/Pro/Widgets/ListingsGridTabs.php:215 inc/Pro/Widgets/PricingPlan.php:511
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:237
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:108
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:192
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:163
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:342
+#: inc/Pro/Widgets/SingleListing/Classified/Title.php:96
+msgid "Title Typography"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/registered.php:38
+#: templates/pro/widgets/add-listing/parts/user_info.php:82
+#: templates/pro/widgets/add-listing/parts/user_info.php:154
+msgid "to choose a different account"
+msgstr ""
+
+#: inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:32
+#: inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:72
+msgid "Top"
+msgstr ""
+
+#: inc/Pro/Widgets/InventorySearchFilter.php:876
+#: inc/Pro/Widgets/InventorySearchFilter.php:1684
+msgid "Top Border Color"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:597
+msgid "Top border color"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:573
+msgid "Top border size"
+msgstr ""
+
+#: inc/Widgets/MegaMenu/TopCategories.php:35
+msgid "Top Categories"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:182
+msgid "Top Left"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/SearchResults.php:139
+msgid "Top Line Color"
+msgstr ""
+
+#: inc/Widgets/MegaMenu/TopMakesTabs.php:33
+msgid "Top Makes Tabs"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:326
+msgid "Top Part Background Color"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:183
+msgid "Top Right"
+msgstr ""
+
+#: inc/Widgets/MegaMenu/TopVehicles.php:35
+msgid "Top Vehicles"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:100
+#: templates/pro/widgets/calculator-inline.php:108
+#: templates/pro/widgets/calculator-horizontal.php:100
+msgid "Total Amount to Pay"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:96
+#: templates/pro/widgets/calculator-inline.php:105
+#: templates/pro/widgets/calculator-horizontal.php:97
+msgid "Total Interest Payment"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:50
+msgid "Trade In Button"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:64
+msgid "Trade In Form"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:219
+msgid "Transition Speed"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:75
+msgid "Two Column"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingData.php:95
+msgid "Two Columns"
+msgstr ""
+
+#: inc/Pro/Widgets/CarListingTabs.php:103
+msgid ""
+"Type slug of the category (don't delete anything from autocompleted "
+"suggestions)"
+msgstr ""
+
+#: inc/Widgets/Accordion.php:187 inc/Pro/Widgets/ContactTabs.php:406
+#: inc/Pro/Widgets/TestimonialsCarousel.php:802
+#: inc/Pro/Widgets/SingleListing/OfferPriceButton.php:207
+#: inc/Pro/Widgets/SingleListing/DealerEmail.php:255
+#: inc/Pro/Widgets/SingleListing/Title.php:64
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:265
+#: inc/Pro/Widgets/SingleListing/TradeInButton.php:202
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:512
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:863
+msgid "Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Actions.php:265
+msgid "Unclickable items"
+msgstr ""
+
+#: inc/Pro/Widgets/PricingPlan.php:323
+msgid "Under Price"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/user_info.php:50
+#: templates/pro/widgets/add-listing/parts/user_info.php:123
+msgid "Update Listing"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/restricted-popup.php:49
+msgid "Upgrade Plan"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:65
+msgid "Upload photo"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:188
+msgid "Use Advanced Search Mode"
+msgstr ""
+
+#: inc/Helpers/Helper.php:652
+msgid "Use Custom Link"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:48
+msgid "User Data Advanced"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:32
+msgid "User Data Simple"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:49
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:213
+msgid "User Name Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:60
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:224
+msgid "User Name Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:96
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:260
+msgid "User Role Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataSimple.php:108
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:272
+msgid "User Role Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:712
+msgid "Validation Issues Text Color"
+msgstr ""
+
+#: inc/Pro/Widgets/Info.php:110
+#: inc/Pro/Widgets/SingleListing/ContactInfo.php:139
+msgid "Value"
+msgstr ""
+
+#: inc/Pro/Widgets/Info.php:267
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:263
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:250
+msgid "Value Color"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:258
+msgid "Value color"
+msgstr ""
+
+#: templates/pro/widgets/listings-search-tabs.php:283
+msgid "Value my Car"
+msgstr ""
+
+#: templates/pro/widgets/listings-search-tabs.php:111
+msgid "Value my car"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingSearchTabs.php:351
+msgid "Value My Car Tab"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:261
+msgid "Value text alignment"
+msgstr ""
+
+#: inc/Pro/Widgets/Info.php:237
+#: inc/Pro/Widgets/SingleListing/ListingSpecifications.php:233
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:210
+msgid "Value Typography"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/AttributeBoxes.php:268
+msgid "Value typography"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:111
+msgid "Vehicle Available"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/additional_fields.php:67
+msgid "Vehicle history"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/additional_fields.php:58
+msgid "Vehicle History Report"
+msgstr ""
+
+#: inc/Pro/Widgets/TestimonialsCarousel.php:307
+#: inc/Pro/Widgets/TestimonialsCarousel.php:417
+#: inc/Pro/Widgets/TestimonialsCarousel.php:508
+msgid "Vehicle Icon"
+msgstr ""
+
+#: templates/pro/widgets/calculator-vertical.php:46
+#: templates/pro/widgets/calculator-inline.php:53
+#: templates/pro/widgets/calculator-horizontal.php:51
+msgid "Vehicle price"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:117
+#: inc/Pro/Widgets/SingleListing/Features.php:62
+msgid "Vertical"
+msgstr ""
+
+#: inc/Pro/Widgets/ArrowBanner.php:85
+msgid "Vertical Align"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/gallery-carousel.php:205
+#: templates/pro/widgets/single-listing/gallery.php:105
+#: templates/pro/widgets/single-listing/gallery-mosaic.php:99
+#: templates/pro/widgets/posts-grid/posts-grid-loop.php:51
+msgid "Video"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/item_videos.php:22
+msgid "Video link"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/gallery.php:173
+#: templates/pro/widgets/single-listing/gallery.php:253
+#: templates/pro/widgets/single-listing/gallery.php:294
+#: templates/pro/widgets/single-listing/gallery.php:329
+msgid "Video preview"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:149
+#: inc/Pro/Widgets/ListingsGrid.php:103
+#: templates/pro/widgets/listings-grid.php:35
+#: templates/pro/widgets/listings-carousel.php:35
+msgid "View all"
+msgstr ""
+
+#: templates/pro/widgets/listings-grid.php:121
+#: templates/pro/widgets/listings-carousel.php:123
+msgid "View full information about"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCarousel.php:118
+#: inc/Pro/Widgets/ListingsGrid.php:134
+#: inc/Pro/Widgets/TestimonialsCarousel.php:76
+msgid "View Style"
+msgstr ""
+
+#: inc/Pro/Widgets/InventoryViewType.php:27
+#: inc/Pro/Widgets/LoanCalculator.php:114
+#: inc/Pro/Widgets/SingleListing/Features.php:59
+msgid "View Type"
+msgstr ""
+
+#: inc/Helpers/Helper.php:135
+#: templates/pro/widgets/single-listing/listing-data.php:118
+#: templates/pro/widgets/add-listing/parts/additional_fields.php:47
+msgid "VIN"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/ListingData.php:60
+#: inc/Pro/Widgets/SingleListing/Classified/ListingData.php:55
+msgid "VIN Number"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/actions.php:102
+msgid "VIN report"
+msgstr ""
+
+#: templates/pro/widgets/single-listing/classified/listing-data.php:78
+#: templates/pro/widgets/single-listing/classified/listing-data.php:88
+msgid "VIN:"
+msgstr ""
+
+#: inc/Pro/Widgets/ImageCategories.php:139
+msgid "Visible Items"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/WhatsApp.php:55
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:133
+#: inc/Pro/Widgets/SingleListing/Classified/UserDataAdvanced.php:333
+msgid "WhatsApp"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsCategoriesMasonry.php:247
+#: inc/Pro/Widgets/ListingsCarousel.php:245
+#: inc/Pro/Widgets/ImageCategories.php:400
+#: inc/Pro/Widgets/ImageCarousel.php:162 inc/Pro/Widgets/HeroSlider.php:277
+#: inc/Pro/Widgets/TestimonialsCarousel.php:192
+#: inc/Pro/Widgets/SingleListing/GalleryCarouselMini.php:125
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:159
+msgid ""
+"When enabled autoplay will be paused on mouse enter over carousel container"
+msgstr ""
+
+#: inc/Widgets/ContactFormSeven.php:111
+msgid "Wide"
+msgstr ""
+
+#: inc/Pro/Widgets/LoanCalculator.php:164
+msgid "Wide version"
+msgstr ""
+
+#: inc/Pro/Widgets/SingleListing/GalleryCarousel.php:98
+msgid "Will take effect when listing has more than 2 medias to display"
+msgstr ""
+
+#: inc/Helpers/Helper.php:133
+msgid "Year"
+msgstr ""
+
+#: inc/Pro/Widgets/ListingsGridTabs.php:110
+#: inc/Pro/Widgets/ListingsGridTabs.php:128
+#: inc/Pro/Widgets/ListingsGridTabs.php:147
+#: inc/Pro/Widgets/ListingsGridTabs.php:166
+#: inc/Pro/Widgets/ListingsGridTabs.php:185
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:161
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:180
+#: inc/Widgets/MultiListing/MultiListingsGridTabs.php:199
+msgid "Yes"
+msgstr ""
+
+#: templates/pro/widgets/add-listing/main.php:58
+msgid "You are not the owner of this car."
+msgstr ""
+
+#: templates/pro/widgets/add-listing/parts/restricted-popup.php:41
+msgid ""
+"You ended the limit of free classified ads. Please select one of the "
+"following"
+msgstr ""
+
+#: inc/Widgets/GoogleMap.php:91
+msgid "Zoom Using Mouse Wheel"
+msgstr ""

@@ -1,0 +1,54 @@
+.stm-listing-single-price-title .price.discounted-price {
+    text-align: right;
+    padding: 11px 13px 11px 2px;
+    min-height: 74px;
+}
+
+@media (max-width: 767px) {
+    .stm-listing-single-price-title .price.discounted-price {
+        font-size: 18px;
+        padding: 7px 9px 6px;
+        min-height: 55px;
+    }
+}
+
+.stm-listing-single-price-title .price.discounted-price:before {
+    left: -17px;
+    width: 40px;
+}
+
+.stm-listing-single-price-title .price.discounted-price .label-price {
+    font-size: 72%;
+    font-weight: 600;
+}
+
+@media (max-width: 767px) {
+    .stm-listing-single-price-title .price.discounted-price .label-price {
+        font-size: 12px;
+    }
+}
+
+.stm-listing-single-price-title .price.discounted-price .value {
+    display: inline-block;
+}
+
+.stm-listing-single-price-title .price.discounted-price .regular-price {
+    font-size: 69%;
+    font-weight: 600;
+    margin-right: 0.1em;
+    margin-bottom: 0.25em;
+}
+
+@media (max-width: 767px) {
+    .stm-listing-single-price-title .price.discounted-price .regular-price {
+        font-size: 78%;
+    }
+}
+
+.stm-listing-single-price-title .price.discounted-price .regular-price .label-price {
+    margin-right: 0.3em;
+}
+
+.stm-listing-single-price-title .price.discounted-price .regular-price .value {
+    text-decoration: line-through;
+}

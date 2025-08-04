@@ -1,0 +1,1172 @@
+# Copyright (C) 2025 Loïc Blascos
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Grid Builder - Map Facet 2.0.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-grid-builder-map-facet\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-01-27T10:19:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.5.0\n"
+"X-Domain: wpgb-map-facet\n"
+
+#. Plugin Name of the plugin
+msgid "WP Grid Builder - Map Facet"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+msgid "https://www.wpgridbuilder.com"
+msgstr ""
+
+#. Description of the plugin
+msgid "Add maps from Google Map, Mapbox or Leaflet to display markers and to filter."
+msgstr ""
+
+#. Author of the plugin
+msgid "Loïc Blascos"
+msgstr ""
+
+#: includes/class-async.php:136
+msgid "Sorry, an unknown error occurred."
+msgstr ""
+
+#: includes/class-block.php:71
+#: includes/class-block.php:100
+msgid "Geo Distance"
+msgstr ""
+
+#: includes/class-facets.php:92
+#: includes/class-sort.php:49
+#: includes/controls/geolocation.php:28
+#: includes/facets/class-geo.php:95
+msgid "Geolocation"
+msgstr ""
+
+#: includes/class-facets.php:104
+#: includes/controls/map.php:160
+#: includes/controls/styles.php:219
+msgid "Map"
+msgstr ""
+
+#: includes/class-facets.php:175
+msgid "Map Coordinates"
+msgstr ""
+
+#: includes/class-settings.php:56
+#: includes/class-settings.php:79
+#: includes/fields/coordinates.php:20
+#: includes/fields/post.php:19
+msgid "Coordinates"
+msgstr ""
+
+#: includes/class-settings.php:179
+#: includes/controls/map.php:443
+#: includes/facets/class-map.php:210
+#: includes/fields/behaviour.php:66
+#: includes/fields/behaviour.php:67
+msgid "Search as I move the map"
+msgstr ""
+
+#: includes/class-settings.php:203
+#: includes/facets/class-geo.php:205
+#: includes/fields/appearance.php:175
+msgid "Enter a location"
+msgstr ""
+
+#: includes/class-settings.php:206
+#: includes/facets/class-geo.php:207
+#: includes/fields/controls.php:154
+msgid "Locate Me"
+msgstr ""
+
+#: includes/class-settings.php:210
+#: includes/facets/class-geo.php:209
+#: includes/fields/controls.php:200
+msgid "Show results within"
+msgstr ""
+
+#: includes/class-sort.php:50
+msgid "Distance"
+msgstr ""
+
+#: includes/controls/block.php:49
+#: includes/fields/block.php:38
+msgid "Distance Text"
+msgstr ""
+
+#: includes/controls/block.php:54
+#: includes/fields/block.php:53
+msgid "Distance Unit"
+msgstr ""
+
+#: includes/controls/block.php:58
+#: includes/controls/geolocation.php:1260
+#: includes/fields/block.php:55
+#: includes/fields/controls.php:218
+msgid "Kilometer"
+msgstr ""
+
+#: includes/controls/block.php:62
+#: includes/controls/geolocation.php:1264
+#: includes/fields/block.php:56
+#: includes/fields/controls.php:219
+msgid "Mile"
+msgstr ""
+
+#: includes/controls/block.php:68
+#: includes/controls/map.php:946
+#: includes/fields/block.php:71
+msgid "Decimal Places"
+msgstr ""
+
+#: includes/controls/block.php:75
+#: includes/controls/map.php:951
+#: includes/fields/block.php:85
+msgid "Decimal Separator"
+msgstr ""
+
+#: includes/controls/block.php:79
+#: includes/controls/map.php:956
+#: includes/fields/block.php:99
+msgid "Thousands Separator"
+msgstr ""
+
+#: includes/controls/geolocation.php:32
+#: includes/fields/api.php:44
+msgid "Geocoding API"
+msgstr ""
+
+#: includes/controls/geolocation.php:46
+#: includes/controls/map.php:186
+#: includes/fields/api.php:95
+msgid "Access Token"
+msgstr ""
+
+#: includes/controls/geolocation.php:58
+#: includes/controls/map.php:198
+#: includes/fields/api.php:62
+msgid "API Key"
+msgstr ""
+
+#: includes/controls/geolocation.php:70
+#: includes/fields/api.php:160
+msgid "Restrict Search to"
+msgstr ""
+
+#: includes/controls/geolocation.php:73
+#: includes/fields/api.php:165
+msgid "All countries"
+msgstr ""
+
+#: includes/controls/geolocation.php:74
+#: includes/fields/api.php:166
+msgid "Google API is limited to 5 countries at maximum."
+msgstr ""
+
+#: includes/controls/geolocation.php:1080
+#: includes/controls/geolocation.php:1117
+#: includes/fields/api.php:430
+#: includes/fields/api.php:461
+msgid "Places to Search"
+msgstr ""
+
+#: includes/controls/geolocation.php:1083
+#: includes/controls/geolocation.php:1120
+#: includes/fields/api.php:435
+#: includes/fields/api.php:466
+msgid "Selected place types may appear as a top-level suggestions while searching."
+msgstr ""
+
+#: includes/controls/geolocation.php:1084
+#: includes/controls/geolocation.php:1121
+#: includes/fields/api.php:436
+#: includes/fields/api.php:467
+msgid "All types"
+msgstr ""
+
+#: includes/controls/geolocation.php:1088
+#: includes/fields/api.php:438
+msgid "Geocode"
+msgstr ""
+
+#: includes/controls/geolocation.php:1092
+#: includes/controls/geolocation.php:1153
+#: includes/fields/api.php:439
+#: includes/fields/api.php:476
+msgid "Address"
+msgstr ""
+
+#: includes/controls/geolocation.php:1096
+#: includes/fields/api.php:440
+msgid "Establishment"
+msgstr ""
+
+#: includes/controls/geolocation.php:1100
+#: includes/fields/api.php:441
+msgid "Regions"
+msgstr ""
+
+#: includes/controls/geolocation.php:1104
+#: includes/fields/api.php:442
+msgid "Cities"
+msgstr ""
+
+#: includes/controls/geolocation.php:1125
+#: includes/fields/api.php:469
+msgid "Country"
+msgstr ""
+
+#: includes/controls/geolocation.php:1129
+#: includes/fields/api.php:470
+msgid "Region"
+msgstr ""
+
+#: includes/controls/geolocation.php:1133
+#: includes/fields/api.php:471
+msgid "Postal Code"
+msgstr ""
+
+#: includes/controls/geolocation.php:1137
+#: includes/fields/api.php:472
+msgid "District"
+msgstr ""
+
+#: includes/controls/geolocation.php:1141
+#: includes/fields/api.php:473
+msgid "Place"
+msgstr ""
+
+#: includes/controls/geolocation.php:1145
+#: includes/fields/api.php:474
+msgid "Locality"
+msgstr ""
+
+#: includes/controls/geolocation.php:1149
+#: includes/fields/api.php:475
+msgid "Neighborhood"
+msgstr ""
+
+#: includes/controls/geolocation.php:1157
+#: includes/controls/map.php:548
+#: includes/fields/api.php:477
+#: includes/fields/layers.php:25
+msgid "Points of Interest"
+msgstr ""
+
+#: includes/controls/geolocation.php:1170
+#: includes/fields/appearance.php:174
+msgid "Search Placeholder"
+msgstr ""
+
+#: includes/controls/geolocation.php:1174
+#: includes/fields/controls.php:127
+msgid "User's Location"
+msgstr ""
+
+#: includes/controls/geolocation.php:1178
+#: includes/fields/controls.php:132
+msgid "Locate Me Button"
+msgstr ""
+
+#: includes/controls/geolocation.php:1179
+#: includes/fields/controls.php:133
+msgid "Display a button in the search field to locate the user."
+msgstr ""
+
+#: includes/controls/geolocation.php:1183
+#: includes/fields/controls.php:139
+msgid "Auto Geolocate"
+msgstr ""
+
+#: includes/controls/geolocation.php:1184
+msgid "Retrieves the user's position and centers the map on page load."
+msgstr ""
+
+#: includes/controls/geolocation.php:1195
+#: includes/fields/controls.php:153
+msgid "Button Aria Label"
+msgstr ""
+
+#: includes/controls/geolocation.php:1196
+#: includes/fields/controls.php:155
+msgid "Message used to provide the label to any assistive technologies."
+msgstr ""
+
+#: includes/controls/geolocation.php:1209
+#: includes/fields/appearance.php:37
+#: includes/fields/appearance.php:169
+msgid "Appearance"
+msgstr ""
+
+#: includes/controls/geolocation.php:1213
+#: includes/fields/appearance.php:181
+msgid "Display Searched Area"
+msgstr ""
+
+#: includes/controls/geolocation.php:1214
+#: includes/fields/appearance.php:182
+msgid "Draw a circle on the map to visualize the searched area."
+msgstr ""
+
+#: includes/controls/geolocation.php:1218
+#: includes/fields/appearance.php:188
+msgid "Searched Area Color"
+msgstr ""
+
+#: includes/controls/geolocation.php:1233
+#: includes/fields/controls.php:187
+msgid "Search Radius"
+msgstr ""
+
+#: includes/controls/geolocation.php:1237
+#: includes/controls/styles.php:126
+#: includes/fields/controls.php:192
+msgid "Radius Control"
+msgstr ""
+
+#: includes/controls/geolocation.php:1238
+msgid "Display a number field below the search field to adjust the radius."
+msgstr ""
+
+#: includes/controls/geolocation.php:1242
+#: includes/fields/controls.php:199
+msgid "Radius Label"
+msgstr ""
+
+#: includes/controls/geolocation.php:1256
+#: includes/fields/controls.php:214
+msgid "Radius Unit"
+msgstr ""
+
+#: includes/controls/geolocation.php:1274
+#: includes/controls/geolocation.php:1286
+#: includes/controls/geolocation.php:1300
+#: includes/controls/map.php:90
+msgid "Radius"
+msgstr ""
+
+#: includes/controls/geolocation.php:1283
+#: includes/controls/map.php:374
+msgid "Min"
+msgstr ""
+
+#: includes/controls/geolocation.php:1297
+#: includes/controls/map.php:387
+msgid "Max"
+msgstr ""
+
+#: includes/controls/map.php:47
+#: includes/fields/appearance.php:71
+msgid "Street"
+msgstr ""
+
+#: includes/controls/map.php:48
+#: includes/fields/appearance.php:72
+msgid "Light"
+msgstr ""
+
+#: includes/controls/map.php:49
+#: includes/fields/appearance.php:73
+msgid "Dark"
+msgstr ""
+
+#: includes/controls/map.php:50
+#: includes/fields/appearance.php:74
+msgid "Outdoors"
+msgstr ""
+
+#: includes/controls/map.php:51
+#: includes/controls/map.php:239
+#: includes/fields/appearance.php:47
+#: includes/fields/appearance.php:75
+msgid "Satellite"
+msgstr ""
+
+#: includes/controls/map.php:54
+#: includes/fields/appearance.php:78
+msgid "Custom"
+msgstr ""
+
+#: includes/controls/map.php:63
+msgid "Spacing"
+msgstr ""
+
+#: includes/controls/map.php:69
+msgctxt "CSS padding"
+msgid "Padding"
+msgstr ""
+
+#: includes/controls/map.php:73
+#: includes/controls/styles.php:157
+msgctxt "CSS margin"
+msgid "Margin"
+msgstr ""
+
+#: includes/controls/map.php:80
+msgid "Borders"
+msgstr ""
+
+#: includes/controls/map.php:97
+#: includes/controls/styles.php:175
+#: includes/controls/styles.php:179
+msgid "Typography"
+msgstr ""
+
+#: includes/controls/map.php:109
+msgid "Colors"
+msgstr ""
+
+#: includes/controls/map.php:115
+#: includes/controls/map.php:899
+msgid "Text"
+msgstr ""
+
+#: includes/controls/map.php:120
+#: includes/controls/styles.php:199
+msgid "Background"
+msgstr ""
+
+#: includes/controls/map.php:129
+msgid "Shadows"
+msgstr ""
+
+#: includes/controls/map.php:135
+msgid "Box Shadow"
+msgstr ""
+
+#: includes/controls/map.php:139
+msgid "Text Shadow"
+msgstr ""
+
+#: includes/controls/map.php:168
+#: includes/fields/api.php:20
+msgid "API Type"
+msgstr ""
+
+#: includes/controls/map.php:210
+#: includes/fields/api.php:128
+msgid "Map Results"
+msgstr ""
+
+#: includes/controls/map.php:215
+#: includes/fields/api.php:132
+msgid "Display all markers"
+msgstr ""
+
+#: includes/controls/map.php:219
+#: includes/fields/api.php:133
+msgid "Display markers in current page"
+msgstr ""
+
+#: includes/controls/map.php:228
+msgid "Map Style or ID"
+msgstr ""
+
+#: includes/controls/map.php:235
+#: includes/fields/appearance.php:46
+msgid "Roadmap"
+msgstr ""
+
+#: includes/controls/map.php:243
+#: includes/fields/appearance.php:48
+msgid "Hybrid"
+msgstr ""
+
+#: includes/controls/map.php:247
+#: includes/fields/appearance.php:49
+msgid "Terrain"
+msgstr ""
+
+#: includes/controls/map.php:260
+#: includes/controls/map.php:299
+#: includes/fields/appearance.php:42
+#: includes/fields/appearance.php:64
+#: includes/fields/appearance.php:109
+msgid "Map Style"
+msgstr ""
+
+#: includes/controls/map.php:283
+msgid "Map Style URL"
+msgstr ""
+
+#: includes/controls/map.php:313
+#: includes/fields/appearance.php:126
+msgid "Map Aspect Ratio"
+msgstr ""
+
+#: includes/controls/map.php:338
+msgid "Default Coordinates"
+msgstr ""
+
+#: includes/controls/map.php:345
+#: includes/controls/post.php:23
+#: includes/fields/post.php:24
+msgid "Latitude"
+msgstr ""
+
+#: includes/controls/map.php:352
+#: includes/controls/post.php:27
+#: includes/fields/post.php:30
+msgid "Longitude"
+msgstr ""
+
+#: includes/controls/map.php:365
+#: includes/controls/map.php:377
+#: includes/controls/map.php:390
+#: includes/controls/map.php:471
+#: includes/fields/controls.php:25
+msgid "Zoom"
+msgstr ""
+
+#: includes/controls/map.php:402
+msgid "Map Beaviour"
+msgstr ""
+
+#: includes/controls/map.php:406
+#: includes/fields/behaviour.php:25
+msgid "Drag to Pan"
+msgstr ""
+
+#: includes/controls/map.php:410
+#: includes/fields/behaviour.php:31
+msgid "Scroll to Zoom"
+msgstr ""
+
+#: includes/controls/map.php:434
+msgid "Pan to Filter"
+msgstr ""
+
+#: includes/controls/map.php:438
+msgid "Filter Checkbox"
+msgstr ""
+
+#: includes/controls/map.php:442
+msgid "Checkbox Label"
+msgstr ""
+
+#: includes/controls/map.php:456
+msgid "Map Controls"
+msgstr ""
+
+#: includes/controls/map.php:460
+#: includes/fields/controls.php:31
+msgid "Scale"
+msgstr ""
+
+#: includes/controls/map.php:475
+#: includes/fields/controls.php:57
+msgid "Rotate"
+msgstr ""
+
+#: includes/controls/map.php:486
+#: includes/fields/controls.php:44
+msgid "Fullscreen"
+msgstr ""
+
+#: includes/controls/map.php:497
+#: includes/fields/controls.php:70
+msgid "Map Type"
+msgstr ""
+
+#: includes/controls/map.php:508
+#: includes/fields/controls.php:83
+msgid "Street View"
+msgstr ""
+
+#: includes/controls/map.php:519
+#: includes/fields/controls.php:96
+msgid "Geolocate"
+msgstr ""
+
+#: includes/controls/map.php:532
+msgid "Map Layers"
+msgstr ""
+
+#: includes/controls/map.php:536
+#: includes/fields/layers.php:35
+msgid "Traffic"
+msgstr ""
+
+#: includes/controls/map.php:540
+#: includes/fields/layers.php:30
+msgid "Transit"
+msgstr ""
+
+#: includes/controls/map.php:544
+#: includes/fields/layers.php:40
+msgid "Bicycling"
+msgstr ""
+
+#: includes/controls/map.php:568
+#: includes/fields/marker.php:20
+msgid "Markers"
+msgstr ""
+
+#: includes/controls/map.php:569
+msgid "Assign custom markers conditionally to the map. Conditions will be checked in the following order."
+msgstr ""
+
+#: includes/controls/map.php:578
+#: includes/fields/marker.php:98
+msgid "Marker Icon"
+msgstr ""
+
+#: includes/controls/map.php:579
+#: includes/controls/map.php:585
+msgid "Select Marker"
+msgstr ""
+
+#: includes/controls/map.php:584
+msgid "Marker Icon (Highlighted)"
+msgstr ""
+
+#: includes/controls/map.php:586
+#: includes/fields/marker.php:104
+msgid "The highlighted icon is used instead of the default icon when hovering cards in a grid."
+msgstr ""
+
+#: includes/controls/map.php:593
+#: includes/fields/marker.php:116
+msgid "Marker Size (px)"
+msgstr ""
+
+#: includes/controls/map.php:604
+msgid "Add Marker"
+msgstr ""
+
+#: includes/controls/map.php:610
+msgid "Type"
+msgstr ""
+
+#: includes/controls/map.php:614
+#: includes/controls/map.php:989
+msgid "Image"
+msgstr ""
+
+#: includes/controls/map.php:618
+msgid "Content"
+msgstr ""
+
+#: includes/controls/map.php:625
+#: includes/controls/map.php:683
+#: includes/controls/map.php:725
+#: includes/fields/marker.php:25
+msgid "Marker Content"
+msgstr ""
+
+#: includes/controls/map.php:626
+#: includes/controls/map.php:684
+#: includes/controls/map.php:726
+msgid "Select a data"
+msgstr ""
+
+#: includes/controls/map.php:632
+#: includes/controls/map.php:690
+#: includes/controls/map.php:732
+#: includes/controls/map.php:790
+msgid "Custom Content"
+msgstr ""
+
+#: includes/controls/map.php:636
+msgid "Post Title"
+msgstr ""
+
+#: includes/controls/map.php:640
+msgid "Post Author"
+msgstr ""
+
+#: includes/controls/map.php:644
+msgid "Post Date"
+msgstr ""
+
+#: includes/controls/map.php:648
+msgid "Post Status"
+msgstr ""
+
+#: includes/controls/map.php:652
+msgid "Post Type"
+msgstr ""
+
+#: includes/controls/map.php:656
+msgid "Post Format"
+msgstr ""
+
+#: includes/controls/map.php:660
+msgid "Post Comments Count"
+msgstr ""
+
+#: includes/controls/map.php:664
+msgid "Post Custom Field"
+msgstr ""
+
+#: includes/controls/map.php:694
+msgid "Term Name"
+msgstr ""
+
+#: includes/controls/map.php:698
+msgid "Term Taxonomy"
+msgstr ""
+
+#: includes/controls/map.php:702
+msgid "Term Posts Count"
+msgstr ""
+
+#: includes/controls/map.php:706
+msgid "Term Custom Field"
+msgstr ""
+
+#: includes/controls/map.php:736
+msgid "Username"
+msgstr ""
+
+#: includes/controls/map.php:740
+msgid "User Display Name"
+msgstr ""
+
+#: includes/controls/map.php:744
+msgid "User First Name"
+msgstr ""
+
+#: includes/controls/map.php:748
+msgid "User Last Name"
+msgstr ""
+
+#: includes/controls/map.php:752
+msgid "User Nickname"
+msgstr ""
+
+#: includes/controls/map.php:756
+msgid "User Email"
+msgstr ""
+
+#: includes/controls/map.php:760
+msgid "User Website"
+msgstr ""
+
+#: includes/controls/map.php:764
+msgid "User Roles"
+msgstr ""
+
+#: includes/controls/map.php:768
+msgid "User Posts Count"
+msgstr ""
+
+#: includes/controls/map.php:772
+msgid "User Custom Field"
+msgstr ""
+
+#: includes/controls/map.php:806
+msgid "Custom Field"
+msgstr ""
+
+#: includes/controls/map.php:807
+msgid "Enter a field name"
+msgstr ""
+
+#: includes/controls/map.php:866
+msgid "Prefix"
+msgstr ""
+
+#: includes/controls/map.php:872
+msgid "Suffix"
+msgstr ""
+
+#: includes/controls/map.php:895
+msgid "Field Type"
+msgstr ""
+
+#: includes/controls/map.php:903
+msgid "Number"
+msgstr ""
+
+#: includes/controls/map.php:907
+msgid "Date"
+msgstr ""
+
+#: includes/controls/map.php:916
+msgid "Input Date Format"
+msgstr ""
+
+#: includes/controls/map.php:917
+msgid "Auto (e.g: y-m-d)"
+msgstr ""
+
+#: includes/controls/map.php:921
+msgid "Output Date Format"
+msgstr ""
+
+#. translators: 1: opening anchor tag 2: closing anchor tag.
+#: includes/controls/map.php:924
+msgid "Learn more about %1$sPHP date format%2$s."
+msgstr ""
+
+#: includes/controls/map.php:928
+msgid "Default (e.g: F j, Y)"
+msgstr ""
+
+#: includes/controls/map.php:990
+#: includes/controls/map.php:996
+#: includes/controls/map.php:1201
+msgid "Select Image"
+msgstr ""
+
+#: includes/controls/map.php:995
+msgid "Image (Highlighted)"
+msgstr ""
+
+#: includes/controls/map.php:1000
+msgid "Image Size"
+msgstr ""
+
+#: includes/controls/map.php:1015
+msgid "Style"
+msgstr ""
+
+#: includes/controls/map.php:1029
+msgid "Style (Highlighted)"
+msgstr ""
+
+#: includes/controls/map.php:1043
+#: includes/controls/map.php:1093
+msgid "Conditions"
+msgstr ""
+
+#: includes/controls/map.php:1060
+msgid "Popups"
+msgstr ""
+
+#: includes/controls/map.php:1061
+msgid "Assign cards conditionally to marker popups in the map. Conditions will be checked in the following order."
+msgstr ""
+
+#: includes/controls/map.php:1065
+msgid "Open Popup on click"
+msgstr ""
+
+#: includes/controls/map.php:1069
+msgid "Cards"
+msgstr ""
+
+#: includes/controls/map.php:1070
+msgid "Add Card"
+msgstr ""
+
+#: includes/controls/map.php:1076
+msgid "Card"
+msgstr ""
+
+#: includes/controls/map.php:1077
+msgid "Default Card"
+msgstr ""
+
+#: includes/controls/map.php:1085
+msgid "Max Width"
+msgstr ""
+
+#: includes/controls/map.php:1086
+msgid "300"
+msgstr ""
+
+#: includes/controls/map.php:1109
+msgid "Clusters"
+msgstr ""
+
+#: includes/controls/map.php:1113
+#: includes/fields/marker.php:32
+msgid "Marker Clustering"
+msgstr ""
+
+#: includes/controls/map.php:1121
+#: includes/fields/marker.php:38
+msgid "Min Markers in Cluster"
+msgstr ""
+
+#: includes/controls/map.php:1122
+msgid "Minimum markers to form a cluster."
+msgstr ""
+
+#: includes/controls/map.php:1141
+#: includes/fields/marker.php:59
+msgid "Cluster Radius"
+msgstr ""
+
+#: includes/controls/map.php:1142
+msgid "Cluster radius when clustering points."
+msgstr ""
+
+#: includes/controls/map.php:1157
+#: includes/fields/marker.php:81
+msgid "Cluster Max Zoom"
+msgstr ""
+
+#: includes/controls/map.php:1158
+#: includes/fields/marker.php:82
+msgid "Maximum zoom to cluster markers on."
+msgstr ""
+
+#: includes/controls/map.php:1174
+msgid "Cluster Icons"
+msgstr ""
+
+#: includes/controls/map.php:1175
+msgid "Add Cluster"
+msgstr ""
+
+#: includes/controls/map.php:1186
+msgid "Max Markers"
+msgstr ""
+
+#: includes/controls/map.php:1193
+msgid "Cluster Size"
+msgstr ""
+
+#: includes/controls/map.php:1200
+msgid "Cluster Icon"
+msgstr ""
+
+#: includes/controls/map.php:1205
+msgid "Cluster Color"
+msgstr ""
+
+#: includes/controls/post.php:19
+msgid "Coordinates (Map Facet)"
+msgstr ""
+
+#: includes/controls/styles.php:19
+msgid "Locate Button"
+msgstr ""
+
+#: includes/controls/styles.php:24
+msgid "Hide Icon"
+msgstr ""
+
+#: includes/controls/styles.php:33
+msgid "Icon Size"
+msgstr ""
+
+#: includes/controls/styles.php:53
+msgid "Stroke Width"
+msgstr ""
+
+#: includes/controls/styles.php:75
+msgid "Normal"
+msgstr ""
+
+#: includes/controls/styles.php:80
+#: includes/controls/styles.php:96
+msgid "Icon Color"
+msgstr ""
+
+#: includes/controls/styles.php:91
+msgid "Hover"
+msgstr ""
+
+#: includes/controls/styles.php:131
+msgid "Alignment"
+msgstr ""
+
+#: includes/controls/styles.php:134
+msgctxt "Layout control value"
+msgid "Vertical"
+msgstr ""
+
+#: includes/controls/styles.php:139
+msgctxt "Layout control value"
+msgid "Center"
+msgstr ""
+
+#: includes/controls/styles.php:144
+msgctxt "Layout control value"
+msgid "Right"
+msgstr ""
+
+#: includes/controls/styles.php:166
+msgctxt "CSS Padding"
+msgid "Padding"
+msgstr ""
+
+#: includes/controls/styles.php:190
+msgid "Text Color"
+msgstr ""
+
+#: includes/controls/styles.php:224
+msgid "Height"
+msgstr ""
+
+#: includes/controls/styles.php:266
+msgid "Width"
+msgstr ""
+
+#: includes/fields/api.php:25
+msgid "Map API"
+msgstr ""
+
+#: includes/fields/api.php:147
+msgid "Map Filtering"
+msgstr ""
+
+#: includes/fields/appearance.php:91
+msgid "Map Custom Style"
+msgstr ""
+
+#: includes/fields/behaviour.php:20
+msgid "Behaviour"
+msgstr ""
+
+#: includes/fields/behaviour.php:57
+msgid "Pan to Search"
+msgstr ""
+
+#: includes/fields/behaviour.php:58
+msgid "Display an option over the map that allows user to search while moving the map."
+msgstr ""
+
+#: includes/fields/behaviour.php:65
+msgid "Pan to Search Label"
+msgstr ""
+
+#: includes/fields/block.php:21
+msgid "Map Blocks"
+msgstr ""
+
+#: includes/fields/block.php:23
+msgid "Geolocation Distance"
+msgstr ""
+
+#: includes/fields/controls.php:20
+msgid "Controls"
+msgstr ""
+
+#: includes/fields/controls.php:140
+msgid "When the page loads, it will automatically retrieve the user's location information and center the map on them."
+msgstr ""
+
+#: includes/fields/controls.php:193
+msgid "Display a number field below the search field to allow the user to adjust the search radius."
+msgstr ""
+
+#: includes/fields/controls.php:226
+msgid "Default Radius"
+msgstr ""
+
+#: includes/fields/controls.php:235
+msgid "Min Radius"
+msgstr ""
+
+#: includes/fields/controls.php:253
+msgid "Max Radius"
+msgstr ""
+
+#: includes/fields/coordinates.php:25
+msgid "Default Latitude"
+msgstr ""
+
+#: includes/fields/coordinates.php:35
+msgid "Default Longitude"
+msgstr ""
+
+#: includes/fields/coordinates.php:45
+msgid "Default Zoom"
+msgstr ""
+
+#: includes/fields/coordinates.php:53
+msgid "Minimum Zoom"
+msgstr ""
+
+#: includes/fields/coordinates.php:61
+msgid "Maximum Zoom"
+msgstr ""
+
+#: includes/fields/layers.php:20
+msgid "Layers"
+msgstr ""
+
+#: includes/fields/marker.php:26
+msgid "Display marker content on click."
+msgstr ""
+
+#: includes/fields/marker.php:60
+msgid "Radius of each cluster when clustering markers in px."
+msgstr ""
+
+#: includes/fields/marker.php:103
+msgid "Marker Icon Highlighted"
+msgstr ""
+
+#: wp-grid-builder-map-facet.php:61
+msgid "<strong>Gridbuilder ᵂᴾ - Map Facet</strong> add-on requires at least <code>Gridbuilder ᵂᴾ v1.1.5</code>. Please update Gridbuilder ᵂᴾ to use Map Facet add-on."
+msgstr ""
+
+#. translators: 1: item number
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:318
+msgid "#%1$d - Display"
+msgstr ""
+
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:338
+msgid "Default marker"
+msgstr ""
+
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:340
+msgid "in any marker"
+msgstr ""
+
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:341
+msgid "if %s"
+msgstr ""
+
+#. translators: 1: item number, 2: card name, 3: conditions
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:388
+msgid "#%1$d - Assign %2$s to %3$s"
+msgstr ""
+
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:384
+#: assets/js/src/block/settings.js:388
+msgid "Default Popup"
+msgstr ""
+
+#. translators: 1: item number, 2: card name
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:384
+msgid "#%1$d - Assign %2$s to any content"
+msgstr ""
+
+#. translators: 1: item number
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:378
+msgid "#%1$d - Assign default popup to any content"
+msgstr ""
+
+#. translators: 1: item number
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:419
+msgid "#%1$d"
+msgstr ""
+
+#. translators: %s: number of markers
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:436
+msgid "up to %s marker"
+msgid_plural "up to %s markers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:437
+msgid "infinite"
+msgstr ""
+
+#: assets/js/block.js:10
+#: assets/js/src/block/settings.js:441
+msgid "No cluster assigned"
+msgstr ""

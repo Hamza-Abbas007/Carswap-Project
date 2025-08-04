@@ -1,0 +1,45 @@
+/*
+Theme Name:   Motors Child
+Theme URI:    http://motors.stylemixthemes.com/
+Description:  Motors child theme
+Author:       i-Build
+Author URI:   
+Template:     motors
+Version:      1.0.0
+Text Domain:  motors-child
+*/
+/* Force hide mobile text */
+@media screen and (max-width: 991px) {
+    .header-main-mobile.header-listing .listing_add_cart span,
+    .header-main-mobile.header-listing .account span,
+    .header-main-mobile.header-listing .compare span {
+        display: none !important;
+        width: 0 !important;
+        height: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        font-size: 0 !important;
+        line-height: 0 !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        position: absolute !important;
+        left: -9999px !important;
+    }
+
+    /* Ensure icons remain visible */
+    .header-main-mobile.header-listing .listing_add_cart i,
+    .header-main-mobile.header-listing .account i,
+    .header-main-mobile.header-listing .compare i {
+        display: inline-block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    /* Additional specificity for the parent containers */
+    .header-main-mobile.header-listing .listing_add_cart,
+    .header-main-mobile.header-listing .account,
+    .header-main-mobile.header-listing .compare {
+        min-width: 0 !important;
+        width: auto !important;
+    }
+}

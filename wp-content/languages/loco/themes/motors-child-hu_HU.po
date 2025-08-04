@@ -1,0 +1,652 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Motors Child\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-06-19 10:55+0000\n"
+"PO-Revision-Date: 2024-10-08 07:49+0000\n"
+"Last-Translator: Erik Herczeg\n"
+"Language-Team: Magyar\n"
+"Language: hu_HU\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.6.2\n"
+"X-Domain: motors-child"
+
+#: listings/trade-in.php:50
+msgid "Accident"
+msgstr "Baleset?"
+
+#: partials/user/private/user-inventory.php:45
+msgid "Active"
+msgstr "Aktív"
+
+#: templates/pro/widgets/add-listing/parts/user_info.php:133
+msgid "Add an active listing using free or paid plan limits"
+msgstr ""
+"Adjon hozzá egy aktív hirdetést ingyenes vagy fizetős csomag használatával"
+
+#: partials/header/header-listing.php:68
+msgid "Add car"
+msgstr "Autó hozzáadása"
+
+#: templates/pro/widgets/add-listing/parts/document-gallery.php:46
+msgid "Add document"
+msgstr "Dokumentum hozzáadása"
+
+#: templates/pro/widgets/single-listing/trade-in.php:29
+msgid "Add to favourites"
+msgstr "Hozzáadás a kedvencekhez"
+
+#: templates/pro/widgets/listings-compare.php:443
+msgid "Additional features"
+msgstr "További jellemzők"
+
+#: templates/pro/widgets/login_register.php:172
+msgid "As Dealer"
+msgstr "Ön kereskedő?"
+
+#: listings/trade-in.php:319 listings/trade-in.php:713
+#: listings/trade-in.php:811
+msgid "Back"
+msgstr "Vissza"
+
+#: listings/trade-in.php:248 listings/trade-in.php:321
+#: listings/trade-in.php:617 listings/trade-in.php:715
+#: listings/trade-in.php:813
+msgid "Back to trade offer"
+msgstr "Vissza a csereajánlat kiválasztásához"
+
+#: templates/pro/widgets/single-listing/features.php:75
+#: templates/pro/widgets/add-listing/parts/item_plans.php:45
+#: templates/pro/widgets/add-listing/parts/item_plans.php:184
+#: templates/pro/widgets/add-listing/parts/item_plans.php:300
+#: templates/pro/widgets/add-listing/parts/item_plans.php:416
+#: templates/pro/widgets/add-listing/parts/item_plans.php:532
+msgid "Car"
+msgstr "Autó"
+
+#: partials/single-car-listing/car-dealer.php:108
+#: partials/single-car-listing/car-dealer.php:187
+msgid "Chat via Viber"
+msgstr "Chat Viber-en"
+
+#: listings/trade-in.php:51 listings/trade-in.php:296 listings/trade-in.php:783
+msgid "Comments"
+msgstr "Megjegyzés"
+
+#: partials/header/header-listing.php:111
+msgid "Compare"
+msgstr "Összehasonlítás"
+
+#: partials/user/private/user-settings.php:214
+msgid "Confirm permanent profile deletion"
+msgstr "A profil végleges törlésének megerősítése"
+
+#: listings/trade-in.php:195
+msgid "Contact details"
+msgstr "Elérhetőségek"
+
+#: listings/trade-in.php:245 listings/trade-in.php:614
+#: listings/trade-in.php:710
+msgid "Continue"
+msgstr "Folytatás"
+
+#: templates/pro/widgets/listings-compare.php:315
+msgid "Dealer"
+msgstr "Kereskedő"
+
+#: partials/user/private/user-settings.php:226
+msgid "Delete profile"
+msgstr "Profil törlése"
+
+#: partials/user/private/user-settings.php:219
+msgid ""
+"Deleting the profile will permanently remove all data. After deletion, there "
+"will be no option to restore the data. If you have any questions, please "
+"contact our customer service."
+msgstr ""
+"A profil törlése véglegesen eltávolít minden adatot. A törlés után nem lesz "
+"lehetőség az adatok visszaállítására. Ha kérdései vannak, keresse fel "
+"ügyfélszolgálatunkat."
+
+#: templates/pro/widgets/single-listing/gallery.php:72
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:30
+msgid "Documents"
+msgstr "Dokumentumok"
+
+#: templates/pro/widgets/single-listing/classified/user-data-advanced.php:155
+#: templates/pro/widgets/single-listing/classified/user-data-advanced.php:266
+msgid "download"
+msgstr "töltse le"
+
+#: listings/trade-in.php:42
+msgid "Drive"
+msgstr "Hajtás"
+
+#: listings/trade-in.php:31 partials/user/user-dropdown.php:46
+#: partials/user/user-dropdown.php:84
+#: templates/pro/widgets/login_register.php:75
+msgid "Email"
+msgstr "E-mail"
+
+#: listings/trade-in.php:279 listings/trade-in.php:767
+#: templates/pro/widgets/login_register.php:43
+#: templates/pro/widgets/add-listing/parts/check_user.php:95
+msgid "Email address"
+msgstr "E-mail cím"
+
+#: templates/pro/widgets/listings-compare.php:117
+#: templates/pro/widgets/listings-compare.php:181
+#: templates/pro/widgets/listings-compare.php:355
+#: templates/pro/widgets/listings-compare.php:391
+#: templates/pro/widgets/listings-compare.php:478
+msgid "Empty"
+msgstr "Üres"
+
+#: listings/trade-in.php:41
+msgid "Engine"
+msgstr "Hengerűrtartalom"
+
+#: templates/pro/widgets/login_register.php:44
+#: templates/pro/widgets/login_register.php:77
+#: templates/pro/widgets/login_register.php:137
+#: templates/pro/widgets/add-listing/parts/registration.php:56
+#: templates/pro/widgets/add-listing/parts/check_user.php:97
+msgid "Enter email"
+msgstr "Adja meg az e-mail címet"
+
+#: partials/user/user-dropdown.php:47 partials/user/user-dropdown.php:86
+msgid "Enter email address"
+msgstr "Adja meg az e-mail címét"
+
+#: listings/trade-in.php:173
+msgid "Enter my car details"
+msgstr "Adja meg az autó részleteit"
+
+#: partials/user/user-dropdown.php:54
+#: templates/pro/widgets/login_register.php:50
+#: templates/pro/widgets/add-listing/parts/check_user.php:103
+msgid "Enter password"
+msgstr "Adja meg a jelszót"
+
+#. esc_html__('Enter required %s field', 'motors-child'),
+#: inc/stm-ajax.php:105 inc/stm-ajax.php:173 inc/stm-ajax.php:183
+msgid "Enter required fields"
+msgstr "Kérjük, adja meg a kötelező mezőket!"
+
+#: listings/trade-in.php:196
+msgid "Enter your contact details"
+msgstr "Adja meg az elérhetőségeit"
+
+#: partials/user/private/user-settings.php:175
+#: partials/user/private/dealer-settings.php:632
+msgid "Enter your Instagram URL"
+msgstr "Adja meg az Instagram linkjét"
+
+#: listings/trade-in.php:45
+msgid "Exterior color"
+msgstr "Külső szín"
+
+#: listings/trade-in.php:48
+msgid "Exterior condition"
+msgstr "Külső állapot"
+
+#: listings/trade-in.php:70
+msgid "field"
+msgstr "mező"
+
+#: listings/trade-in.php:29 listings/trade-in.php:261 listings/trade-in.php:751
+msgid "First name"
+msgstr "Keresztnév"
+
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:107
+msgid "For images, the recommended minimum resolution is"
+msgstr ""
+
+#: partials/user/user-dropdown.php:65
+msgid "Forgot password"
+msgstr "Elfelejtett jelszó"
+
+#: listings/trade-in.php:28
+msgid "Fuel"
+msgstr "Üzemanyag"
+
+#: listings/trade-in.php:161
+msgid "Garage"
+msgstr "Garázs"
+
+#: listings/trade-in.php:36
+msgid "GDPR"
+msgstr "GDPR"
+
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:105
+msgid "Guide"
+msgstr "Útmutató"
+
+#: partials/user/listing-list-user-info.php:72
+#: templates/pro/widgets/single-listing/similar.php:45
+#: templates/pro/widgets/single-listing/classified/user-data-advanced.php:91
+#: templates/pro/widgets/single-listing/classified/user-data-advanced.php:218
+msgid "Hidden name"
+msgstr "Rejtett név"
+
+#. URI of the theme
+msgid "http://motors.stylemixthemes.com/"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://signcoders.hu/"
+msgstr ""
+
+#: listings/add_car/registration.php:46
+#: templates/pro/widgets/login_register.php:132
+#: partials/user/private/user-settings.php:104
+#: partials/user/private/dealer-settings.php:519
+#: templates/pro/widgets/add-listing/parts/registration.php:51
+msgid "I have a Viber account with this number"
+msgstr "Van Viber fiókom ezzel a telefonszámmal regisztrálva."
+
+#: templates/pro/widgets/single-listing/classified/user-data-advanced.php:155
+#: templates/pro/widgets/single-listing/classified/user-data-advanced.php:266
+#| msgid "If you don't have the Viber Desktop app installed,"
+msgid "If you don't have the Viber app installed,"
+msgstr "Ha nincs telepítve a Viber alkalmazásod,"
+
+#: partials/user/private/user-inventory.php:46
+msgid "Inactive"
+msgstr "Inaktív"
+
+#: inc/user-extra.php:80 partials/user/private/user-settings.php:173
+#: partials/user/private/dealer-settings.php:630
+msgid "Instagram"
+msgstr "Instagram"
+
+#: listings/trade-in.php:46
+msgid "Interior color"
+msgstr "Külső szín"
+
+#: listings/trade-in.php:49
+msgid "Interior condition"
+msgstr "Külső állapot"
+
+#: listings/trade-in.php:30 listings/trade-in.php:270 listings/trade-in.php:759
+msgid "Last name"
+msgstr "Vezetéknév"
+
+#: inc/stm-ajax.php:573
+msgid "Listing Added, uploading photos"
+msgstr "Autó hozzáadva, képek feltöltése folyamatban"
+
+#: templates/pro/widgets/add-listing/parts/item_details.php:36
+msgid "Listing Item Details"
+msgstr "Hirdetés részletei"
+
+#: inc/stm-ajax.php:571
+msgid "Listing Updated, uploading photos"
+msgstr "Autó frissítve, képek feltöltése folyamatban"
+
+#: partials/header/header-listing.php:88
+#: templates/pro/widgets/login_register.php:67
+#: templates/pro/widgets/add-listing/parts/check_user.php:112
+msgid "Login"
+msgstr "Bejelentkezés"
+
+#: partials/header/header-listing.php:149
+msgid "Logout"
+msgstr "Kijelentkezés"
+
+#: listings/trade-in.php:837
+msgid "Mail successfully sent"
+msgstr "Üzenet sikeresen elküldve!"
+
+#: listings/trade-in.php:24 listings/trade-in.php:499
+msgid "Make"
+msgstr "Márka"
+
+#: partials/listing-cars/listing-list-owner-actions.php:123
+msgid "Mark as special car"
+msgstr "Megjelölve kiemeltnek"
+
+#: listings/classified/filter/actions.php:27
+msgid "matches"
+msgstr "találat"
+
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:108
+msgid "Maximum file size:"
+msgstr "Maximum fájlméret:"
+
+#: templates/pro/widgets/single-listing/classified/user-data-advanced.php:150
+#: templates/pro/widgets/single-listing/classified/user-data-advanced.php:261
+msgid "Message on VIBER"
+msgstr "Üzenet VIBER-en"
+
+#: listings/trade-in.php:27
+msgid "Mileage"
+msgstr "Km. óra állás"
+
+#: templates/pro/widgets/single-listing/features.php:116
+#: templates/pro/widgets/add-listing/parts/item_plans.php:92
+#: templates/pro/widgets/add-listing/parts/item_plans.php:224
+#: templates/pro/widgets/add-listing/parts/item_plans.php:340
+#: templates/pro/widgets/add-listing/parts/item_plans.php:456
+#: templates/pro/widgets/add-listing/parts/item_plans.php:572
+msgid "Min"
+msgstr "Minimum"
+
+#: listings/trade-in.php:505
+msgid "Model"
+msgstr "Modell"
+
+#. Name of the theme
+msgid "Motors Child"
+msgstr ""
+
+#. Description of the theme
+msgid "Motors child theme"
+msgstr ""
+
+#: inc/stm-ajax.php:23 templates/pro/widgets/single-listing/features.php:106
+msgid "N/A"
+msgstr "Nincs megadva"
+
+#: listings/loop/classified/list/title_price.php:7
+msgid "New price"
+msgstr "Új ára"
+
+#: templates/pro/widgets/login_register.php:142
+msgid "Nickname"
+msgstr "Becenév"
+
+#: listings/trade-in.php:236
+msgid "No cars"
+msgstr "Nincs autó"
+
+#: templates/pro/widgets/listings-compare.php:295
+#: templates/pro/widgets/listings-compare.php:299
+msgid "None"
+msgstr "Nincs"
+
+#: inc/woocommerce_setups.php:104
+msgid "Number of Active Slots"
+msgstr "Aktív garázshelyek száma"
+
+#: inc/woocommerce_setups.php:108
+msgid "Number of Images per slot"
+msgstr "Képek száma garázshelyenként"
+
+#: inc/woocommerce_setups.php:100
+msgid "Number of Slots"
+msgstr "Garázshelyek száma"
+
+#: listings/loop/classified/list/title_price.php:6
+msgid "Old price"
+msgstr "Régi ára"
+
+#: listings/trade-in.php:47
+msgid "Owner"
+msgstr "Tulajdonos neve"
+
+#: partials/user/user-dropdown.php:51
+#: templates/pro/widgets/login_register.php:47
+#: templates/pro/widgets/add-listing/parts/check_user.php:101
+msgid "Password"
+msgstr "Jelszó"
+
+#: partials/user/private/user-inventory.php:47
+msgid "Pending"
+msgstr "Függőben"
+
+#: templates/pro/widgets/add-listing/parts/item_plans.php:671
+msgid "Personal data"
+msgstr "Személyes adatok"
+
+#: listings/trade-in.php:32
+msgid "Phone"
+msgstr "Telefonszám"
+
+#: listings/trade-in.php:288 listings/trade-in.php:775
+msgid "Phone number"
+msgstr "Telefonszám"
+
+#: templates/pro/widgets/single-listing/gallery.php:68
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:29
+msgid "Photos"
+msgstr "Képek"
+
+#: inc/stm-ajax.php:276
+msgid "Please add item price"
+msgstr "Kérjük, adja meg az autó árát!"
+
+#: listings/trade-in.php:70
+msgid "Please fill"
+msgstr "Kérjük, töltse ki"
+
+#: templates/pro/widgets/listings-compare.php:84
+msgid "Please rotate your phone horizontally for better viewing."
+msgstr ""
+"Kérlek, fordítsd el a telefonodat vízszintesen a jobb megtekintés érdekében."
+
+#: inc/stm-ajax.php:305
+msgid "Please select plan"
+msgstr "Kérjük, válasszon előfizetést!"
+
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:106
+msgid "Please upload files in photo or PDF format only."
+msgstr ""
+"Kérjük, csak fekvő tájolású kép- vagy PDF-formátumú fájlokat tölts fel."
+
+#: inc/stm-ajax.php:40
+msgid "Please, log in"
+msgstr "Kérjük, jelentkezzen be!"
+
+#: listings/trade-in.php:165
+msgid "Please, log in to select your car."
+msgstr "Kérjük, jelentkezzen be a gépjármű kiválasztásához"
+
+#: templates/pro/widgets/listings-compare.php:241
+msgid "Price"
+msgstr "Ár"
+
+#: woocommerce/checkout/review-order.php:63
+msgid "Pricing plan"
+msgstr "Előfizetési csomag"
+
+#: templates/pro/widgets/listings-compare.php:315
+msgid "Private seller"
+msgstr "Magánszemély"
+
+#: partials/header/header-listing.php:88
+msgid "Profile"
+msgstr "Profil"
+
+#: templates/pro/widgets/login_register.php:124
+#: partials/user/private/user-settings.php:96
+msgid ""
+"Providing your phone number is necessary for the unique identification of "
+"your profile."
+msgstr ""
+"A telefonszám megadására a profilod egyedi azonosítása miatt van szükség."
+
+#: partials/user/user-dropdown.php:61
+msgid "Remember me"
+msgstr "Emlékezz rám"
+
+#: templates/pro/widgets/listings-compare.php:167
+msgid "Remove from compare"
+msgstr "Eltávolítás az összehasonlításból"
+
+#: templates/pro/widgets/single-listing/trade-in.php:27
+msgid "Remove from favourites"
+msgstr "Eltávolítás a kedvencek közül"
+
+#: templates/pro/widgets/listings-compare.php:129
+#: templates/pro/widgets/listings-compare.php:233
+msgid "Remove from list"
+msgstr "Eltávolítás a listáról"
+
+#: listings/trade-in.php:478
+#: templates/pro/widgets/add-listing/parts/item_details.php:101
+#: templates/pro/widgets/add-listing/parts/item_plans.php:112
+#: templates/pro/widgets/add-listing/parts/item_plans.php:140
+#: templates/pro/widgets/add-listing/parts/item_plans.php:242
+#: templates/pro/widgets/add-listing/parts/item_plans.php:269
+#: templates/pro/widgets/add-listing/parts/item_plans.php:358
+#: templates/pro/widgets/add-listing/parts/item_plans.php:385
+#: templates/pro/widgets/add-listing/parts/item_plans.php:474
+#: templates/pro/widgets/add-listing/parts/item_plans.php:501
+#: templates/pro/widgets/add-listing/parts/item_plans.php:590
+#: templates/pro/widgets/add-listing/parts/item_plans.php:617
+msgid "Select"
+msgstr "Válasszon"
+
+#: listings/trade-in.php:163
+msgid "Select car from my garage"
+msgstr "Válassza ki gépjárművét a garázsából"
+
+#: listings/trade-in.php:189
+msgid "Select car from your garage"
+msgstr "Válassza ki gépjárművét a garázsából"
+
+#: templates/filter/types/price.php:82
+msgid "Select price"
+msgstr "Ár"
+
+#: listings/trade-in.php:212 listings/trade-in.php:213
+msgid "Select your car"
+msgstr "Válassza ki gépjárművét"
+
+#: templates/pro/widgets/add-listing/parts/item_grouped_features.php:12
+#| msgid "Select your listing features"
+msgid "Select Your Listing Features"
+msgstr "Gépjármű tulajdonságai"
+
+#: templates/pro/widgets/listings-compare.php:208
+#: templates/pro/widgets/listings-compare.php:314
+msgid "Seller"
+msgstr "Eladó"
+
+#: listings/trade-in.php:314 listings/trade-in.php:317
+#: listings/trade-in.php:809
+msgid "Send"
+msgstr "Küldés"
+
+#: partials/user/user-dropdown.php:87
+#: templates/pro/widgets/login_register.php:78
+msgid "Send password"
+msgstr "Jelszó küldése"
+
+#: listings/trade-in.php:25
+msgid "Serie"
+msgstr "Modell"
+
+#: templates/pro/widgets/add-listing/parts/item_plans.php:683
+msgid "Show your name in the ad"
+msgstr "Név megjelenítése a hirdetésében"
+
+#: partials/user/user-dropdown.php:74
+msgid "Sign up"
+msgstr "Regisztráció"
+
+#. Author of the theme
+msgid "SignCoders"
+msgstr "SignCoders"
+
+#: inc/stm-ajax.php:11
+msgid "Site is on demo mode"
+msgstr "Az oldal demó módban van."
+
+#: templates/pro/widgets/add-listing/parts/item_plans.php:33
+msgid ""
+"Specify your preferences for the car you would trade your current one for. "
+"If you do not wish to trade, please leave this field empty."
+msgstr ""
+"Add meg igényeidet, milyen autóra cserelnéd a jelenlegit. Amennyiben nem "
+"szeretnél cserélni, kérjük hagyd üresen."
+
+#: templates/pro/widgets/add-listing/parts/user_info.php:140
+msgid "Submit active listing"
+msgstr "Aktív hirdetés feltöltése"
+
+#: templates/pro/widgets/add-listing/parts/user_info.php:122
+msgid "Submit listing only to my garage"
+msgstr "Hirdetés feltöltése csak a garázsomba"
+
+#: templates/pro/widgets/add-listing/parts/item_plans.php:688
+msgid "Subscription"
+msgstr "Előfizetés"
+
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:109
+msgid "Supported file types:"
+msgstr "Támogatott fájltípusok:"
+
+#: templates/pro/widgets/single-listing/trade-in.php:16
+msgid "Trade in"
+msgstr "Csereajánlat küldése"
+
+#: listings/trade-in.php:180
+msgid "Trade offer successfully sent!"
+msgstr "Ajánlat sikeresen elküldve!"
+
+#: listings/trade-in.php:40
+msgid "Transmission"
+msgstr "Váltó"
+
+#: partials/listing-cars/listing-list-owner-actions.php:118
+msgid "Unmark as special car"
+msgstr "Kiemelt eltávolítása"
+
+#: listings/trade-in.php:172
+msgid "Upload"
+msgstr "Feltöltés"
+
+#: templates/pro/widgets/add-listing/parts/item_gallery.php:15
+msgid "Upload photo and documents"
+msgstr "Képek és dokumentumok feltöltése"
+
+#: inc/user-extra.php:51
+msgid "User has Viber account with this number"
+msgstr "A felhasználónak Viber fiókja van ezen a számon"
+
+#: inc/user-extra.php:46
+msgid "Viber account"
+msgstr "Viber fiók"
+
+#: listings/trade-in.php:44
+msgid "Video url"
+msgstr "Videó link"
+
+#: listings/trade-in.php:43
+msgid "Vin"
+msgstr "Alvázszám"
+
+#: templates/pro/widgets/single-listing/features.php:72
+#: templates/pro/widgets/add-listing/parts/item_plans.php:31
+msgid "What I would trade for"
+msgstr "Amire cserélném"
+
+#: listings/trade-in.php:26
+msgid "Year"
+msgstr "Évjárat"
+
+#: inc/stm-ajax.php:190
+msgid "You do not have available posts"
+msgstr "Nincs elérhető bejegyzése"
+
+#: listings/trade-in.php:188
+msgid "Your car"
+msgstr "Gépjármű"
+
+#: listings/trade-in.php:78
+msgid "Your email address is invalid"
+msgstr "Az e-mail címed érvénytelen"
+
+#: templates/pro/widgets/login_register.php:113
+msgid "Your name can be hidden when uploading an advertisement."
+msgstr "A név hirdetés feltöltésnél elrejthető."
+
+#: listings/trade-in.php:85
+msgid "Your phone is invalid"
+msgstr "A telefonszámod érvénytelen"
